@@ -1,0 +1,70 @@
+name: Balloons
+
+# Reads where the hot air balloons are and publishes a small list on the "live" branch (balloons-live.json).
+# Every 30 minutes; most runs ask Upland for nothing or for one light zone (see scripts/balloons-scan.js).
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      test_type:
+        description: "Test with another kind of asset (for example: car). Writes balloons-test.json, leaves the real list alone."
+        required: false
+        default: ""
+      max_zones:
+        description: "Test only: read at most this many zones (0 = all)"
+        required: false
+        default: "0"
+      force_full:
+        description: "Read every zone now"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: balloons
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get the data branch
+        run: |
+          if git ls-remote --exit-code --heads origin live >/dev/null 2>&1; then
+            git clone --quiet --depth 1 --branch live "https://github.com/${GITHUB_REPOSITORY}.git" live-data
+          else
+            mkdir live-data
+            git -C live-data init --quiet -b live
+          fi
+
+      - name: Read the balloons
+        env:
+          TEST_TYPE: ${{ inputs.test_type }}
+          MAX_ZONES: ${{ inputs.max_zones }}
+          FORCE_FULL: ${{ inputs.force_full }}
+        run: |
+          args=(--data live-data --boxes balloons.json)
+          if [ -n "$TEST_TYPE" ]; then args+=(--test-type "$TEST_TYPE" --max-zones "${MAX_ZONES:-0}" --max-sheets 3 --out balloons-test.json --state state-test.json); fi
+          if [ "$FORCE_FULL" = "true" ]; then args+=(--force-full); fi
+          node scripts/balloons-scan.js "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish on the data branch
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd live-data
+          if [ -z "$(git status --porcelain)" ]; then echo "nothing to publish"; exit 0; fi
+          git config user.name "Achini Metaventures"
+          git config user.email "AchiniMetaventures@users.noreply.github.com"
+          git checkout --quiet --orphan publish || git checkout --quiet -b publish
+          git add -A
+          git commit --quiet -m "Balloons data"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" publish:live
