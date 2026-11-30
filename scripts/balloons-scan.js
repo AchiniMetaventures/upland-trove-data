@@ -43,7 +43,7 @@ function parseArgs(argv) {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch (e) { return fallback; } };
-const writeJson = (file, value) => fs.writeFileSync(file, JSON.stringify(value, null, 1) + "\n");
+const writeJson = (file, value) => { fs.writeFileSync(file + ".tmp", JSON.stringify(value, null, 1) + "\n"); fs.renameSync(file + ".tmp", file); };
 
 class Refusal extends Error {
   constructor(message, status, retryAfter) { super(message); this.refusal = true; this.status = status; this.retryAfter = Number(retryAfter) || 0; }
@@ -52,10 +52,11 @@ class Refusal extends Error {
 /** One GET, one attempt. Anything but a JSON 200 is a refusal: the run stops. */
 async function get(urlPath) {
   let response;
-  try { response = await fetch(API + urlPath, { headers: { Accept: "application/json" } }); }
+  try { response = await fetch(API + urlPath, { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(30000) }); }
   catch (e) { throw new Refusal("could not reach Upland", 0, 0); }
   if (response.status !== 200) throw new Refusal("HTTP " + response.status, response.status, response.headers.get("retry-after"));
-  const text = await response.text();
+  let text;
+  try { text = await response.text(); } catch (e) { throw new Refusal("answer cut off", 0, 0); }
   try { return { data: JSON.parse(text), bytes: Buffer.byteLength(text) }; }
   catch (e) { throw new Refusal("answer is not JSON", 200, 0); }
 }
@@ -85,8 +86,10 @@ const mapPath = (b) => "/api/map?north=" + b[1] + "&south=" + b[0] + "&east=" + 
 
 function balloonsOf(list, testType) {
   const out = [];
-  for (const prop of Array.isArray(list) ? list : (list && Array.isArray(list.properties) ? list.properties : [])) {
-    for (const m of (prop && prop.models) || []) {
+  const props = Array.isArray(list) ? list : (list && Array.isArray(list.properties) ? list.properties : null);
+  if (!props) throw new Refusal("map answer is not a property list", 200, 0);
+  for (const prop of props) {
+    for (const m of Array.isArray(prop && prop.models) ? prop.models : []) {
       if (!m) continue;
       const hit = testType ? m.modelType === testType : (m.modelType === "floating" && IS_BALLOON.test(String(m.model)));
       if (hit) { out.push({ propId: String(prop.prop_id), model: String(m.model || (m.lods && m.lods[0] && m.lods[0].modelUrl) || "") }); break; }
@@ -122,7 +125,8 @@ async function main() {
   if (o.maxZones) zones = zones.slice(0, o.maxZones);
 
   const state = Object.assign({ version: 1, lastFull: 0, lastCheck: 0, backoffUntil: 0, balloons: {}, zoneBytes: {}, zoneBalloons: {}, sheets: {} }, readJson(file(o.state), {}));
-  const observe = (entry) => { fs.appendFileSync(file("observations.jsonl"), JSON.stringify(Object.assign({ t: iso() }, entry)) + "\n"); trimObservations(file("observations.jsonl")); };
+  const obsFile = file(o.testType ? "observations-test.jsonl" : "observations.jsonl");
+  const observe = (entry) => { fs.appendFileSync(obsFile, JSON.stringify(Object.assign({ t: iso() }, entry)) + "\n"); trimObservations(obsFile); };
   const save = () => writeJson(file(o.state), state);
 
   if (state.backoffUntil > now) { console.log("paused until " + new Date(state.backoffUntil).toISOString() + ": nothing asked"); return; }
@@ -180,17 +184,19 @@ async function main() {
     // property sheets: only for balloons not read before (an address and its city never change)
     const need = [...found.keys()].filter((id) => !state.sheets[id]);
     const limited = o.maxSheets ? need.slice(0, o.maxSheets) : need;
+    const sheetsNoCity = {};
     const sheetRun = await pool(limited, PARALLEL, async (id) => {
       const { data } = await get("/api/properties/" + encodeURIComponent(id));
       const c = data && (data.city && typeof data.city === "object" ? data.city.name : data.city) || (data && data.city_name) || "";
-      state.sheets[id] = { a: String((data && data.full_address) || "").trim(), c: typeof c === "string" ? c.trim() : "" };
+      const sheet = { a: String((data && data.full_address) || "").trim(), c: typeof c === "string" ? c.trim() : "" };
+      if (sheet.c) state.sheets[id] = sheet; else sheetsNoCity[id] = sheet; // no city: asked again at the next full read
     });
     const sheetFailure = sheetRun.failure;
 
     // the list: each balloon under its real city
     const byCity = new Map(cityNames.map((n) => [n, []]));
     for (const [id, f] of found) {
-      const sheet = state.sheets[id];
+      const sheet = state.sheets[id] || sheetsNoCity[id];
       const city = canonicalCity((sheet && sheet.c) || f.boxCity, cityNames);
       if (!byCity.has(city)) byCity.set(city, []);
       byCity.get(city).push({ propId: id, model: f.model, address: (sheet && sheet.a) || "" });
@@ -198,8 +204,8 @@ async function main() {
     const out = { schemaVersion: 1, scannedAt: iso(), checkedAt: iso(), freshUntil: new Date(Date.now() + (found.size ? FRESH_KNOWN_MIN : FRESH_EMPTY_MIN) * 60000).toISOString(), complete: !sheetFailure, cities: [...byCity].map(([name, balloons]) => ({ name, balloons: balloons.sort((a, z) => a.model.localeCompare(z.model) || a.propId.localeCompare(z.propId)) })) };
     writeJson(file(o.out), out);
     state.balloons = Object.fromEntries([...found].map(([id, f]) => [id, { zone: f.zone }]));
-    state.lastFull = Date.now();
-    state.lastCheck = state.lastFull;
+    state.lastFull = sheetFailure ? 0 : Date.now(); // incomplete: the next run reads everything again (known sheets are not asked twice)
+    state.lastCheck = Date.now();
     // keep the sheet cache small: only balloons seen now or recently
     const ids = Object.keys(state.sheets);
     if (ids.length > 600) for (const id of ids.slice(0, ids.length - 600)) delete state.sheets[id];
