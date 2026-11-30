@@ -1,37 +1,48 @@
 name: Balloons
 
-# Reads where the hot air balloons are and publishes a small list on the "live" branch (balloons-live.json).
-# Every 30 minutes; most runs ask Upland for nothing or for one light zone (see scripts/balloons-scan.js).
+# Hot air balloons. All the balloons move at the same minute of every hour (minute 11).
+# - Runs at minute 20 and 45 of every hour. When switched off it asks Upland for nothing.
+# - When switched on it waits (no request), looks at one light zone every minute around minute 11,
+#   and as soon as the balloons have moved reads the whole city once and publishes the list (branch "live").
+# - To switch on or off and to choose the city: Actions > Balloons > Run workflow.
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "20,45 * * * *"
   workflow_dispatch:
     inputs:
+      switch:
+        description: "Switch the balloon reader"
+        type: choice
+        options: ["no change", "on", "off"]
+        default: "no change"
+      city:
+        description: "City to watch (used when switching on)"
+        type: choice
+        options: ["Istanbul", "Miami + Miami Beach"]
+        default: "Istanbul"
       test_type:
-        description: "Test with another kind of asset (for example: car). Writes balloons-test.json, leaves the real list alone."
+        description: "Advanced test with another asset (for example car). Leave empty."
         required: false
         default: ""
       max_zones:
-        description: "Test only: read at most this many zones (0 = all)"
+        description: "Advanced test: read at most this many zones. Leave 0."
         required: false
         default: "0"
-      force_full:
-        description: "Read every zone now"
-        type: boolean
-        required: false
-        default: false
 
 permissions:
   contents: write
 
 concurrency:
   group: balloons
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'workflow_dispatch' }}   # a manual change stops a waiting run and takes over
 
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      BALLOON_PUBLISH: bash scripts/publish-live.sh
     steps:
       - uses: actions/checkout@v4
 
@@ -44,27 +55,22 @@ jobs:
             git -C live-data init --quiet -b live
           fi
 
+      - name: Apply the switch
+        env:
+          SWITCH: ${{ inputs.switch }}
+          CITY: ${{ inputs.city }}
+        run: |
+          node scripts/balloons-control.js --data live-data --switch "${SWITCH:-no change}" --city "${CITY:-Istanbul}"
+
       - name: Read the balloons
         env:
           TEST_TYPE: ${{ inputs.test_type }}
           MAX_ZONES: ${{ inputs.max_zones }}
-          FORCE_FULL: ${{ inputs.force_full }}
         run: |
-          args=(--data live-data --boxes balloons.json)
-          if [ -n "$TEST_TYPE" ]; then args+=(--test-type "$TEST_TYPE" --max-zones "${MAX_ZONES:-0}" --max-sheets 3 --out balloons-test.json --state state-test.json); fi
-          if [ "$FORCE_FULL" = "true" ]; then args+=(--force-full); fi
+          args=(--data live-data --boxes balloons.json --cycle)
+          if [ -n "$TEST_TYPE" ]; then args=(--data live-data --boxes balloons.json --test-type "$TEST_TYPE" --max-zones "${MAX_ZONES:-0}" --max-sheets 3 --out balloons-test.json --state state-test.json --force-full); fi
           node scripts/balloons-scan.js "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Publish on the data branch
         if: always()
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          cd live-data
-          if [ -z "$(git status --porcelain)" ]; then echo "nothing to publish"; exit 0; fi
-          git config user.name "Achini Metaventures"
-          git config user.email "AchiniMetaventures@users.noreply.github.com"
-          git checkout --quiet --orphan publish || git checkout --quiet -b publish
-          git add -A
-          git commit --quiet -m "Balloons data"
-          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" publish:live
+        run: bash scripts/publish-live.sh

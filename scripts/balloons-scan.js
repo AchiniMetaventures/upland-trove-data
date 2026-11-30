@@ -9,6 +9,10 @@
 //   - balloons known: reads only the lightest zone that holds one; a change there, or an old full read, starts a full read;
 //   - a full read lists the balloons of every zone, then reads the property sheet of each new balloon (real city, address);
 //   - a refusal (429, 403, 503, a page that is not JSON) stops everything and pauses the next runs.
+//
+// Event mode (--cycle): the balloons all move at the same minute of every hour (minute 11). control.json (set on GitHub: on/off and the
+// city) says what to watch. A run waits without asking Upland anything, looks at the lightest zone once a minute around that minute,
+// and as soon as the balloons have moved reads the whole city once and publishes.
 "use strict";
 
 const fs = require("fs");
@@ -23,13 +27,23 @@ const BACKOFF_MIN = 15;          // pause after a refusal (or what Retry-After s
 const FRESH_KNOWN_MIN = 90;      // balloons known: the file counts as fresh this long after a check
 const FRESH_EMPTY_MIN = 150;     // no balloon known: this long after a full read
 const OBSERVATION_LINES = 4000;
+const WINDOW_MIN = Number(process.env.BALLOON_WINDOW_MIN) || 21;   // event mode: look until this many minutes after the change minute
+const LEAD_S = process.env.BALLOON_LEAD_S === undefined ? 60 : Number(process.env.BALLOON_LEAD_S); // start looking this long before it
+const POLL_MS = Number(process.env.BALLOON_POLL_MS) || 60000;      // event mode: one light look per minute
+const MAX_WAIT_MIN = Number(process.env.BALLOON_MAX_WAIT_MIN) || 30; // never sit and wait longer than this (the next run takes over)
+const PROBE_FAST_MS = Number(process.env.BALLOON_PROBE_FAST_MS) || 5000;   // watching one balloon: a look every 5 s for the first minutes
+const PROBE_SLOW_MS = Number(process.env.BALLOON_PROBE_SLOW_MS) || 30000; // then every 30 s until the window closes
+const PROBE_FAST_MIN = Number(process.env.BALLOON_PROBE_FAST_MIN) || 4;   // minutes after the change minute that stay fast
+const PROBE_DEG = 0.0008;        // half side of the tiny rectangle around the watched balloon (about 90 m)
+const DEFAULT_MINUTE = Number(process.env.BALLOON_CHANGE_MINUTE) || 11;
 const IS_BALLOON = /balloon|blimp|airship|zeppelin/i;
 
 function parseArgs(argv) {
-  const o = { data: "live-data", boxes: "balloons.json", out: "balloons-live.json", state: "state.json", forceFull: false, testType: "", maxZones: 0, maxSheets: 0 };
+  const o = { data: "live-data", boxes: "balloons.json", out: "balloons-live.json", state: "state.json", forceFull: false, cycle: false, testType: "", maxZones: 0, maxSheets: 0 };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--force-full") o.forceFull = true;
+    else if (a === "--cycle") o.cycle = true;
     else if (a === "--data") o.data = argv[++i];
     else if (a === "--boxes") o.boxes = argv[++i];
     else if (a === "--out") o.out = argv[++i];
@@ -92,7 +106,11 @@ function balloonsOf(list, testType) {
     for (const m of Array.isArray(prop && prop.models) ? prop.models : []) {
       if (!m) continue;
       const hit = testType ? m.modelType === testType : (m.modelType === "floating" && IS_BALLOON.test(String(m.model)));
-      if (hit) { out.push({ propId: String(prop.prop_id), model: String(m.model || (m.lods && m.lods[0] && m.lods[0].modelUrl) || "") }); break; }
+      if (hit) {
+        const lat = Number(Number.isFinite(Number(m.lat)) && m.lat !== null ? m.lat : prop.centerlat), lng = Number(Number.isFinite(Number(m.lng)) && m.lng !== null ? m.lng : prop.centerlng);
+        out.push({ propId: String(prop.prop_id), model: String(m.model || (m.lods && m.lods[0] && m.lods[0].modelUrl) || ""), lat: Number.isFinite(lat) ? lat : null, lng: Number.isFinite(lng) ? lng : null });
+        break;
+      }
     }
   }
   return out;
@@ -111,63 +129,64 @@ function trimObservations(file) {
   } catch (e) { /* none yet */ }
 }
 
+const { execSync } = require("child_process");
+
 async function main() {
   const o = parseArgs(process.argv.slice(2));
   fs.mkdirSync(o.data, { recursive: true });
   const file = (n) => path.join(o.data, n);
-  const now = Date.now();
   const iso = () => new Date().toISOString();
   const cfg = readJson(o.boxes, null);
   if (!cfg || !Array.isArray(cfg.cities)) throw new Error("no city list in " + o.boxes);
   const cityNames = cfg.cities.map((c) => c.name);
+
+  // event mode: what to watch comes from control.json (on/off and the cities), written from GitHub
+  const control = o.cycle ? readJson(file("control.json"), { on: false }) : null;
+  let active = cfg.cities.map((c) => c.name);
+  if (o.cycle) {
+    if (!control || control.on !== true) { console.log("switched off: nothing asked"); return; }
+    active = (Array.isArray(control.cities) ? control.cities : []).filter((n) => cityNames.includes(n));
+    if (!active.length) { console.log("control.json names no known city: nothing asked"); return; }
+  }
   let zones = [];
-  for (const c of cfg.cities) for (const b of c.boxes) zones.push({ city: c.name, box: b, key: zoneKey(b) });
+  for (const c of cfg.cities) if (active.includes(c.name)) for (const b of c.boxes) zones.push({ city: c.name, box: b, key: zoneKey(b) });
   if (o.maxZones) zones = zones.slice(0, o.maxZones);
 
-  const state = Object.assign({ version: 1, lastFull: 0, lastCheck: 0, backoffUntil: 0, balloons: {}, zoneBytes: {}, zoneBalloons: {}, sheets: {} }, readJson(file(o.state), {}));
+  const state = Object.assign({ version: 1, lastFull: 0, lastCheck: 0, backoffUntil: 0, active: "", balloons: {}, zoneBytes: {}, zoneBalloons: {}, sheets: {} }, readJson(file(o.state), {}));
   const obsFile = file(o.testType ? "observations-test.jsonl" : "observations.jsonl");
   const observe = (entry) => { fs.appendFileSync(obsFile, JSON.stringify(Object.assign({ t: iso() }, entry)) + "\n"); trimObservations(obsFile); };
   const save = () => writeJson(file(o.state), state);
+  const minute = o.cycle && Number.isFinite(Number(control.minute)) && control.minute >= 0 && control.minute < 60 ? Number(control.minute) : DEFAULT_MINUTE;
+  const slots = (t) => { const d = new Date(t); d.setUTCMinutes(minute, 0, 0); const s = d.getTime(); const last = s <= t ? s : s - 3600000; return { last, next: last + 3600000 }; };
+  const publish = () => { const cmd = process.env.BALLOON_PUBLISH; if (!cmd) return; try { execSync(cmd, { stdio: "inherit" }); } catch (e) { console.error("publish failed: " + e.message); } };
+  const freshUntil = (size) => new Date(o.cycle ? slots(Date.now()).next : Date.now() + (size ? FRESH_KNOWN_MIN : FRESH_EMPTY_MIN) * 60000).toISOString();
 
-  if (state.backoffUntil > now) { console.log("paused until " + new Date(state.backoffUntil).toISOString() + ": nothing asked"); return; }
+  if (state.backoffUntil > Date.now()) { console.log("paused until " + new Date(state.backoffUntil).toISOString() + ": nothing asked"); return; }
 
-  const known = Object.keys(state.balloons);
-  const minutesSince = (t) => (now - t) / 60000;
-  let mode;
-  if (o.forceFull) mode = "full";
-  else if (!known.length) mode = minutesSince(state.lastFull) >= EMPTY_EVERY_MIN ? "full" : "skip";
-  else mode = minutesSince(state.lastFull) >= FULL_EVERY_MIN ? "full" : "check";
-
-  try {
-    if (mode === "skip") { console.log("no balloon known, last full read " + Math.round(minutesSince(state.lastFull)) + " min ago: nothing asked"); return; }
-
-    if (mode === "check") {
-      // the lightest zone that holds a known balloon
-      const held = zones.filter((z) => (state.zoneBalloons[z.key] || []).length);
-      held.sort((a, z) => (state.zoneBytes[a.key] || 1e12) - (state.zoneBytes[z.key] || 1e12));
-      if (!held.length) mode = "full";
-      else {
-        const z = held[0];
-        const { data, bytes } = await get(mapPath(z.box));
-        state.zoneBytes[z.key] = bytes;
-        const now1 = balloonsOf(data, o.testType).map((b) => b.propId).sort();
-        const before = (state.zoneBalloons[z.key] || []).slice().sort();
-        state.lastCheck = Date.now();
-        if (JSON.stringify(now1) === JSON.stringify(before)) {
-          observe({ mode: "check", zone: z.key, changed: false, ids: now1 });
-          save();
-          const live = readJson(file(o.out), null);
-          if (live) { live.checkedAt = iso(); live.freshUntil = new Date(Date.now() + FRESH_KNOWN_MIN * 60000).toISOString(); writeJson(file(o.out), live); }
-          console.log("check: zone " + z.key + " unchanged (" + now1.length + " balloons)");
-          return;
-        }
-        observe({ mode: "check", zone: z.key, changed: true, before, ids: now1 });
-        console.log("check: zone " + z.key + " changed, full read");
-        mode = "full";
-      }
+  /** One light look: the lightest zone that holds a known balloon. Returns true when its balloons changed. */
+  async function lightLook() {
+    const held = zones.filter((z) => (state.zoneBalloons[z.key] || []).length);
+    held.sort((a, z) => (state.zoneBytes[a.key] || 1e12) - (state.zoneBytes[z.key] || 1e12));
+    if (!held.length) return true;
+    const z = held[0];
+    const { data, bytes } = await get(mapPath(z.box));
+    state.zoneBytes[z.key] = bytes;
+    const now1 = balloonsOf(data, o.testType).map((b) => b.propId).sort();
+    const before = (state.zoneBalloons[z.key] || []).slice().sort();
+    state.lastCheck = Date.now();
+    if (JSON.stringify(now1) === JSON.stringify(before)) {
+      const live = readJson(file(o.out), null);
+      if (live) { live.checkedAt = iso(); live.freshUntil = freshUntil(true); writeJson(file(o.out), live); }
+      console.log("look: zone " + z.key + " unchanged (" + now1.length + " balloons)");
+      return false;
     }
+    observe({ mode: "check", zone: z.key, changed: true, before, ids: now1, minuteOfHour: new Date().getUTCMinutes() });
+    console.log("look: zone " + z.key + " changed");
+    return true;
+  }
 
-    // full read
+  /** Reads every zone, then the sheet of each new balloon, and writes the public list. */
+  async function fullRead() {
     const found = new Map(); // propId -> { model, zone }
     const zoneBalloons = {}, zoneBytes = {};
     const { failure } = await pool(zones, PARALLEL, async (z) => {
@@ -175,7 +194,7 @@ async function main() {
       zoneBytes[z.key] = bytes;
       const list = balloonsOf(data, o.testType);
       zoneBalloons[z.key] = list.map((b) => b.propId);
-      for (const b of list) if (!found.has(b.propId)) found.set(b.propId, { model: b.model, zone: z.key, boxCity: z.city });
+      for (const b of list) if (!found.has(b.propId)) found.set(b.propId, { model: b.model, zone: z.key, boxCity: z.city, lat: b.lat, lng: b.lng });
     });
     if (failure) throw failure;
     Object.assign(state.zoneBytes, zoneBytes);
@@ -193,26 +212,106 @@ async function main() {
     });
     const sheetFailure = sheetRun.failure;
 
-    // the list: each balloon under its real city
-    const byCity = new Map(cityNames.map((n) => [n, []]));
+    // the list: each balloon under its real city (every city of the watched group is listed, even when empty)
+    const byCity = new Map(active.map((n) => [n, []]));
     for (const [id, f] of found) {
       const sheet = state.sheets[id] || sheetsNoCity[id];
       const city = canonicalCity((sheet && sheet.c) || f.boxCity, cityNames);
       if (!byCity.has(city)) byCity.set(city, []);
       byCity.get(city).push({ propId: id, model: f.model, address: (sheet && sheet.a) || "" });
     }
-    const out = { schemaVersion: 1, scannedAt: iso(), checkedAt: iso(), freshUntil: new Date(Date.now() + (found.size ? FRESH_KNOWN_MIN : FRESH_EMPTY_MIN) * 60000).toISOString(), complete: !sheetFailure, cities: [...byCity].map(([name, balloons]) => ({ name, balloons: balloons.sort((a, z) => a.model.localeCompare(z.model) || a.propId.localeCompare(z.propId)) })) };
+    const out = { schemaVersion: 1, scannedAt: iso(), checkedAt: iso(), freshUntil: freshUntil(found.size), complete: !sheetFailure, cities: [...byCity].map(([name, balloons]) => ({ name, balloons: balloons.sort((a, z) => a.model.localeCompare(z.model) || a.propId.localeCompare(z.propId)) })) };
     writeJson(file(o.out), out);
-    state.balloons = Object.fromEntries([...found].map(([id, f]) => [id, { zone: f.zone }]));
+    state.balloons = Object.fromEntries([...found].map(([id, f]) => [id, { zone: f.zone, lat: f.lat, lng: f.lng }]));
+    state.probeOk = null; // checked again after this read
     state.lastFull = sheetFailure ? 0 : Date.now(); // incomplete: the next run reads everything again (known sheets are not asked twice)
     state.lastCheck = Date.now();
-    // keep the sheet cache small: only balloons seen now or recently
     const ids = Object.keys(state.sheets);
     if (ids.length > 600) for (const id of ids.slice(0, ids.length - 600)) delete state.sheets[id];
-    observe({ mode: "full", count: found.size, zones: zones.length, bytes: Object.values(zoneBytes).reduce((a, b) => a + b, 0), balloons: [...found].map(([id, f]) => ({ id, zone: f.zone })) });
+    observe({ mode: "full", count: found.size, zones: zones.length, bytes: Object.values(zoneBytes).reduce((a, b) => a + b, 0), minuteOfHour: new Date().getUTCMinutes(), balloons: [...found].map(([id, f]) => ({ id, zone: f.zone })) });
     save();
     console.log("full read: " + found.size + " balloons in " + zones.length + " zones" + (sheetFailure ? " (property sheets incomplete: " + sheetFailure.message + ")" : ""));
     if (sheetFailure) throw sheetFailure;
+  }
+
+  /** The tiny look: a rectangle of about 180 m around one balloon. true = the balloon is still there. */
+  async function probeLook() {
+    const id = state.probeId;
+    const pos = state.balloons[id];
+    const box = [pos.lat - PROBE_DEG, pos.lat + PROBE_DEG, pos.lng - PROBE_DEG, pos.lng + PROBE_DEG];
+    const { data } = await get(mapPath(box));
+    return balloonsOf(data, o.testType).some((b) => b.propId === id);
+  }
+  /** Picks the balloon to watch and checks that the tiny look sees it (right after a full read, nothing has moved). */
+  async function calibrate() {
+    const id = Object.keys(state.balloons).find((k) => Number.isFinite(state.balloons[k].lat) && Number.isFinite(state.balloons[k].lng));
+    state.probeId = id || "";
+    state.probeOk = false;
+    if (!id) return;
+    state.probeOk = await probeLook();
+    observe({ mode: "probe-check", id, ok: state.probeOk });
+    console.log("tiny look on balloon " + id + ": " + (state.probeOk ? "works" : "does not see it, the zone look is used instead"));
+  }
+
+  /** Looks until `deadline`; on a change reads the city, publishes and returns true. */
+  async function watch(deadline, around) {
+    let looks = 0;
+    const tiny = state.probeOk === true && state.probeId && state.balloons[state.probeId];
+    for (;;) {
+      looks++;
+      let changed;
+      if (tiny) { changed = !(await probeLook()); state.lastCheck = Date.now(); if (!changed) { const live = readJson(file(o.out), null); if (live) { live.checkedAt = iso(); live.freshUntil = freshUntil(true); writeJson(file(o.out), live); } } else observe({ mode: "check", probe: state.probeId, changed: true, minuteOfHour: new Date().getUTCMinutes() }); }
+      else changed = await lightLook();
+      if (changed) { await fullRead(); await calibrate(); save(); publish(); observe({ mode: "window", looks, changed: true, tiny: Boolean(tiny) }); save(); return true; }
+      save();
+      const every = tiny ? (Date.now() < around + PROBE_FAST_MIN * 60000 ? PROBE_FAST_MS : PROBE_SLOW_MS) : POLL_MS;
+      if (Date.now() + every > deadline) { observe({ mode: "window", looks, changed: false, tiny: Boolean(tiny) }); save(); return false; }
+      await sleep(every);
+    }
+  }
+
+  try {
+    if (o.cycle) {
+      const key = active.join("|");
+      let needFull = state.lastFull === 0;
+      if (state.active !== key) { Object.assign(state, { active: key, balloons: {}, zoneBalloons: {}, zoneBytes: {}, lastFull: 0, lastCheck: 0 }); needFull = true; }
+      if (control.updatedAt && Date.parse(control.updatedAt) > state.lastFull) needFull = true;
+      if (needFull) { console.log("switched on or changed: full read"); await fullRead(); await calibrate(); save(); publish(); }
+      else if (state.probeOk === null || state.probeOk === undefined) { await calibrate(); save(); }
+      const { last, next } = slots(Date.now());
+      const waitMs = (target) => target - Date.now();
+      if (!Object.keys(state.balloons).length) {
+        // nothing to follow: one full read just after the next change minute (or now if it was missed)
+        if (state.lastFull < last + 60000 && Date.now() >= last + 90000) { console.log("no balloon known: reading after the last change time"); await fullRead(); publish(); return; }
+        if (waitMs(next + 90000) <= MAX_WAIT_MIN * 60000) { await sleep(waitMs(next + 90000)); await fullRead(); publish(); }
+        else console.log("no balloon known: nothing to do before the next change time");
+        return;
+      }
+      if (state.lastCheck < last) { console.log("not looked since the last change time: looking now"); if (await watch(Math.max(last + WINDOW_MIN * 60000, Date.now() + 1), last)) return; }
+      if (waitMs(next - LEAD_S * 1000) <= MAX_WAIT_MIN * 60000) {
+        console.log("waiting for the next change time (no request)");
+        await sleep(waitMs(next - LEAD_S * 1000));
+        await watch(next + WINDOW_MIN * 60000, next);
+      } else console.log("next change time is far: nothing to do now");
+      save();
+      return;
+    }
+
+    // plain run (manual or test): the earlier behaviour
+    const known = Object.keys(state.balloons);
+    const minutesSince = (t) => (Date.now() - t) / 60000;
+    let mode;
+    if (o.forceFull) mode = "full";
+    else if (!known.length) mode = minutesSince(state.lastFull) >= EMPTY_EVERY_MIN ? "full" : "skip";
+    else mode = minutesSince(state.lastFull) >= FULL_EVERY_MIN ? "full" : "check";
+    if (mode === "skip") { console.log("no balloon known, last full read " + Math.round(minutesSince(state.lastFull)) + " min ago: nothing asked"); return; }
+    if (mode === "check") {
+      const changed = await lightLook();
+      save();
+      if (!changed) return;
+    }
+    await fullRead();
+    if (o.testType) { await calibrate(); save(); } // test run: also tries the tiny look on one object
   } catch (e) {
     if (e && e.refusal) {
       const pause = Math.max(BACKOFF_MIN * 60000, e.retryAfter * 1000);
