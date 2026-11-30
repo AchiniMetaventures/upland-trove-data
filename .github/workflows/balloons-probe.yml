@@ -1,0 +1,16 @@
+name: Balloons probe
+
+# Manual run only: checks that Upland's public map can be read from GitHub's servers (two requests, nothing is written).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/balloons-probe.js
