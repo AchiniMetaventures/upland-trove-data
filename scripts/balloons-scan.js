@@ -74,11 +74,12 @@ class Refusal extends Error {
 /** One GET, one attempt. Anything but a JSON 200 is a refusal: the run stops. */
 async function get(urlPath) {
   let response;
-  try { response = await fetch(API + urlPath, { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(30000) }); }
-  catch (e) { throw new Refusal("could not reach Upland", 0, 0); }
+  const t0 = Date.now();
+  try { response = await fetch(API + urlPath, { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(60000) }); }
+  catch (e) { throw new Refusal("could not reach Upland (" + ((e && e.cause && (e.cause.code || e.cause.message)) || (e && (e.name || e.message)) || "error") + " after " + (Date.now() - t0) + " ms)", 0, 0); }
   if (response.status !== 200) throw new Refusal("HTTP " + response.status, response.status, response.headers.get("retry-after"));
   let text;
-  try { text = await response.text(); } catch (e) { throw new Refusal("answer cut off", 0, 0); }
+  try { text = await response.text(); } catch (e) { throw new Refusal("answer cut off (" + ((e && (e.name || e.message)) || "error") + " after " + (Date.now() - t0) + " ms)", 0, 0); }
   try { return { data: JSON.parse(text), bytes: Buffer.byteLength(text) }; }
   catch (e) { throw new Refusal("answer is not JSON", 200, 0); }
 }
@@ -182,7 +183,8 @@ async function main() {
   const publish = () => { const cmd = process.env.BALLOON_PUBLISH; if (!cmd) return; try { execSync(cmd, { stdio: "inherit" }); } catch (e) { console.error("publish failed: " + e.message); } };
   const freshUntil = (size) => new Date(o.cycle || o.now ? slots(Date.now()).next : Date.now() + (size ? FRESH_KNOWN_MIN : FRESH_EMPTY_MIN) * 60000).toISOString();
 
-  if (state.backoffUntil > Date.now()) { console.log("paused until " + new Date(state.backoffUntil).toISOString() + ": nothing asked"); return; }
+  // a signal from the watcher goes ahead of a pause caused only by a missing answer, never of a refusal by Upland
+  if (state.backoffUntil > Date.now() && !(o.now && state.backoffNetwork)) { console.log("paused until " + new Date(state.backoffUntil).toISOString() + ": nothing asked"); return; }
 
   /** One light look: the lightest zone that holds a known balloon. Returns true when its balloons changed. */
   async function lightLook() {
@@ -343,8 +345,10 @@ async function main() {
     if (o.testType) { await calibrate(); save(); } // test run: also tries the tiny look on one object
   } catch (e) {
     if (e && e.refusal) {
-      const pause = Math.max(BACKOFF_MIN * 60000, e.retryAfter * 1000);
+      const network = e.status === 0; // no answer at all (not a refusal by Upland): shorter pause
+      const pause = Math.max((network ? 3 : BACKOFF_MIN) * 60000, e.retryAfter * 1000);
       state.backoffUntil = Date.now() + pause;
+      state.backoffNetwork = network;
       observe({ mode: "refused", status: e.status, message: e.message, pauseMin: Math.round(pause / 60000) });
       save();
       console.error("refused (" + e.message + "): stopped, next runs paused for " + Math.round(pause / 60000) + " min");
