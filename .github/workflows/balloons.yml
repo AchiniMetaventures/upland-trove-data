@@ -20,6 +20,26 @@ on:
         type: choice
         options: ["Istanbul", "Miami + Miami Beach"]
         default: "Istanbul"
+      read_now:
+        description: "Signal from Achini Lab: read the cities below right now and publish (leave unchecked by hand)"
+        type: boolean
+        default: false
+      read_cities:
+        description: "Signal: city names, comma separated"
+        required: false
+        default: ""
+      read_zones:
+        description: "Signal: map rectangles as JSON [[south,north,west,east],...] (empty = use balloons.json)"
+        required: false
+        default: ""
+      read_parallel:
+        description: "Signal: requests at the same time (1 to 10)"
+        required: false
+        default: "5"
+      read_minute:
+        description: "Signal: minute of the hour when the balloons move"
+        required: false
+        default: "11"
       test_type:
         description: "Advanced test with another asset (for example car). Leave empty."
         required: false
@@ -66,9 +86,18 @@ jobs:
         env:
           TEST_TYPE: ${{ inputs.test_type }}
           MAX_ZONES: ${{ inputs.max_zones }}
+          READ_NOW: ${{ inputs.read_now }}
+          READ_CITIES: ${{ inputs.read_cities }}
+          READ_ZONES: ${{ inputs.read_zones }}
+          READ_PARALLEL: ${{ inputs.read_parallel }}
+          READ_MINUTE: ${{ inputs.read_minute }}
         run: |
           args=(--data live-data --boxes balloons.json --cycle)
-          if [ -n "$TEST_TYPE" ]; then args=(--data live-data --boxes balloons.json --test-type "$TEST_TYPE" --max-zones "${MAX_ZONES:-0}" --max-sheets 3 --out balloons-test.json --state state-test.json --force-full); fi
+          if [ "$READ_NOW" = "true" ]; then
+            args=(--data live-data --boxes balloons.json --now --cities "$READ_CITIES" --parallel "${READ_PARALLEL:-5}" --minute "${READ_MINUTE:-11}")
+            if [ -n "$READ_ZONES" ]; then args+=(--zones "$READ_ZONES"); fi
+          fi
+          if [ -n "$TEST_TYPE" ] && [ "$READ_NOW" != "true" ]; then args=(--data live-data --boxes balloons.json --test-type "$TEST_TYPE" --max-zones "${MAX_ZONES:-0}" --max-sheets 3 --out balloons-test.json --state state-test.json --force-full); fi
           node scripts/balloons-scan.js "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Publish on the data branch

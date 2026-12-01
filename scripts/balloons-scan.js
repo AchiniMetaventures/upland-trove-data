@@ -10,6 +10,9 @@
 //   - a full read lists the balloons of every zone, then reads the property sheet of each new balloon (real city, address);
 //   - a refusal (429, 403, 503, a page that is not JSON) stops everything and pauses the next runs.
 //
+// Signal mode (--now --cities "A,B" [--zones JSON] [--parallel N] [--minute M]): a watcher (Achini Lab) saw the balloons move and asks for
+// one full read right now. Zones come with the signal or from the city list; the list is published and the run ends.
+//
 // Event mode (--cycle): the balloons all move at the same minute of every hour (minute 11). control.json (set on GitHub: on/off and the
 // city) says what to watch. A run waits without asking Upland anything, looks at the lightest zone once a minute around that minute,
 // and as soon as the balloons have moved reads the whole city once and publishes.
@@ -19,7 +22,7 @@ const fs = require("fs");
 const path = require("path");
 
 const API = process.env.UPLAND_API || "https://api.prod.upland.me";
-const PARALLEL = Number(process.env.BALLOON_PARALLEL) || 3;
+let PARALLEL = Number(process.env.BALLOON_PARALLEL) || 3;
 const GAP_MS = Number(process.env.BALLOON_GAP_MS) || 300;
 const FULL_EVERY_MIN = 60;       // balloons known: a full read at least this often
 const EMPTY_EVERY_MIN = 120;     // no balloon known: a full read this often
@@ -39,11 +42,16 @@ const DEFAULT_MINUTE = Number(process.env.BALLOON_CHANGE_MINUTE) || 11;
 const IS_BALLOON = /balloon|blimp|airship|zeppelin/i;
 
 function parseArgs(argv) {
-  const o = { data: "live-data", boxes: "balloons.json", out: "balloons-live.json", state: "state.json", forceFull: false, cycle: false, testType: "", maxZones: 0, maxSheets: 0 };
+  const o = { data: "live-data", boxes: "balloons.json", out: "balloons-live.json", state: "state.json", forceFull: false, cycle: false, now: false, cities: "", zones: "", parallel: 0, minute: 0, testType: "", maxZones: 0, maxSheets: 0 };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--force-full") o.forceFull = true;
     else if (a === "--cycle") o.cycle = true;
+    else if (a === "--now") o.now = true;
+    else if (a === "--cities") o.cities = argv[++i];
+    else if (a === "--zones") o.zones = argv[++i];
+    else if (a === "--parallel") o.parallel = Number(argv[++i]) || 0;
+    else if (a === "--minute") o.minute = Number(argv[++i]) || 0;
     else if (a === "--data") o.data = argv[++i];
     else if (a === "--boxes") o.boxes = argv[++i];
     else if (a === "--out") o.out = argv[++i];
@@ -143,23 +151,36 @@ async function main() {
   // event mode: what to watch comes from control.json (on/off and the cities), written from GitHub
   const control = o.cycle ? readJson(file("control.json"), { on: false }) : null;
   let active = cfg.cities.map((c) => c.name);
-  if (o.cycle) {
+  let nowZones = null;
+  if (o.parallel) PARALLEL = Math.max(1, Math.min(10, Math.round(o.parallel)));
+  if (o.now) {
+    active = String(o.cities || "").split(",").map((n) => n.trim()).filter(Boolean).slice(0, 5);
+    if (!active.length || active.some((n) => n.length > 40 || /[^\p{L}\p{N} .'\-]/u.test(n))) throw new Error("signal: no usable city");
+    if (o.zones) {
+      let list;
+      try { list = JSON.parse(o.zones); } catch (e) { throw new Error("signal: zones are not JSON"); }
+      const okBox = (b) => Array.isArray(b) && b.length === 4 && b.every(Number.isFinite) && b[0] < b[1] && b[2] < b[3] && b[1] - b[0] <= 0.0701 && b[3] - b[2] <= 0.0701 && Math.abs(b[0]) <= 90 && Math.abs(b[1]) <= 90 && Math.abs(b[2]) <= 180 && Math.abs(b[3]) <= 180;
+      if (!Array.isArray(list) || !list.length || list.length > 80 || !list.every(okBox)) throw new Error("signal: zones refused (at most 80 rectangles of 0.07 degree)");
+      nowZones = list;
+    } else if (!active.every((n) => cityNames.includes(n))) throw new Error("signal: unknown city and no zones sent");
+  } else if (o.cycle) {
     if (!control || control.on !== true) { console.log("switched off: nothing asked"); return; }
     active = (Array.isArray(control.cities) ? control.cities : []).filter((n) => cityNames.includes(n));
     if (!active.length) { console.log("control.json names no known city: nothing asked"); return; }
   }
   let zones = [];
-  for (const c of cfg.cities) if (active.includes(c.name)) for (const b of c.boxes) zones.push({ city: c.name, box: b, key: zoneKey(b) });
+  if (nowZones) for (const b of nowZones) zones.push({ city: active[0], box: b, key: zoneKey(b) });
+  else for (const c of cfg.cities) if (active.includes(c.name)) for (const b of c.boxes) zones.push({ city: c.name, box: b, key: zoneKey(b) });
   if (o.maxZones) zones = zones.slice(0, o.maxZones);
 
   const state = Object.assign({ version: 1, lastFull: 0, lastCheck: 0, backoffUntil: 0, active: "", balloons: {}, zoneBytes: {}, zoneBalloons: {}, sheets: {} }, readJson(file(o.state), {}));
   const obsFile = file(o.testType ? "observations-test.jsonl" : "observations.jsonl");
   const observe = (entry) => { fs.appendFileSync(obsFile, JSON.stringify(Object.assign({ t: iso() }, entry)) + "\n"); trimObservations(obsFile); };
   const save = () => writeJson(file(o.state), state);
-  const minute = o.cycle && Number.isFinite(Number(control.minute)) && control.minute >= 0 && control.minute < 60 ? Number(control.minute) : DEFAULT_MINUTE;
+  const minute = o.minute >= 1 && o.minute < 60 ? o.minute : (o.cycle && Number.isFinite(Number(control.minute)) && control.minute >= 0 && control.minute < 60 ? Number(control.minute) : DEFAULT_MINUTE);
   const slots = (t) => { const d = new Date(t); d.setUTCMinutes(minute, 0, 0); const s = d.getTime(); const last = s <= t ? s : s - 3600000; return { last, next: last + 3600000 }; };
   const publish = () => { const cmd = process.env.BALLOON_PUBLISH; if (!cmd) return; try { execSync(cmd, { stdio: "inherit" }); } catch (e) { console.error("publish failed: " + e.message); } };
-  const freshUntil = (size) => new Date(o.cycle ? slots(Date.now()).next : Date.now() + (size ? FRESH_KNOWN_MIN : FRESH_EMPTY_MIN) * 60000).toISOString();
+  const freshUntil = (size) => new Date(o.cycle || o.now ? slots(Date.now()).next : Date.now() + (size ? FRESH_KNOWN_MIN : FRESH_EMPTY_MIN) * 60000).toISOString();
 
   if (state.backoffUntil > Date.now()) { console.log("paused until " + new Date(state.backoffUntil).toISOString() + ": nothing asked"); return; }
 
@@ -216,7 +237,7 @@ async function main() {
     const byCity = new Map(active.map((n) => [n, []]));
     for (const [id, f] of found) {
       const sheet = state.sheets[id] || sheetsNoCity[id];
-      const city = canonicalCity((sheet && sheet.c) || f.boxCity, cityNames);
+      const city = canonicalCity((sheet && sheet.c) || f.boxCity, cityNames.concat(active));
       if (!byCity.has(city)) byCity.set(city, []);
       byCity.get(city).push({ propId: id, model: f.model, address: (sheet && sheet.a) || "" });
     }
@@ -271,6 +292,14 @@ async function main() {
   }
 
   try {
+    if (o.now) {
+      const key = active.join("|") + (nowZones ? "#zones" : "");
+      if (state.active !== key) Object.assign(state, { active: key, balloons: {}, zoneBalloons: {}, zoneBytes: {}, lastFull: 0, lastCheck: 0 });
+      observe({ mode: "signal", cities: active, zones: zones.length, parallel: PARALLEL });
+      console.log("signal: full read of " + active.join(", ") + " (" + zones.length + " zones, " + PARALLEL + " at a time)");
+      await fullRead(); await calibrate(); save(); publish();
+      return;
+    }
     if (o.cycle) {
       const key = active.join("|");
       let needFull = state.lastFull === 0;
