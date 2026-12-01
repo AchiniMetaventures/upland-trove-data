@@ -29,7 +29,7 @@ on:
         required: false
         default: ""
       read_zones:
-        description: "Signal: map rectangles as JSON [[south,north,west,east],...] (empty = use balloons.json)"
+        description: "Signal: map rectangles as JSON [[south,north,west,east],...] (empty = use balloons.json, up to 1500)"
         required: false
         default: ""
       read_parallel:
@@ -40,6 +40,10 @@ on:
         description: "Signal: minute of the hour when the balloons move"
         required: false
         default: "11"
+      read_info:
+        description: "Signal: what the watcher says about itself (JSON), written in the log"
+        required: false
+        default: ""
       test_type:
         description: "Advanced test with another asset (for example car). Leave empty."
         required: false
@@ -91,11 +95,13 @@ jobs:
           READ_ZONES: ${{ inputs.read_zones }}
           READ_PARALLEL: ${{ inputs.read_parallel }}
           READ_MINUTE: ${{ inputs.read_minute }}
+          READ_INFO: ${{ inputs.read_info }}
         run: |
           args=(--data live-data --boxes balloons.json --cycle)
           if [ "$READ_NOW" = "true" ]; then
             args=(--data live-data --boxes balloons.json --now --cities "$READ_CITIES" --parallel "${READ_PARALLEL:-5}" --minute "${READ_MINUTE:-11}")
             if [ -n "$READ_ZONES" ]; then args+=(--zones "$READ_ZONES"); fi
+            if [ -n "$READ_INFO" ]; then args+=(--info "$READ_INFO"); fi
           fi
           if [ -n "$TEST_TYPE" ] && [ "$READ_NOW" != "true" ]; then args=(--data live-data --boxes balloons.json --test-type "$TEST_TYPE" --max-zones "${MAX_ZONES:-0}" --max-sheets 3 --out balloons-test.json --state state-test.json --force-full); fi
           node scripts/balloons-scan.js "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"

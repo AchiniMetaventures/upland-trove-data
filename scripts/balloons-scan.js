@@ -42,7 +42,7 @@ const DEFAULT_MINUTE = Number(process.env.BALLOON_CHANGE_MINUTE) || 11;
 const IS_BALLOON = /balloon|blimp|airship|zeppelin/i;
 
 function parseArgs(argv) {
-  const o = { data: "live-data", boxes: "balloons.json", out: "balloons-live.json", state: "state.json", forceFull: false, cycle: false, now: false, cities: "", zones: "", parallel: 0, minute: 0, testType: "", maxZones: 0, maxSheets: 0 };
+  const o = { data: "live-data", boxes: "balloons.json", out: "balloons-live.json", state: "state.json", forceFull: false, cycle: false, now: false, cities: "", zones: "", info: "", parallel: 0, minute: 0, testType: "", maxZones: 0, maxSheets: 0 };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--force-full") o.forceFull = true;
@@ -50,6 +50,7 @@ function parseArgs(argv) {
     else if (a === "--now") o.now = true;
     else if (a === "--cities") o.cities = argv[++i];
     else if (a === "--zones") o.zones = argv[++i];
+    else if (a === "--info") o.info = argv[++i];
     else if (a === "--parallel") o.parallel = Number(argv[++i]) || 0;
     else if (a === "--minute") o.minute = Number(argv[++i]) || 0;
     else if (a === "--data") o.data = argv[++i];
@@ -161,7 +162,7 @@ async function main() {
       let list;
       try { list = JSON.parse(o.zones); } catch (e) { throw new Error("signal: zones are not JSON"); }
       const okBox = (b) => Array.isArray(b) && b.length === 4 && b.every(Number.isFinite) && b[0] < b[1] && b[2] < b[3] && b[1] - b[0] <= 0.0701 && b[3] - b[2] <= 0.0701 && Math.abs(b[0]) <= 90 && Math.abs(b[1]) <= 90 && Math.abs(b[2]) <= 180 && Math.abs(b[3]) <= 180;
-      if (!Array.isArray(list) || !list.length || list.length > 80 || !list.every(okBox)) throw new Error("signal: zones refused (at most 80 rectangles of 0.07 degree)");
+      if (!Array.isArray(list) || !list.length || list.length > 1500 || !list.every(okBox)) throw new Error("signal: zones refused (at most 1500 rectangles of 0.07 degree)");
       nowZones = list;
     } else if (!active.every((n) => cityNames.includes(n))) throw new Error("signal: unknown city and no zones sent");
   } else if (o.cycle) {
@@ -297,7 +298,9 @@ async function main() {
     if (o.now) {
       const key = active.join("|") + (nowZones ? "#zones" : "");
       if (state.active !== key) Object.assign(state, { active: key, balloons: {}, zoneBalloons: {}, zoneBytes: {}, lastFull: 0, lastCheck: 0 });
-      observe({ mode: "signal", cities: active, zones: zones.length, parallel: PARALLEL });
+      let info = null; // what the watcher says about itself (why, balloon, hour), kept short and only plain values
+      try { const j = JSON.parse(String(o.info || "").slice(0, 600)); info = {}; for (const k of ["why", "prop", "hour", "sent", "next"]) if (typeof j[k] === "string" && j[k].length <= 60) info[k] = j[k]; } catch (e) { info = null; }
+      observe({ mode: "signal", cities: active, zones: zones.length, parallel: PARALLEL, info });
       console.log("signal: full read of " + active.join(", ") + " (" + zones.length + " zones, " + PARALLEL + " at a time)");
       await fullRead(); await calibrate(); save(); publish();
       return;
