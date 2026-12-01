@@ -42,13 +42,14 @@ const DEFAULT_MINUTE = Number(process.env.BALLOON_CHANGE_MINUTE) || 11;
 const IS_BALLOON = /balloon|blimp|airship|zeppelin/i;
 
 function parseArgs(argv) {
-  const o = { data: "live-data", boxes: "balloons.json", out: "balloons-live.json", state: "state.json", forceFull: false, cycle: false, now: false, cities: "", zones: "", info: "", parallel: 0, minute: 0, testType: "", maxZones: 0, maxSheets: 0 };
+  const o = { data: "live-data", boxes: "balloons.json", out: "balloons-live.json", state: "state.json", forceFull: false, cycle: false, now: false, cities: "", ids: "", zones: "", info: "", parallel: 0, minute: 0, testType: "", maxZones: 0, maxSheets: 0 };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--force-full") o.forceFull = true;
     else if (a === "--cycle") o.cycle = true;
     else if (a === "--now") o.now = true;
     else if (a === "--cities") o.cities = argv[++i];
+    else if (a === "--ids") o.ids = argv[++i];
     else if (a === "--zones") o.zones = argv[++i];
     else if (a === "--info") o.info = argv[++i];
     else if (a === "--parallel") o.parallel = Number(argv[++i]) || 0;
@@ -231,20 +232,26 @@ async function main() {
     const sheetRun = await pool(limited, PARALLEL, async (id) => {
       const { data } = await get("/api/properties/" + encodeURIComponent(id));
       const c = data && (data.city && typeof data.city === "object" ? data.city.name : data.city) || (data && data.city_name) || "";
-      const sheet = { a: String((data && data.full_address) || "").trim(), c: typeof c === "string" ? c.trim() : "" };
+      const cid = data && data.city && typeof data.city === "object" ? String(data.city.id || "") : "";
+      const sheet = { a: String((data && data.full_address) || "").trim(), c: typeof c === "string" ? c.trim() : "", i: /^\d{1,6}$/.test(cid) ? cid : "" };
       if (sheet.c) state.sheets[id] = sheet; else sheetsNoCity[id] = sheet; // no city: asked again at the next full read
     });
     const sheetFailure = sheetRun.failure;
 
     // the list: each balloon under its real city (every city of the watched group is listed, even when empty)
+    const idList = String(o.ids || "").split(",").map((x) => x.trim());
+    const cityIds = new Map();
+    active.forEach((n, i) => { if (/^\d{1,6}$/.test(idList[i] || "")) cityIds.set(n, idList[i]); });
+    for (const c of cfg.cities) if (c.id !== undefined && /^\d{1,6}$/.test(String(c.id)) && !cityIds.has(c.name)) cityIds.set(c.name, String(c.id));
     const byCity = new Map(active.map((n) => [n, []]));
     for (const [id, f] of found) {
       const sheet = state.sheets[id] || sheetsNoCity[id];
       const city = canonicalCity((sheet && sheet.c) || f.boxCity, cityNames.concat(active));
       if (!byCity.has(city)) byCity.set(city, []);
       byCity.get(city).push({ propId: id, model: f.model, address: (sheet && sheet.a) || "" });
+      if (sheet && sheet.i && !cityIds.has(city)) cityIds.set(city, sheet.i);
     }
-    const out = { schemaVersion: 1, scannedAt: iso(), checkedAt: iso(), freshUntil: freshUntil(found.size), complete: !sheetFailure, cities: [...byCity].map(([name, balloons]) => ({ name, balloons: balloons.sort((a, z) => a.model.localeCompare(z.model) || a.propId.localeCompare(z.propId)) })) };
+    const out = { schemaVersion: 1, scannedAt: iso(), checkedAt: iso(), freshUntil: freshUntil(found.size), complete: !sheetFailure, zones: zones.map((z) => z.box.map((v) => Math.round(v * 1e5) / 1e5)), cities: [...byCity].map(([name, balloons]) => ({ id: cityIds.get(name) || null, name, balloons: balloons.sort((a, z) => a.model.localeCompare(z.model) || a.propId.localeCompare(z.propId)) })) };
     writeJson(file(o.out), out);
     state.balloons = Object.fromEntries([...found].map(([id, f]) => [id, { zone: f.zone, lat: f.lat, lng: f.lng }]));
     state.probeOk = null; // checked again after this read

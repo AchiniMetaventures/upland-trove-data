@@ -28,6 +28,10 @@ on:
         description: "Signal: city names, comma separated"
         required: false
         default: ""
+      read_city_ids:
+        description: "Signal: Upland city codes, comma separated, same order as the names"
+        required: false
+        default: ""
       read_zones:
         description: "Signal: map rectangles as JSON [[south,north,west,east],...] (empty = use balloons.json, up to 1500)"
         required: false
@@ -92,6 +96,7 @@ jobs:
           MAX_ZONES: ${{ inputs.max_zones }}
           READ_NOW: ${{ inputs.read_now }}
           READ_CITIES: ${{ inputs.read_cities }}
+          READ_CITY_IDS: ${{ inputs.read_city_ids }}
           READ_ZONES: ${{ inputs.read_zones }}
           READ_PARALLEL: ${{ inputs.read_parallel }}
           READ_MINUTE: ${{ inputs.read_minute }}
@@ -100,6 +105,7 @@ jobs:
           args=(--data live-data --boxes balloons.json --cycle)
           if [ "$READ_NOW" = "true" ]; then
             args=(--data live-data --boxes balloons.json --now --cities "$READ_CITIES" --parallel "${READ_PARALLEL:-5}" --minute "${READ_MINUTE:-11}")
+            if [ -n "$READ_CITY_IDS" ]; then args+=(--ids "$READ_CITY_IDS"); fi
             if [ -n "$READ_ZONES" ]; then args+=(--zones "$READ_ZONES"); fi
             if [ -n "$READ_INFO" ]; then args+=(--info "$READ_INFO"); fi
           fi
