@@ -18,6 +18,7 @@
    "High School",
    "Large Day care",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "action-figure-1"
@@ -109,6 +110,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "all-here-1"
@@ -296,6 +298,8 @@
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Antiquaire Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Jewelry",
@@ -364,6 +368,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "ancient-scroll-1"
@@ -445,6 +450,8 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Antiquaire Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Main Street Modular Apartments: Texas Mercantile General Store",
@@ -518,6 +525,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "apology-accepted-1"
@@ -684,6 +692,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "asparagus-2"
@@ -787,6 +796,8 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "Electronic Store",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Large Electronic store",
@@ -824,6 +835,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "babysitting-1"
@@ -851,6 +863,7 @@
    "High School",
    "Large Day care",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "babysitting-2"
@@ -942,6 +955,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -984,6 +998,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "baseball-bat-1"
@@ -1024,6 +1039,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "basketball-1"
@@ -1136,6 +1152,7 @@
    "Science Museum",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "battery-pack-2"
@@ -1237,6 +1254,7 @@
    "High School",
    "Large Day care",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "bedtime-story-2"
@@ -1391,6 +1409,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -1421,6 +1440,7 @@
    "Crêpe Stand",
    "Deep Fillings Empanadas",
    "Empanada Stand",
+   "Euro Hot Dog Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -1548,6 +1568,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -1650,6 +1671,7 @@
    "High School",
    "Large Day care",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "birthday-wish-2"
@@ -1768,6 +1790,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "block-party-2"
@@ -1793,6 +1816,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "blood-donation-1"
@@ -2045,6 +2069,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "boxing-gloves-2"
@@ -2132,6 +2157,8 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Hallow Spirit Costumes",
@@ -2204,6 +2231,8 @@
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Main Street Modular Apartments: Texas Mercantile General Store",
@@ -2292,6 +2321,7 @@
    "Department store",
    "Dollar Store",
    "Empanada Stand",
+   "Euro Hot Dog Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -2434,6 +2464,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -2552,6 +2583,7 @@
   ],
   "craftedAt": [
    "Bodega",
+   "City Public Restrooms",
    "Community Center",
    "Department store",
    "Dollar Store",
@@ -2610,6 +2642,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "carpenter-square-1"
@@ -3058,6 +3091,8 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Jewelry",
@@ -3116,6 +3151,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "East Coast Modular Apartments: Mobile Phone Store",
    "French Cafe",
@@ -3172,6 +3208,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "Coffee Stand",
    "French Cafe",
@@ -3195,6 +3232,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -3359,6 +3397,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "chickpea-2"
@@ -3485,6 +3524,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -3630,6 +3670,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Recycling Center"
   ],
@@ -3746,6 +3787,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Dry Cleaner",
    "Laundromat",
@@ -3776,6 +3818,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "coat-drive-2"
@@ -3851,6 +3894,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Information Kiosk",
    "Welcome Point Travel Center"
@@ -3943,6 +3987,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Dry Cleaner",
    "Information Kiosk",
@@ -4040,6 +4085,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Funeral Home",
    "The Hollow Grave Funeral Home"
@@ -4076,29 +4122,6 @@
   "product": "Confetti Toss",
   "ingredients": [
    {
-    "name": "Fireworks",
-    "qty": 2
-   },
-   {
-    "name": "Royal Treatment",
-    "qty": 1
-   },
-   {
-    "name": "Champagne",
-    "qty": 1
-   }
-  ],
-  "craftedAt": [
-   "Art Gallery",
-   "Art Museum",
-   "European Modular Apartments: Galerie d'Art Edition"
-  ],
-  "id": "confetti-toss-1"
- },
- {
-  "product": "Confetti Toss",
-  "ingredients": [
-   {
     "name": "Glee",
     "qty": 2
    },
@@ -4116,7 +4139,7 @@
    "The Starline Theater",
    "Theater"
   ],
-  "id": "confetti-toss-2"
+  "id": "confetti-toss-1"
  },
  {
   "product": "Confetti Toss",
@@ -4144,7 +4167,7 @@
    "Mother Cluckers Chicken",
    "Pizzeria"
   ],
-  "id": "confetti-toss-3"
+  "id": "confetti-toss-2"
  },
  {
   "product": "Copper Wire",
@@ -4228,6 +4251,8 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular Apartments: Yeehaw Outfitters Edition",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Luxury Fashion Boutique",
@@ -4329,6 +4354,8 @@
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Main Street Modular Apartments: Texas Mercantile General Store",
@@ -4421,6 +4448,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "cranberry-2"
@@ -4753,6 +4781,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "cucumber-2"
@@ -4846,6 +4875,7 @@
    "Beach Feet Sandals",
    "Bike Shop",
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "Coffee Stand",
    "French Cafe",
@@ -4957,6 +4987,7 @@
   ],
   "craftedAt": [
    "Animal Shelter",
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "dog-collar-1"
@@ -5224,6 +5255,8 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Jewelry",
@@ -5275,6 +5308,8 @@
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Main Street Modular Apartments: Texas Mercantile General Store",
@@ -5336,6 +5371,8 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "Electronic Store",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Large Electronic store",
@@ -5536,6 +5573,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Funeral Home",
    "The Hollow Grave Funeral Home"
@@ -5666,6 +5704,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "family-crest-1"
@@ -5687,6 +5726,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Funeral Home",
    "The Hollow Grave Funeral Home"
@@ -5759,6 +5799,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -5991,6 +6032,8 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "Electronic Store",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Hardware Store",
@@ -6049,6 +6092,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Dry Cleaner",
    "Laundromat",
@@ -6077,6 +6121,8 @@
    "East Coast Modular Apartments: Intimate Apparel Boutique",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Luxury Fashion Boutique",
@@ -6121,6 +6167,7 @@
    "Crêpe Stand",
    "Deep Fillings Empanadas",
    "Empanada Stand",
+   "Euro Hot Dog Kiosk",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
    "Kiosk - Fried Chicken",
@@ -6192,6 +6239,7 @@
   ],
   "craftedAt": [
    "Bodega",
+   "City Public Restrooms",
    "Community Center",
    "Neighborhood Market",
    "Old Crow Farm Market",
@@ -6245,6 +6293,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "football-1"
@@ -6393,6 +6442,7 @@
   ],
   "craftedAt": [
    "Animal Shelter",
+   "City Public Restrooms",
    "Community Center",
    "Recycling Center"
   ],
@@ -6424,6 +6474,7 @@
    "Toy Store",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "frisbee-1"
@@ -6640,6 +6691,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "Comic Book Store",
    "French Cafe",
@@ -6760,6 +6812,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "geode-2"
@@ -6782,6 +6835,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -6836,6 +6890,7 @@
   "craftedAt": [
    "Block & Beans Coffee",
    "Bodega",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -7246,6 +7301,7 @@
    "Deep Fillings Empanadas",
    "Dreamspace VR",
    "Empanada Stand",
+   "Euro Hot Dog Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -7383,6 +7439,7 @@
    "Department store",
    "Dollar Store",
    "Empanada Stand",
+   "Euro Hot Dog Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -7469,6 +7526,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "graduation-2"
@@ -7754,6 +7812,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "guardian-angel-2"
@@ -7822,6 +7881,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "hammer-1"
@@ -7874,6 +7934,7 @@
    "Large Day care",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "happy-tears-1"
@@ -7949,6 +8010,8 @@
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Main Street Modular Apartments: Texas Mercantile General Store",
@@ -8036,6 +8099,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "harmony-2"
@@ -8166,6 +8230,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -8342,6 +8407,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "Coffee Stand",
    "French Cafe",
@@ -8369,6 +8435,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "Coffee Stand",
    "French Cafe",
@@ -8509,6 +8576,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "holiday-ham-2"
@@ -9053,6 +9121,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "Coffee Stand",
    "French Cafe",
@@ -9237,6 +9306,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -9281,6 +9351,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Recycling Center"
   ],
@@ -9381,6 +9452,29 @@
   "id": "jubilee-1"
  },
  {
+  "product": "Jubilee",
+  "ingredients": [
+   {
+    "name": "Fireworks",
+    "qty": 2
+   },
+   {
+    "name": "Royal Treatment",
+    "qty": 1
+   },
+   {
+    "name": "Champagne",
+    "qty": 1
+   }
+  ],
+  "craftedAt": [
+   "Art Gallery",
+   "Art Museum",
+   "European Modular Apartments: Galerie d'Art Edition"
+  ],
+  "id": "jubilee-2"
+ },
+ {
   "product": "Jumper Cables",
   "ingredients": [
    {
@@ -9441,6 +9535,7 @@
    "High School",
    "Toy Store",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "kite-1"
@@ -9458,6 +9553,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "kite-2"
@@ -9519,6 +9615,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Dry Cleaner",
    "Laundromat",
@@ -9657,6 +9754,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Dry Cleaner",
    "Laundromat",
@@ -9720,6 +9818,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "laurel-wreath-1"
@@ -10079,6 +10178,8 @@
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Antiquaire Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Jewelry",
@@ -10208,6 +10309,8 @@
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Main Street Modular Apartments: Texas Mercantile General Store",
@@ -10644,6 +10747,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "medal-1"
@@ -10760,6 +10864,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "medallion-2"
@@ -10888,6 +10993,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Recycling Center"
   ],
@@ -11148,6 +11254,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "microscope-2"
@@ -11280,6 +11387,7 @@
    "Large Day care",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "moral-support-1"
@@ -11354,6 +11462,8 @@
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Main Street Modular Apartments: Texas Mercantile General Store",
@@ -11467,6 +11577,8 @@
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Antiquaire Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Jewelry",
@@ -11546,6 +11658,7 @@
    "Large Day care",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "new-friend-1"
@@ -11671,6 +11784,7 @@
    "Large Day care",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "oil-painting-1"
@@ -11712,6 +11826,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
    "French Cafe",
@@ -11884,6 +11999,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -11910,6 +12026,7 @@
   ],
   "craftedAt": [
    "Animal Shelter",
+   "City Public Restrooms",
    "Community Center",
    "Funeral Home",
    "The Hollow Grave Funeral Home"
@@ -11930,6 +12047,7 @@
   ],
   "craftedAt": [
    "Animal Shelter",
+   "City Public Restrooms",
    "Community Center",
    "Information Kiosk",
    "Welcome Point Travel Center"
@@ -12010,6 +12128,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Information Kiosk",
    "Welcome Point Travel Center"
@@ -12287,6 +12406,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "passion-fruit-2"
@@ -12311,6 +12431,8 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Jewelry",
@@ -12581,6 +12703,7 @@
    "Crêpe Stand",
    "Deep Fillings Empanadas",
    "Empanada Stand",
+   "Euro Hot Dog Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -12716,6 +12839,7 @@
    "Large Day care",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "pinky-promise-2"
@@ -12921,6 +13045,7 @@
    "Crêpe Stand",
    "Deep Fillings Empanadas",
    "Empanada Stand",
+   "Euro Hot Dog Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -12977,6 +13102,8 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular Apartments: Yeehaw Outfitters Edition",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Hook & Tackle Bait Shop",
@@ -13061,6 +13188,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "potluck-1"
@@ -13090,6 +13218,7 @@
    "Large Day care",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "potluck-2"
@@ -13229,6 +13358,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "pumpkin-2"
@@ -13417,6 +13547,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Dry Cleaner",
    "Laundromat",
@@ -13565,6 +13696,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Recycling Center"
   ],
@@ -13698,6 +13830,8 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular Apartments: Yeehaw Outfitters Edition",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Luxury Fashion Boutique",
@@ -13969,6 +14103,8 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Antiquaire Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Hallow Spirit Costumes",
@@ -14189,6 +14325,7 @@
   ],
   "craftedAt": [
    "Animal Shelter",
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "safe-haven-1"
@@ -14437,6 +14574,8 @@
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Main Street Modular Apartments: Texas Mercantile General Store",
@@ -14511,6 +14650,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Recycling Center"
   ],
@@ -14647,6 +14787,7 @@
    }
   ],
   "craftedAt": [
+   "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
@@ -14889,6 +15030,7 @@
   ],
   "craftedAt": [
    "Animal Shelter",
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "second-family-2"
@@ -14999,6 +15141,7 @@
   ],
   "craftedAt": [
    "Beach Feet Sandals",
+   "City Public Restrooms",
    "Community Center",
    "Dry Cleaner",
    "East Coast Modular Apartments: Intimate Apparel Boutique",
@@ -15072,6 +15215,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Dry Cleaner",
    "Laundromat",
@@ -15099,6 +15243,8 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular Apartments: Yeehaw Outfitters Edition",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Luxury Fashion Boutique",
@@ -15459,6 +15605,7 @@
    "Elementary School",
    "High School",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "sleepover-2"
@@ -15667,6 +15814,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -15698,6 +15846,7 @@
    "High School",
    "Large Day care",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "snuggle-2"
@@ -15782,6 +15931,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Funeral Home",
    "The Hollow Grave Funeral Home"
@@ -16075,6 +16225,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "squad-1"
@@ -16612,6 +16763,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "storm-relief-2"
@@ -16660,6 +16812,8 @@
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Main Street Modular Apartments: Texas Mercantile General Store",
@@ -17001,6 +17155,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Funeral Home",
    "The Hollow Grave Funeral Home"
@@ -17182,6 +17337,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "talent-show-1"
@@ -17251,6 +17407,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Recycling Center"
   ],
@@ -17298,6 +17455,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -17381,6 +17539,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "tennis-racket-1"
@@ -17563,6 +17722,8 @@
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Hallow Spirit Costumes",
@@ -17609,6 +17770,7 @@
    "Planetarium",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "time-capsule-1"
@@ -17626,6 +17788,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Creepy Old Hollow Schoolhouse",
    "Elementary School",
@@ -17635,6 +17798,7 @@
    "Post Office Distribution Center",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "time-capsule-2"
@@ -17779,6 +17943,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "tomato-2"
@@ -18241,6 +18406,7 @@
    "Crêpe Stand",
    "Deep Fillings Empanadas",
    "Empanada Stand",
+   "Euro Hot Dog Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -18445,6 +18611,7 @@
    "Junior College",
    "University",
    "Upland Junior High",
+   "Uppie Research Center",
    "Uppie Research Lab"
   ],
   "id": "varsity-jacket-2"
@@ -18668,6 +18835,7 @@
   ],
   "craftedAt": [
    "Animal Shelter",
+   "City Public Restrooms",
    "Community Center",
    "Information Kiosk",
    "Welcome Point Travel Center"
@@ -18722,6 +18890,8 @@
    "Dunder Office Supplies",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Main Street Modular Apartments: Texas Mercantile General Store",
@@ -18756,6 +18926,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center",
    "Dry Cleaner",
    "Information Kiosk",
@@ -18821,6 +18992,7 @@
    }
   ],
   "craftedAt": [
+   "City Public Restrooms",
    "Community Center"
   ],
   "id": "whole-gang-2"
@@ -18862,6 +19034,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -19072,6 +19245,8 @@
    "Electronic Store",
    "European Modular Apartments: Antiquaire Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
    "Going Under Dive Shop",
    "Grim Hollow Tombstone Makers",
    "Jewelry",

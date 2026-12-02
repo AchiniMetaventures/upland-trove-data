@@ -282,7 +282,6 @@
    "antique-vase-1",
    "calipers-1",
    "chisel-set-2",
-   "confetti-toss-1",
    "crystal-ball-1",
    "ebony-log-2",
    "emerald-2",
@@ -291,6 +290,7 @@
    "invisible-cloak-2",
    "jade-dragon-2",
    "jigsaw-1",
+   "jubilee-2",
    "magic-lamp-1",
    "marble-bust-1",
    "masquerade-2",
@@ -311,7 +311,7 @@
    "Amethyst",
    "Applause",
    "Blue Diamond",
-   "Jubilee",
+   "Confetti Toss",
    "Photograph"
   ]
  },
@@ -339,7 +339,6 @@
    "antique-vase-1",
    "calipers-1",
    "chisel-set-2",
-   "confetti-toss-1",
    "crystal-ball-1",
    "ebony-log-2",
    "emerald-2",
@@ -348,6 +347,7 @@
    "invisible-cloak-2",
    "jade-dragon-2",
    "jigsaw-1",
+   "jubilee-2",
    "magic-lamp-1",
    "marble-bust-1",
    "masquerade-2",
@@ -368,7 +368,7 @@
    "Amethyst",
    "Applause",
    "Blue Diamond",
-   "Jubilee",
+   "Confetti Toss",
    "Photograph"
   ]
  },
@@ -1856,8 +1856,78 @@
   ]
  },
  {
-  "name": "Cape Town Modular: Padstal Edition",
+  "name": "Cape Town Modular: Cafe Edition",
   "group": "G034",
+  "modelId": null,
+  "nature": "service",
+  "troves": [
+   "Coffee Bean",
+   "Fresh Egg",
+   "Friendly Wave",
+   "Herbal Tea",
+   "Honey",
+   "Hot Cocoa",
+   "Knowing Nod",
+   "Milk Pail",
+   "Orange",
+   "Postcard",
+   "Strawberry",
+   "Tea Leaf",
+   "Warm Hug",
+   "Wheat",
+   "Wink"
+  ],
+  "recipes": [
+   "baguette-loaf-1",
+   "belly-laugh-1",
+   "best-friend-2",
+   "cacao-pod-2",
+   "check-in-2",
+   "cheers-2",
+   "cheese-wheel-1",
+   "chocolate-bar-1",
+   "day-off-2",
+   "favorite-person-1",
+   "game-night-1",
+   "get-well-1",
+   "ginger-1",
+   "headphones-2",
+   "hello-again-2",
+   "herbal-tea-1",
+   "inside-joke-2",
+   "jam-jar-2",
+   "old-pal-1",
+   "open-arms-1",
+   "snuggle-1",
+   "tea-leaf-2",
+   "wind-down-2"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Birthday Wish",
+   "Block Party",
+   "Chicken Soup",
+   "Come Anytime",
+   "Cookie",
+   "Food Drive",
+   "Game Console",
+   "Ice Cream",
+   "Locket",
+   "Lullaby",
+   "Maple Syrup",
+   "Moral Support",
+   "Open Invitation",
+   "Pinky Promise",
+   "Secret Handshake",
+   "Snappy Comeback",
+   "Soulmate",
+   "Vacation"
+  ]
+ },
+ {
+  "name": "Cape Town Modular: Padstal Edition",
+  "group": "G035",
   "modelId": 18182,
   "nature": "service",
   "troves": [
@@ -1914,7 +1984,7 @@
  },
  {
   "name": "Car Rental",
-  "group": "G035",
+  "group": "G036",
   "modelId": 16909,
   "nature": "service",
   "troves": [
@@ -1946,7 +2016,7 @@
  },
  {
   "name": "Casual Dining Restaurant",
-  "group": "G036",
+  "group": "G037",
   "modelId": 15137,
   "nature": "service",
   "troves": [
@@ -1980,7 +2050,7 @@
    "chicken-soup-2",
    "chili-powder-1",
    "cod-1",
-   "confetti-toss-3",
+   "confetti-toss-2",
    "crab-2",
    "fire-extinguisher-1",
    "graduation-1",
@@ -2039,7 +2109,7 @@
  },
  {
   "name": "CineSpark Theatre",
-  "group": "G037",
+  "group": "G038",
   "modelId": 17826,
   "nature": "service",
   "troves": [
@@ -2077,7 +2147,7 @@
  },
  {
   "name": "Cinnaboom",
-  "group": "G038",
+  "group": "G039",
   "modelId": 19180,
   "nature": "service",
   "troves": [
@@ -2123,7 +2193,7 @@
  },
  {
   "name": "Cinnamon Bun Stand",
-  "group": "G039",
+  "group": "G040",
   "modelId": 16199,
   "nature": "service",
   "troves": [
@@ -2168,7 +2238,7 @@
  },
  {
   "name": "Circus",
-  "group": "G040",
+  "group": "G041",
   "modelId": 17042,
   "nature": "service",
   "troves": [
@@ -2188,7 +2258,7 @@
   "recipes": [
    "applause-2",
    "cloud-nine-2",
-   "confetti-toss-2",
+   "confetti-toss-1",
    "crowd-pleaser-1",
    "encore-2",
    "invisible-cloak-1",
@@ -2206,8 +2276,98 @@
   ]
  },
  {
+  "name": "City Public Restrooms",
+  "group": "G042",
+  "modelId": null,
+  "nature": "service",
+  "troves": [
+   "Cabbage",
+   "Cozy Blanket",
+   "Friendly Wave",
+   "Gather Round",
+   "Helping Hand",
+   "Love Letter",
+   "Open Door",
+   "Photograph",
+   "Praying Hands",
+   "Rope",
+   "Salt",
+   "Thread",
+   "Twine",
+   "Warm Hug",
+   "Welcome Mat",
+   "Wool"
+  ],
+  "recipes": [
+   "all-here-1",
+   "apology-accepted-1",
+   "babysitting-1",
+   "baseball-bat-1",
+   "block-party-2",
+   "blood-donation-1",
+   "boxing-gloves-2",
+   "care-package-1",
+   "clean-water-1",
+   "coat-drive-1",
+   "come-anytime-1",
+   "common-ground-1",
+   "condolence-1",
+   "dog-collar-1",
+   "embrace-2",
+   "family-crest-2",
+   "flax-1",
+   "food-drive-1",
+   "fresh-start-2",
+   "guardian-angel-2",
+   "harmony-2",
+   "holiday-ham-2",
+   "jigsaw-2",
+   "kite-2",
+   "knitting-circle-1",
+   "lanolin-1",
+   "metal-detector-1",
+   "open-arms-2",
+   "open-door-1",
+   "open-invitation-2",
+   "potluck-1",
+   "quilt-1",
+   "rake-2",
+   "safe-haven-1",
+   "saw-1",
+   "second-family-2",
+   "sewing-kit-2",
+   "sheepskin-1",
+   "solemn-vow-2",
+   "storm-relief-2",
+   "support-group-2",
+   "tape-measure-2",
+   "tennis-racket-1",
+   "time-capsule-2",
+   "welcome-home-1",
+   "welcome-mat-2",
+   "whole-gang-2"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Casserole",
+   "Cookie",
+   "Cozy Blanket",
+   "Cradle",
+   "Fruit Basket",
+   "Hay Bale",
+   "Healing Kit",
+   "Homecoming",
+   "Huddle",
+   "Moral Support",
+   "Special Guest",
+   "Stadium Wave",
+   "Warm Hug"
+  ]
+ },
+ {
   "name": "Classic Hotel",
-  "group": "G041",
+  "group": "G043",
   "modelId": 16141,
   "nature": "service",
   "troves": [
@@ -2271,7 +2431,7 @@
  },
  {
   "name": "Clinic",
-  "group": "G042",
+  "group": "G044",
   "modelId": 15762,
   "nature": "service",
   "troves": [
@@ -2328,7 +2488,7 @@
  },
  {
   "name": "Club Mirage Night Club",
-  "group": "G043",
+  "group": "G045",
   "modelId": 16698,
   "nature": "service",
   "troves": [
@@ -2522,7 +2682,7 @@
  },
  {
   "name": "Coffee Stand",
-  "group": "G044",
+  "group": "G046",
   "modelId": 16144,
   "nature": "service",
   "troves": [
@@ -2572,7 +2732,7 @@
  },
  {
   "name": "Comedy Club",
-  "group": "G045",
+  "group": "G047",
   "modelId": 16137,
   "nature": "service",
   "troves": [
@@ -2607,7 +2767,7 @@
  },
  {
   "name": "Comic Book Store",
-  "group": "G046",
+  "group": "G048",
   "modelId": 17043,
   "nature": "service",
   "troves": [
@@ -2649,7 +2809,7 @@
  },
  {
   "name": "Community Center",
-  "group": "G047",
+  "group": "G042",
   "modelId": 16045,
   "nature": "service",
   "troves": [
@@ -2739,7 +2899,7 @@
  },
  {
   "name": "Coney Island Franks",
-  "group": "G039",
+  "group": "G040",
   "modelId": 19204,
   "nature": "service",
   "troves": [
@@ -2836,7 +2996,7 @@
  },
  {
   "name": "Court House",
-  "group": "G048",
+  "group": "G049",
   "modelId": 15591,
   "nature": "service",
   "troves": [
@@ -2887,7 +3047,7 @@
  },
  {
   "name": "Creepy Old Hollow Schoolhouse",
-  "group": "G049",
+  "group": "G050",
   "modelId": 20865,
   "nature": "service",
   "troves": [
@@ -3045,7 +3205,7 @@
  },
  {
   "name": "Crêpe Stand",
-  "group": "G039",
+  "group": "G040",
   "modelId": 16184,
   "nature": "service",
   "troves": [
@@ -3090,7 +3250,7 @@
  },
  {
   "name": "Dairy King Ice Cream",
-  "group": "G050",
+  "group": "G051",
   "modelId": 19482,
   "nature": "service",
   "troves": [
@@ -3132,7 +3292,7 @@
  },
  {
   "name": "Day Care Center",
-  "group": "G051",
+  "group": "G052",
   "modelId": 16145,
   "nature": "service",
   "troves": [
@@ -3177,7 +3337,7 @@
  },
  {
   "name": "Deep Fillings Empanadas",
-  "group": "G039",
+  "group": "G040",
   "modelId": 19727,
   "nature": "service",
   "troves": [
@@ -3222,7 +3382,7 @@
  },
  {
   "name": "Delicatessen shop",
-  "group": "G052",
+  "group": "G053",
   "modelId": 17054,
   "nature": "service",
   "troves": [
@@ -3255,7 +3415,7 @@
  },
  {
   "name": "Dentistry",
-  "group": "G053",
+  "group": "G054",
   "modelId": 15685,
   "nature": "service",
   "troves": [
@@ -3294,7 +3454,7 @@
  },
  {
   "name": "Department store",
-  "group": "G054",
+  "group": "G055",
   "modelId": 16772,
   "nature": "service",
   "troves": [
@@ -3336,7 +3496,7 @@
  },
  {
   "name": "DMV",
-  "group": "G055",
+  "group": "G056",
   "modelId": 16425,
   "nature": "service",
   "troves": [
@@ -3363,7 +3523,7 @@
  },
  {
   "name": "Dollar Store",
-  "group": "G056",
+  "group": "G057",
   "modelId": 16887,
   "nature": "service",
   "troves": [
@@ -3404,7 +3564,7 @@
  },
  {
   "name": "Dreamspace VR",
-  "group": "G057",
+  "group": "G058",
   "modelId": 19486,
   "nature": "service",
   "troves": [
@@ -3448,7 +3608,7 @@
  },
  {
   "name": "Dry Cleaner",
-  "group": "G058",
+  "group": "G059",
   "modelId": 16528,
   "nature": "service",
   "troves": [
@@ -3484,7 +3644,7 @@
  },
  {
   "name": "Dunder Office Supplies",
-  "group": "G059",
+  "group": "G060",
   "modelId": 17680,
   "nature": "service",
   "troves": [
@@ -3664,7 +3824,7 @@
  },
  {
   "name": "East Coast Modular Apartments: Fast Food Restaurant",
-  "group": "G060",
+  "group": "G061",
   "modelId": 17674,
   "nature": "mixed",
   "troves": [
@@ -3717,7 +3877,7 @@
  },
  {
   "name": "East Coast Modular Apartments: Intimate Apparel Boutique",
-  "group": "G061",
+  "group": "G062",
   "modelId": 16911,
   "nature": "mixed",
   "troves": [
@@ -3747,7 +3907,7 @@
  },
  {
   "name": "East Coast Modular Apartments: Little Havana Grill Edition",
-  "group": "G036",
+  "group": "G037",
   "modelId": 19694,
   "nature": "mixed",
   "troves": [
@@ -3781,7 +3941,7 @@
    "chicken-soup-2",
    "chili-powder-1",
    "cod-1",
-   "confetti-toss-3",
+   "confetti-toss-2",
    "crab-2",
    "fire-extinguisher-1",
    "graduation-1",
@@ -3829,7 +3989,7 @@
  },
  {
   "name": "East Coast Modular Apartments: Mobile Phone Store",
-  "group": "G062",
+  "group": "G063",
   "modelId": 16704,
   "nature": "mixed",
   "troves": [
@@ -3868,7 +4028,7 @@
  },
  {
   "name": "East Coast Modular Apartments: Money Exchange Edition",
-  "group": "G063",
+  "group": "G064",
   "modelId": 19177,
   "nature": "mixed",
   "troves": [
@@ -3960,7 +4120,7 @@
  },
  {
   "name": "East Coast Modular Apartments: Pharmacy",
-  "group": "G064",
+  "group": "G065",
   "modelId": 16689,
   "nature": "mixed",
   "troves": [
@@ -4070,7 +4230,7 @@
  },
  {
   "name": "East Coast Modular Apartments: Tattoo studio Edition",
-  "group": "G065",
+  "group": "G066",
   "modelId": 18177,
   "nature": "mixed",
   "troves": [
@@ -4115,7 +4275,7 @@
  },
  {
   "name": "East Coast Modular Apartments: Yeehaw Outfitters Edition",
-  "group": "G066",
+  "group": "G067",
   "modelId": 19001,
   "nature": "mixed",
   "troves": [
@@ -4221,7 +4381,7 @@
  },
  {
   "name": "El Plate-o Grande",
-  "group": "G067",
+  "group": "G068",
   "modelId": 17827,
   "nature": "service",
   "troves": [
@@ -4274,7 +4434,7 @@
  },
  {
   "name": "Electronic Store",
-  "group": "G068",
+  "group": "G069",
   "modelId": 16047,
   "nature": "service",
   "troves": [
@@ -4323,7 +4483,7 @@
  },
  {
   "name": "Elementary School",
-  "group": "G049",
+  "group": "G050",
   "modelId": 15138,
   "nature": "service",
   "troves": [
@@ -4413,8 +4573,53 @@
  },
  {
   "name": "Empanada Stand",
-  "group": "G039",
+  "group": "G040",
   "modelId": 16266,
+  "nature": "service",
+  "troves": [
+   "Banana",
+   "Chili Powder",
+   "Corn Cob",
+   "Fresh Egg",
+   "Fruit Basket",
+   "Grin",
+   "Hearty Broth",
+   "Milk Pail",
+   "Pork",
+   "Salt",
+   "Shy Giggle",
+   "Strawberry",
+   "Sunlight",
+   "Wheat",
+   "Wink"
+  ],
+  "recipes": [
+   "belly-laugh-2",
+   "bucket-2",
+   "flour-1",
+   "good-times-1",
+   "goofy-face-2",
+   "picnic-2",
+   "pocket-knife-1",
+   "umbrella-1"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Baguette Loaf",
+   "Come Anytime",
+   "Multitool",
+   "Pizza Slice",
+   "Potluck",
+   "Snappy Comeback",
+   "Talent Show",
+   "Welcome Mat"
+  ]
+ },
+ {
+  "name": "Euro Hot Dog Kiosk",
+  "group": "G040",
+  "modelId": null,
   "nature": "service",
   "troves": [
    "Banana",
@@ -4531,7 +4736,7 @@
  },
  {
   "name": "European Modular Apartments: Big Ben’s Gift Shoppe",
-  "group": "G069",
+  "group": "G070",
   "modelId": 18604,
   "nature": "service",
   "troves": [
@@ -4628,7 +4833,6 @@
    "antique-vase-1",
    "calipers-1",
    "chisel-set-2",
-   "confetti-toss-1",
    "crystal-ball-1",
    "ebony-log-2",
    "emerald-2",
@@ -4637,6 +4841,7 @@
    "invisible-cloak-2",
    "jade-dragon-2",
    "jigsaw-1",
+   "jubilee-2",
    "magic-lamp-1",
    "marble-bust-1",
    "masquerade-2",
@@ -4657,13 +4862,13 @@
    "Amethyst",
    "Applause",
    "Blue Diamond",
-   "Jubilee",
+   "Confetti Toss",
    "Photograph"
   ]
  },
  {
   "name": "European Modular Apartments: Ice Cream Shop",
-  "group": "G050",
+  "group": "G051",
   "modelId": 16590,
   "nature": "mixed",
   "troves": [
@@ -4705,7 +4910,7 @@
  },
  {
   "name": "European Modular Apartments: Mantequeria Edition",
-  "group": "G070",
+  "group": "G071",
   "modelId": 19183,
   "nature": "mixed",
   "troves": [
@@ -4736,7 +4941,7 @@
  },
  {
   "name": "European Modular Apartments: Restaurant Edition",
-  "group": "G036",
+  "group": "G037",
   "modelId": 16576,
   "nature": "mixed",
   "troves": [
@@ -4770,7 +4975,7 @@
    "chicken-soup-2",
    "chili-powder-1",
    "cod-1",
-   "confetti-toss-3",
+   "confetti-toss-2",
    "crab-2",
    "fire-extinguisher-1",
    "graduation-1",
@@ -4818,7 +5023,7 @@
  },
  {
   "name": "European Modular Apartments: Sports Bar",
-  "group": "G071",
+  "group": "G072",
   "modelId": 17045,
   "nature": "mixed",
   "troves": [
@@ -4851,8 +5056,76 @@
   ]
  },
  {
+  "name": "European Modular Apartments: The Brolly Shoppe",
+  "group": "G024",
+  "modelId": null,
+  "nature": "service",
+  "troves": [
+   "Brass Token",
+   "Brooch",
+   "Charm Bracelet",
+   "Coil Spring",
+   "Dollar Bill",
+   "Glass Bead",
+   "Grin",
+   "Incense Stick",
+   "Silver Coin",
+   "Sunlight",
+   "Thread",
+   "Thumbs Up",
+   "Twine",
+   "Wink",
+   "Wool"
+  ],
+  "recipes": [
+   "amulet-1",
+   "antique-vase-2",
+   "baby-monitor-2",
+   "brooch-1",
+   "bubble-bath-1",
+   "charm-bracelet-2",
+   "cotton-boll-2",
+   "cradle-1",
+   "earring-2",
+   "ebony-log-1",
+   "electric-blanket-1",
+   "flashlight-2",
+   "flax-2",
+   "harmonica-2",
+   "locket-1",
+   "lotus-2",
+   "mud-mask-1",
+   "necklace-1",
+   "pendant-1",
+   "pocket-knife-2",
+   "rawhide-1",
+   "royal-robe-1",
+   "sandalwood-2",
+   "sheepskin-2",
+   "straight-razor-2",
+   "tiara-2",
+   "welcome-mat-1",
+   "wristwatch-2"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Compass",
+   "Crown Jewel",
+   "Gold Ring",
+   "Heart",
+   "Horn",
+   "Knitting Circle",
+   "Lanolin",
+   "Lucky Penny",
+   "Lullaby",
+   "Multitool",
+   "Tool Chest"
+  ]
+ },
+ {
   "name": "Exclusive Hockey Store Service Structure",
-  "group": "G072",
+  "group": "G073",
   "modelId": 16922,
   "nature": "service",
   "troves": [
@@ -4898,7 +5171,7 @@
  },
  {
   "name": "Farmers Market",
-  "group": "G073",
+  "group": "G074",
   "modelId": 16129,
   "nature": "service",
   "troves": [
@@ -4957,7 +5230,7 @@
  },
  {
   "name": "Fast Food Joint",
-  "group": "G060",
+  "group": "G061",
   "modelId": 16700,
   "nature": "service",
   "troves": [
@@ -5009,8 +5282,76 @@
   ]
  },
  {
+  "name": "Field & Supply",
+  "group": "G024",
+  "modelId": null,
+  "nature": "service",
+  "troves": [
+   "Brass Token",
+   "Brooch",
+   "Charm Bracelet",
+   "Coil Spring",
+   "Dollar Bill",
+   "Glass Bead",
+   "Grin",
+   "Incense Stick",
+   "Silver Coin",
+   "Sunlight",
+   "Thread",
+   "Thumbs Up",
+   "Twine",
+   "Wink",
+   "Wool"
+  ],
+  "recipes": [
+   "amulet-1",
+   "antique-vase-2",
+   "baby-monitor-2",
+   "brooch-1",
+   "bubble-bath-1",
+   "charm-bracelet-2",
+   "cotton-boll-2",
+   "cradle-1",
+   "earring-2",
+   "ebony-log-1",
+   "electric-blanket-1",
+   "flashlight-2",
+   "flax-2",
+   "harmonica-2",
+   "locket-1",
+   "lotus-2",
+   "mud-mask-1",
+   "necklace-1",
+   "pendant-1",
+   "pocket-knife-2",
+   "rawhide-1",
+   "royal-robe-1",
+   "sandalwood-2",
+   "sheepskin-2",
+   "straight-razor-2",
+   "tiara-2",
+   "welcome-mat-1",
+   "wristwatch-2"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Compass",
+   "Crown Jewel",
+   "Gold Ring",
+   "Heart",
+   "Horn",
+   "Knitting Circle",
+   "Lanolin",
+   "Lucky Penny",
+   "Lullaby",
+   "Multitool",
+   "Tool Chest"
+  ]
+ },
+ {
   "name": "Fine Dining Restaurant",
-  "group": "G074",
+  "group": "G075",
   "modelId": 16040,
   "nature": "service",
   "troves": [
@@ -5036,7 +5377,7 @@
    "casserole-1",
    "caviar-1",
    "chicken-soup-2",
-   "confetti-toss-3",
+   "confetti-toss-2",
    "crab-2",
    "fire-extinguisher-1",
    "graduation-1",
@@ -5076,7 +5417,7 @@
  },
  {
   "name": "Fire Station",
-  "group": "G075",
+  "group": "G076",
   "modelId": 15394,
   "nature": "service",
   "troves": [
@@ -5129,7 +5470,7 @@
  },
  {
   "name": "Fire Station Headquarters",
-  "group": "G075",
+  "group": "G076",
   "modelId": 16197,
   "nature": "service",
   "troves": [
@@ -5226,7 +5567,7 @@
  },
  {
   "name": "Fish Deli",
-  "group": "G076",
+  "group": "G077",
   "modelId": 16527,
   "nature": "service",
   "troves": [
@@ -5263,7 +5604,7 @@
  },
  {
   "name": "Fish Market",
-  "group": "G076",
+  "group": "G077",
   "modelId": 16787,
   "nature": "service",
   "troves": [
@@ -5300,7 +5641,7 @@
  },
  {
   "name": "Florence Retro Googie Farmers Market",
-  "group": "G073",
+  "group": "G074",
   "modelId": 17945,
   "nature": "service",
   "troves": [
@@ -5440,7 +5781,7 @@
  },
  {
   "name": "Fresh Pick Fruit Stand",
-  "group": "G077",
+  "group": "G078",
   "modelId": 19238,
   "nature": "service",
   "troves": [
@@ -5485,7 +5826,7 @@
  },
  {
   "name": "Funeral Home",
-  "group": "G078",
+  "group": "G079",
   "modelId": 16359,
   "nature": "service",
   "troves": [
@@ -5517,7 +5858,7 @@
  },
  {
   "name": "Game Exchange",
-  "group": "G079",
+  "group": "G080",
   "modelId": 17036,
   "nature": "service",
   "troves": [
@@ -5570,7 +5911,7 @@
  },
  {
   "name": "Glazed & Confused Donuts",
-  "group": "G080",
+  "group": "G081",
   "modelId": 19148,
   "nature": "service",
   "troves": [
@@ -5753,7 +6094,7 @@
  },
  {
   "name": "Grimwood Apothecary",
-  "group": "G081",
+  "group": "G082",
   "modelId": 20839,
   "nature": "service",
   "troves": [
@@ -5797,7 +6138,7 @@
  },
  {
   "name": "Gym",
-  "group": "G082",
+  "group": "G083",
   "modelId": 15395,
   "nature": "service",
   "troves": [
@@ -5854,7 +6195,7 @@
  },
  {
   "name": "Hallow Spirit Costumes",
-  "group": "G083",
+  "group": "G084",
   "modelId": 17046,
   "nature": "service",
   "troves": [
@@ -5885,7 +6226,7 @@
  },
  {
   "name": "Hardware Store",
-  "group": "G084",
+  "group": "G085",
   "modelId": 16041,
   "nature": "service",
   "troves": [
@@ -5939,7 +6280,7 @@
  },
  {
   "name": "Haunted Ghost Tour House",
-  "group": "G085",
+  "group": "G086",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -5961,7 +6302,7 @@
   ],
   "recipes": [
    "applause-2",
-   "confetti-toss-2",
+   "confetti-toss-1",
    "crowd-pleaser-1",
    "encore-2",
    "fireworks-2",
@@ -5973,6 +6314,7 @@
    "punchline-1",
    "royal-orb-2",
    "royal-robe-2",
+   "scepter-1",
    "snappy-comeback-2",
    "snow-globe-1",
    "special-guest-1",
@@ -5991,14 +6333,13 @@
    "Golden Record",
    "Harmony",
    "Invisible Cloak",
-   "Scepter",
    "Tiara",
    "Violin"
   ]
  },
  {
   "name": "High School",
-  "group": "G049",
+  "group": "G050",
   "modelId": 15686,
   "nature": "service",
   "troves": [
@@ -6099,7 +6440,7 @@
  },
  {
   "name": "Hook & Tackle Bait Shop",
-  "group": "G086",
+  "group": "G087",
   "modelId": 19237,
   "nature": "service",
   "troves": [
@@ -6138,7 +6479,7 @@
  },
  {
   "name": "Hospital",
-  "group": "G042",
+  "group": "G044",
   "modelId": 15543,
   "nature": "service",
   "troves": [
@@ -6195,7 +6536,7 @@
  },
  {
   "name": "Ice cream Parlor",
-  "group": "G087",
+  "group": "G088",
   "modelId": 16127,
   "nature": "service",
   "troves": [
@@ -6299,7 +6640,7 @@
  },
  {
   "name": "Information Kiosk",
-  "group": "G088",
+  "group": "G089",
   "modelId": 16142,
   "nature": "service",
   "troves": [
@@ -6359,7 +6700,7 @@
  },
  {
   "name": "Jewelry",
-  "group": "G089",
+  "group": "G090",
   "modelId": 16139,
   "nature": "service",
   "troves": [
@@ -6410,7 +6751,7 @@
  },
  {
   "name": "Junior College",
-  "group": "G090",
+  "group": "G091",
   "modelId": 16136,
   "nature": "service",
   "troves": [
@@ -6498,7 +6839,7 @@
  },
  {
   "name": "Kentucky Fried Kiosk",
-  "group": "G091",
+  "group": "G092",
   "modelId": 18770,
   "nature": "service",
   "troves": [
@@ -6543,7 +6884,7 @@
  },
  {
   "name": "Kiosk - Donuts",
-  "group": "G039",
+  "group": "G040",
   "modelId": 16128,
   "nature": "service",
   "troves": [
@@ -6588,7 +6929,7 @@
  },
  {
   "name": "Kiosk - Fried Chicken",
-  "group": "G091",
+  "group": "G092",
   "modelId": 16138,
   "nature": "service",
   "troves": [
@@ -6633,7 +6974,7 @@
  },
  {
   "name": "Kiosk - Gelato",
-  "group": "G092",
+  "group": "G093",
   "modelId": 15912,
   "nature": "service",
   "troves": [
@@ -6673,7 +7014,7 @@
  },
  {
   "name": "Kiosk - Hamburger",
-  "group": "G093",
+  "group": "G094",
   "modelId": 16016,
   "nature": "service",
   "troves": [
@@ -6714,7 +7055,7 @@
  },
  {
   "name": "Kiosk - Hot Dog",
-  "group": "G039",
+  "group": "G040",
   "modelId": 15765,
   "nature": "service",
   "troves": [
@@ -6759,7 +7100,7 @@
  },
  {
   "name": "Kiosk - Pizza",
-  "group": "G094",
+  "group": "G095",
   "modelId": 15911,
   "nature": "service",
   "troves": [
@@ -6802,7 +7143,7 @@
  },
  {
   "name": "Kiosk - Sushi",
-  "group": "G095",
+  "group": "G096",
   "modelId": 16048,
   "nature": "service",
   "troves": [
@@ -6845,7 +7186,7 @@
  },
  {
   "name": "Kiosk - Taco",
-  "group": "G096",
+  "group": "G097",
   "modelId": 16042,
   "nature": "service",
   "troves": [
@@ -6938,7 +7279,7 @@
  },
  {
   "name": "Large Court house",
-  "group": "G048",
+  "group": "G049",
   "modelId": 16907,
   "nature": "service",
   "troves": [
@@ -6978,7 +7319,7 @@
  },
  {
   "name": "Large Day care",
-  "group": "G051",
+  "group": "G052",
   "modelId": 16926,
   "nature": "service",
   "troves": [
@@ -7023,7 +7364,7 @@
  },
  {
   "name": "Large Electronic store",
-  "group": "G068",
+  "group": "G069",
   "modelId": 17019,
   "nature": "service",
   "troves": [
@@ -7129,7 +7470,7 @@
  },
  {
   "name": "Large Office",
-  "group": "G097",
+  "group": "G098",
   "modelId": 17024,
   "nature": "service",
   "troves": [
@@ -7193,7 +7534,7 @@
  },
  {
   "name": "Large Sports Bar",
-  "group": "G071",
+  "group": "G072",
   "modelId": 16916,
   "nature": "service",
   "troves": [
@@ -7227,7 +7568,7 @@
  },
  {
   "name": "Laundromat",
-  "group": "G058",
+  "group": "G059",
   "modelId": 15763,
   "nature": "service",
   "troves": [
@@ -7309,7 +7650,7 @@
  },
  {
   "name": "Live Jams Stage",
-  "group": "G098",
+  "group": "G099",
   "modelId": 19725,
   "nature": "service",
   "troves": [
@@ -7332,7 +7673,7 @@
   "recipes": [
    "applause-2",
    "cloud-nine-2",
-   "confetti-toss-2",
+   "confetti-toss-1",
    "crowd-pleaser-1",
    "crown-2",
    "encore-2",
@@ -7368,7 +7709,7 @@
  },
  {
   "name": "Live Theater",
-  "group": "G098",
+  "group": "G099",
   "modelId": 16140,
   "nature": "service",
   "troves": [
@@ -7391,7 +7732,7 @@
   "recipes": [
    "applause-2",
    "cloud-nine-2",
-   "confetti-toss-2",
+   "confetti-toss-1",
    "crowd-pleaser-1",
    "crown-2",
    "encore-2",
@@ -7487,7 +7828,7 @@
  },
  {
   "name": "Logistics center: Nexus Point",
-  "group": "G099",
+  "group": "G100",
   "modelId": 17403,
   "nature": "service",
   "troves": [
@@ -7530,7 +7871,7 @@
  },
  {
   "name": "Logistics center: Zenith Terminal",
-  "group": "G099",
+  "group": "G100",
   "modelId": 17402,
   "nature": "service",
   "troves": [
@@ -7606,7 +7947,7 @@
  },
  {
   "name": "Lotus of Upland Thai House",
-  "group": "G100",
+  "group": "G101",
   "modelId": 17903,
   "nature": "service",
   "troves": [
@@ -7660,7 +8001,7 @@
  },
  {
   "name": "Luxury Fashion Boutique",
-  "group": "G101",
+  "group": "G102",
   "modelId": 16587,
   "nature": "service",
   "troves": [
@@ -7721,7 +8062,7 @@
  },
  {
   "name": "Luxury Restaurant",
-  "group": "G074",
+  "group": "G075",
   "modelId": 16788,
   "nature": "service",
   "troves": [
@@ -7747,7 +8088,7 @@
    "casserole-1",
    "caviar-1",
    "chicken-soup-2",
-   "confetti-toss-3",
+   "confetti-toss-2",
    "crab-2",
    "fire-extinguisher-1",
    "graduation-1",
@@ -7787,7 +8128,7 @@
  },
  {
   "name": "Madame Moon's Fortune Telling",
-  "group": "G102",
+  "group": "G103",
   "modelId": 20841,
   "nature": "service",
   "troves": [
@@ -7825,7 +8166,7 @@
  },
  {
   "name": "Main Squeeze Lemonade",
-  "group": "G039",
+  "group": "G040",
   "modelId": 19149,
   "nature": "service",
   "troves": [
@@ -7870,7 +8211,7 @@
  },
  {
   "name": "Main Street Modular Apartments: Fashion Boutique Store Edition",
-  "group": "G101",
+  "group": "G102",
   "modelId": 17035,
   "nature": "mixed",
   "troves": [
@@ -7909,7 +8250,7 @@
  },
  {
   "name": "Main Street Modular Apartments: Pier Pressure Fish Market",
-  "group": "G076",
+  "group": "G077",
   "modelId": 17899,
   "nature": "mixed",
   "troves": [
@@ -7946,7 +8287,7 @@
  },
  {
   "name": "Main Street Modular Apartments: Pizzeria Edition",
-  "group": "G103",
+  "group": "G104",
   "modelId": 16919,
   "nature": "mixed",
   "troves": [
@@ -7971,7 +8312,7 @@
    "casserole-1",
    "charcoal-2",
    "chicken-soup-2",
-   "confetti-toss-3",
+   "confetti-toss-2",
    "fire-extinguisher-1",
    "graduation-1",
    "high-spirits-1",
@@ -8001,7 +8342,7 @@
  },
  {
   "name": "Main Street Modular Apartments: Shoe Store Edition",
-  "group": "G104",
+  "group": "G105",
   "modelId": 17022,
   "nature": "mixed",
   "troves": [
@@ -8172,7 +8513,7 @@
  },
  {
   "name": "Main Street Modular: Pacific Northwest Trading Post Edition",
-  "group": "G105",
+  "group": "G106",
   "modelId": 17854,
   "nature": "mixed",
   "troves": [
@@ -8390,7 +8731,7 @@
  },
  {
   "name": "Mainstreet Modular Apartments: Clothing Boutique",
-  "group": "G101",
+  "group": "G102",
   "modelId": 16422,
   "nature": "mixed",
   "troves": [
@@ -8429,7 +8770,7 @@
  },
  {
   "name": "Mainstreet Modular Apartments: Farmer Supply Editions",
-  "group": "G106",
+  "group": "G107",
   "modelId": 19047,
   "nature": "mixed",
   "troves": [
@@ -8473,7 +8814,7 @@
  },
  {
   "name": "Mainstreet Modular Apartments: Laundromat Edition",
-  "group": "G058",
+  "group": "G059",
   "modelId": 17018,
   "nature": "mixed",
   "troves": [
@@ -8710,7 +9051,7 @@
  },
  {
   "name": "Mainstreet Modular Apartments: Zoomies Skate Shop Edition",
-  "group": "G107",
+  "group": "G108",
   "modelId": 19146,
   "nature": "mixed",
   "troves": [
@@ -8873,7 +9214,7 @@
  },
  {
   "name": "Martial Arts Dojo",
-  "group": "G108",
+  "group": "G109",
   "modelId": 16789,
   "nature": "service",
   "troves": [
@@ -8925,7 +9266,7 @@
  },
  {
   "name": "Massage Parlor",
-  "group": "G109",
+  "group": "G110",
   "modelId": 15910,
   "nature": "service",
   "troves": [
@@ -9016,7 +9357,7 @@
  },
  {
   "name": "Mexican Restaurant",
-  "group": "G067",
+  "group": "G068",
   "modelId": 17055,
   "nature": "service",
   "troves": [
@@ -9139,7 +9480,7 @@
  },
  {
   "name": "Mile’s Popcorn",
-  "group": "G039",
+  "group": "G040",
   "modelId": 19179,
   "nature": "service",
   "troves": [
@@ -9247,7 +9588,7 @@
  },
  {
   "name": "Modern Hotel",
-  "group": "G041",
+  "group": "G043",
   "modelId": 16687,
   "nature": "service",
   "troves": [
@@ -9311,7 +9652,7 @@
  },
  {
   "name": "Moonbeam Diner",
-  "group": "G110",
+  "group": "G111",
   "modelId": 17944,
   "nature": "service",
   "troves": [
@@ -9362,7 +9703,7 @@
  },
  {
   "name": "More Than Three Bottles Condiment Kiosk",
-  "group": "G039",
+  "group": "G040",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -9407,7 +9748,7 @@
  },
  {
   "name": "Motel",
-  "group": "G041",
+  "group": "G043",
   "modelId": 16701,
   "nature": "service",
   "troves": [
@@ -9471,7 +9812,7 @@
  },
  {
   "name": "Mother Cluckers Chicken",
-  "group": "G036",
+  "group": "G037",
   "modelId": 20842,
   "nature": "service",
   "troves": [
@@ -9505,7 +9846,7 @@
    "chicken-soup-2",
    "chili-powder-1",
    "cod-1",
-   "confetti-toss-3",
+   "confetti-toss-2",
    "crab-2",
    "fire-extinguisher-1",
    "graduation-1",
@@ -9616,7 +9957,7 @@
  },
  {
   "name": "Movie Theatre",
-  "group": "G037",
+  "group": "G038",
   "modelId": 15136,
   "nature": "service",
   "troves": [
@@ -9654,7 +9995,7 @@
  },
  {
   "name": "Musical Instrument Store",
-  "group": "G111",
+  "group": "G112",
   "modelId": 16888,
   "nature": "service",
   "troves": [
@@ -9738,7 +10079,7 @@
  },
  {
   "name": "Nathan’s Infamous Hot Dog Stand",
-  "group": "G039",
+  "group": "G040",
   "modelId": 17682,
   "nature": "service",
   "troves": [
@@ -9783,7 +10124,7 @@
  },
  {
   "name": "Natural History Museum",
-  "group": "G112",
+  "group": "G113",
   "modelId": 16130,
   "nature": "service",
   "troves": [
@@ -9930,7 +10271,7 @@
  },
  {
   "name": "Neighborhood Police Station",
-  "group": "G113",
+  "group": "G114",
   "modelId": 16182,
   "nature": "service",
   "troves": [
@@ -9973,7 +10314,7 @@
  },
  {
   "name": "Neon Glide Roller Rink",
-  "group": "G114",
+  "group": "G115",
   "modelId": 16699,
   "nature": "service",
   "troves": [
@@ -10015,7 +10356,7 @@
  },
  {
   "name": "Newspaper Headquarters",
-  "group": "G115",
+  "group": "G116",
   "modelId": 17020,
   "nature": "service",
   "troves": [
@@ -10049,7 +10390,7 @@
  },
  {
   "name": "Newspaper Stand",
-  "group": "G116",
+  "group": "G117",
   "modelId": 16265,
   "nature": "service",
   "troves": [
@@ -10084,7 +10425,7 @@
  },
  {
   "name": "Night Club",
-  "group": "G043",
+  "group": "G045",
   "modelId": 16015,
   "nature": "service",
   "troves": [
@@ -10118,7 +10459,7 @@
  },
  {
   "name": "Nomi Sushi Bar",
-  "group": "G117",
+  "group": "G118",
   "modelId": 17291,
   "nature": "service",
   "troves": [
@@ -10187,7 +10528,7 @@
  },
  {
   "name": "Off the Wall Skate Park",
-  "group": "G118",
+  "group": "G119",
   "modelId": 18772,
   "nature": "service",
   "troves": [
@@ -10239,7 +10580,7 @@
  },
  {
   "name": "Office Complex",
-  "group": "G097",
+  "group": "G098",
   "modelId": 17026,
   "nature": "service",
   "troves": [
@@ -10292,7 +10633,7 @@
  },
  {
   "name": "Office Tower",
-  "group": "G097",
+  "group": "G098",
   "modelId": 17025,
   "nature": "service",
   "troves": [
@@ -10345,7 +10686,7 @@
  },
  {
   "name": "Oil Change center",
-  "group": "G119",
+  "group": "G120",
   "modelId": 16773,
   "nature": "service",
   "troves": [
@@ -10382,7 +10723,7 @@
  },
  {
   "name": "Old Asylum",
-  "group": "G120",
+  "group": "G121",
   "modelId": 16360,
   "nature": "service",
   "troves": [
@@ -10583,7 +10924,7 @@
  },
  {
   "name": "Omaha Retro Googie Farmers Market",
-  "group": "G073",
+  "group": "G074",
   "modelId": 17946,
   "nature": "service",
   "troves": [
@@ -10653,7 +10994,7 @@
  },
  {
   "name": "Optometrist",
-  "group": "G121",
+  "group": "G122",
   "modelId": 16589,
   "nature": "service",
   "troves": [
@@ -10874,7 +11215,7 @@
  },
  {
   "name": "Performing Arts Center",
-  "group": "G098",
+  "group": "G099",
   "modelId": 15909,
   "nature": "service",
   "troves": [
@@ -10897,7 +11238,7 @@
   "recipes": [
    "applause-2",
    "cloud-nine-2",
-   "confetti-toss-2",
+   "confetti-toss-1",
    "crowd-pleaser-1",
    "crown-2",
    "encore-2",
@@ -10933,7 +11274,7 @@
  },
  {
   "name": "Pet Shop",
-  "group": "G122",
+  "group": "G123",
   "modelId": 16529,
   "nature": "service",
   "troves": [
@@ -10972,7 +11313,7 @@
  },
  {
   "name": "Pharmacy",
-  "group": "G064",
+  "group": "G065",
   "modelId": 16357,
   "nature": "service",
   "troves": [
@@ -11014,7 +11355,7 @@
  },
  {
   "name": "Pho Whoa",
-  "group": "G123",
+  "group": "G124",
   "modelId": 17865,
   "nature": "service",
   "troves": [
@@ -11067,7 +11408,7 @@
  },
  {
   "name": "Physical Therapy Clinic",
-  "group": "G124",
+  "group": "G125",
   "modelId": 16198,
   "nature": "service",
   "troves": [
@@ -11096,7 +11437,7 @@
  },
  {
   "name": "Pickle Ball Courts",
-  "group": "G125",
+  "group": "G126",
   "modelId": 19049,
   "nature": "service",
   "troves": [
@@ -11180,7 +11521,7 @@
  },
  {
   "name": "Pizzeria",
-  "group": "G103",
+  "group": "G104",
   "modelId": 16893,
   "nature": "service",
   "troves": [
@@ -11205,7 +11546,7 @@
    "casserole-1",
    "charcoal-2",
    "chicken-soup-2",
-   "confetti-toss-3",
+   "confetti-toss-2",
    "fire-extinguisher-1",
    "graduation-1",
    "high-spirits-1",
@@ -11235,7 +11576,7 @@
  },
  {
   "name": "Planetarium",
-  "group": "G126",
+  "group": "G127",
   "modelId": 16694,
   "nature": "service",
   "troves": [
@@ -11281,7 +11622,7 @@
  },
  {
   "name": "Police Detention center",
-  "group": "G113",
+  "group": "G114",
   "modelId": 16900,
   "nature": "service",
   "troves": [
@@ -11324,7 +11665,7 @@
  },
  {
   "name": "Police Headquarters",
-  "group": "G113",
+  "group": "G114",
   "modelId": 15135,
   "nature": "service",
   "troves": [
@@ -11430,7 +11771,7 @@
  },
  {
   "name": "Post Office",
-  "group": "G127",
+  "group": "G128",
   "modelId": 16183,
   "nature": "service",
   "troves": [
@@ -11459,7 +11800,7 @@
  },
  {
   "name": "Post Office Distribution Center",
-  "group": "G127",
+  "group": "G128",
   "modelId": 16695,
   "nature": "service",
   "troves": [
@@ -11488,7 +11829,7 @@
  },
  {
   "name": "Private Swim Club",
-  "group": "G128",
+  "group": "G129",
   "modelId": 19483,
   "nature": "service",
   "troves": [
@@ -11612,7 +11953,7 @@
  },
  {
   "name": "Public Pool",
-  "group": "G129",
+  "group": "G130",
   "modelId": 16685,
   "nature": "service",
   "troves": [
@@ -11665,7 +12006,7 @@
  },
  {
   "name": "Pure Pose Yoga",
-  "group": "G130",
+  "group": "G131",
   "modelId": 17293,
   "nature": "service",
   "troves": [
@@ -11706,7 +12047,7 @@
  },
  {
   "name": "QuickCash ATM",
-  "group": "G131",
+  "group": "G132",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -11778,7 +12119,7 @@
  },
  {
   "name": "Quickserver Surf Co",
-  "group": "G132",
+  "group": "G133",
   "modelId": 18771,
   "nature": "service",
   "troves": [
@@ -11811,7 +12152,7 @@
  },
  {
   "name": "Radio Station",
-  "group": "G133",
+  "group": "G134",
   "modelId": 16883,
   "nature": "service",
   "troves": [
@@ -11849,7 +12190,7 @@
  },
  {
   "name": "Ramen Restaurant",
-  "group": "G134",
+  "group": "G135",
   "modelId": 16774,
   "nature": "service",
   "troves": [
@@ -11914,7 +12255,7 @@
  },
  {
   "name": "Recycling Center",
-  "group": "G135",
+  "group": "G136",
   "modelId": 16264,
   "nature": "service",
   "troves": [
@@ -12003,7 +12344,7 @@
  },
  {
   "name": "Regional Hospital",
-  "group": "G042",
+  "group": "G044",
   "modelId": 17295,
   "nature": "service",
   "troves": [
@@ -12060,7 +12401,7 @@
  },
  {
   "name": "Regional Police Station",
-  "group": "G113",
+  "group": "G114",
   "modelId": 17292,
   "nature": "service",
   "troves": [
@@ -12103,7 +12444,7 @@
  },
  {
   "name": "Rick's Sporting Goods",
-  "group": "G136",
+  "group": "G137",
   "modelId": 17290,
   "nature": "service",
   "troves": [
@@ -12142,7 +12483,7 @@
  },
  {
   "name": "Rip Curl’d Swimwear",
-  "group": "G137",
+  "group": "G138",
   "modelId": 19178,
   "nature": "service",
   "troves": [
@@ -12173,7 +12514,7 @@
  },
  {
   "name": "Salem Shawarma Kiosk",
-  "group": "G039",
+  "group": "G040",
   "modelId": 20711,
   "nature": "service",
   "troves": [
@@ -12218,7 +12559,7 @@
  },
  {
   "name": "Sausage Stand",
-  "group": "G039",
+  "group": "G040",
   "modelId": 16143,
   "nature": "service",
   "troves": [
@@ -12263,7 +12604,7 @@
  },
  {
   "name": "Science Museum",
-  "group": "G138",
+  "group": "G139",
   "modelId": 16263,
   "nature": "service",
   "troves": [
@@ -12309,7 +12650,7 @@
  },
  {
   "name": "Seattle Music Venue Service Structure",
-  "group": "G139",
+  "group": "G140",
   "modelId": 16923,
   "nature": "service",
   "troves": [
@@ -12358,7 +12699,7 @@
  },
  {
   "name": "Set Point Beach Club",
-  "group": "G140",
+  "group": "G141",
   "modelId": 19147,
   "nature": "service",
   "troves": [
@@ -12411,7 +12752,7 @@
  },
  {
   "name": "Shawarma Street Co.",
-  "group": "G039",
+  "group": "G040",
   "modelId": 17901,
   "nature": "service",
   "troves": [
@@ -12456,7 +12797,7 @@
  },
  {
   "name": "Singapore Kopitiam",
-  "group": "G141",
+  "group": "G142",
   "modelId": 16691,
   "nature": "service",
   "troves": [
@@ -12499,7 +12840,7 @@
  },
  {
   "name": "Skyline Medical Center",
-  "group": "G042",
+  "group": "G044",
   "modelId": 17941,
   "nature": "service",
   "troves": [
@@ -12567,7 +12908,7 @@
  },
  {
   "name": "Small Farmers Market",
-  "group": "G073",
+  "group": "G074",
   "modelId": 16901,
   "nature": "service",
   "troves": [
@@ -12626,7 +12967,7 @@
  },
  {
   "name": "Small Office",
-  "group": "G097",
+  "group": "G098",
   "modelId": 17023,
   "nature": "service",
   "troves": [
@@ -12723,7 +13064,7 @@
  },
  {
   "name": "Sneaker Store",
-  "group": "G104",
+  "group": "G105",
   "modelId": 16702,
   "nature": "service",
   "troves": [
@@ -12758,7 +13099,7 @@
  },
  {
   "name": "Soccer Field",
-  "group": "G142",
+  "group": "G143",
   "modelId": 17044,
   "nature": "service",
   "troves": [
@@ -12906,7 +13247,7 @@
  },
  {
   "name": "South America Modular Apartments: Rodizio Edition",
-  "group": "G143",
+  "group": "G144",
   "modelId": 17049,
   "nature": "service",
   "troves": [
@@ -13025,7 +13366,7 @@
  },
  {
   "name": "Southside Boxing Club",
-  "group": "G144",
+  "group": "G145",
   "modelId": 17060,
   "nature": "service",
   "troves": [
@@ -13100,7 +13441,7 @@
  },
  {
   "name": "Sports Courts",
-  "group": "G145",
+  "group": "G146",
   "modelId": 15542,
   "nature": "service",
   "troves": [
@@ -13155,7 +13496,7 @@
  },
  {
   "name": "Starlite Precinct",
-  "group": "G113",
+  "group": "G114",
   "modelId": 17942,
   "nature": "service",
   "troves": [
@@ -13198,7 +13539,7 @@
  },
  {
   "name": "Steakhouse",
-  "group": "G143",
+  "group": "G144",
   "modelId": 17021,
   "nature": "service",
   "troves": [
@@ -13390,7 +13731,7 @@
  },
  {
   "name": "Sunglass Shack",
-  "group": "G146",
+  "group": "G147",
   "modelId": 19484,
   "nature": "service",
   "troves": [
@@ -13678,7 +14019,7 @@
  },
  {
   "name": "Swiggly Soda Shop",
-  "group": "G147",
+  "group": "G148",
   "modelId": 17900,
   "nature": "service",
   "troves": [
@@ -13718,7 +14059,7 @@
  },
  {
   "name": "SynthTag Laser Tag",
-  "group": "G148",
+  "group": "G149",
   "modelId": 16697,
   "nature": "service",
   "troves": [
@@ -13760,7 +14101,7 @@
  },
  {
   "name": "Taco Stand",
-  "group": "G096",
+  "group": "G097",
   "modelId": 19050,
   "nature": "service",
   "troves": [
@@ -13802,7 +14143,7 @@
  },
  {
   "name": "Takasaki Retro Googie Farmers Market",
-  "group": "G073",
+  "group": "G074",
   "modelId": 17947,
   "nature": "service",
   "troves": [
@@ -13861,7 +14202,7 @@
  },
  {
   "name": "Tandoor House",
-  "group": "G149",
+  "group": "G150",
   "modelId": 17058,
   "nature": "service",
   "troves": [
@@ -13916,7 +14257,7 @@
  },
  {
   "name": "Tapas Bar",
-  "group": "G150",
+  "group": "G151",
   "modelId": 16195,
   "nature": "service",
   "troves": [
@@ -13979,7 +14320,7 @@
  },
  {
   "name": "Tattoo Studio",
-  "group": "G065",
+  "group": "G066",
   "modelId": 17029,
   "nature": "service",
   "troves": [
@@ -14024,7 +14365,7 @@
  },
  {
   "name": "Taxi Depot",
-  "group": "G151",
+  "group": "G152",
   "modelId": 16884,
   "nature": "service",
   "troves": [
@@ -14056,7 +14397,7 @@
  },
  {
   "name": "Tennis court",
-  "group": "G152",
+  "group": "G153",
   "modelId": 17056,
   "nature": "service",
   "troves": [
@@ -14096,7 +14437,7 @@
  },
  {
   "name": "The Amsterdam Cheese House",
-  "group": "G153",
+  "group": "G154",
   "modelId": 19201,
   "nature": "service",
   "troves": [
@@ -14173,7 +14514,7 @@
  },
  {
   "name": "The Atomic Firehouse",
-  "group": "G075",
+  "group": "G076",
   "modelId": 18540,
   "nature": "service",
   "troves": [
@@ -14348,7 +14689,7 @@
  },
  {
   "name": "The Burger Stop",
-  "group": "G060",
+  "group": "G061",
   "modelId": 19235,
   "nature": "service",
   "troves": [
@@ -14401,7 +14742,7 @@
  },
  {
   "name": "The Cinnamon Swirl Kiosk",
-  "group": "G039",
+  "group": "G040",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -14446,7 +14787,7 @@
  },
  {
   "name": "The Climbing Collective",
-  "group": "G154",
+  "group": "G155",
   "modelId": 19002,
   "nature": "service",
   "troves": [
@@ -14489,7 +14830,7 @@
  },
  {
   "name": "The Corner Drugstore",
-  "group": "G064",
+  "group": "G065",
   "modelId": 18572,
   "nature": "service",
   "troves": [
@@ -14531,7 +14872,7 @@
  },
  {
   "name": "The Crepe Corner",
-  "group": "G039",
+  "group": "G040",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -14576,7 +14917,7 @@
  },
  {
   "name": "The Crepe Escape",
-  "group": "G039",
+  "group": "G040",
   "modelId": 18449,
   "nature": "service",
   "troves": [
@@ -14621,7 +14962,7 @@
  },
  {
   "name": "The Crispy Crust Pizza",
-  "group": "G039",
+  "group": "G040",
   "modelId": 20095,
   "nature": "service",
   "troves": [
@@ -14666,7 +15007,7 @@
  },
  {
   "name": "The Crispy Empanada Kiosk",
-  "group": "G039",
+  "group": "G040",
   "modelId": 18538,
   "nature": "service",
   "troves": [
@@ -14711,7 +15052,7 @@
  },
  {
   "name": "The Crooked Cod",
-  "group": "G039",
+  "group": "G040",
   "modelId": 20363,
   "nature": "service",
   "troves": [
@@ -14938,7 +15279,7 @@
  },
  {
   "name": "The Golden Vault Bank",
-  "group": "G155",
+  "group": "G156",
   "modelId": 18571,
   "nature": "service",
   "troves": [
@@ -15078,7 +15419,7 @@
  },
  {
   "name": "The Grimwood Hotel",
-  "group": "G041",
+  "group": "G043",
   "modelId": 20362,
   "nature": "service",
   "troves": [
@@ -15256,7 +15597,7 @@
  },
  {
   "name": "The Hollow Grave Funeral Home",
-  "group": "G078",
+  "group": "G079",
   "modelId": 20869,
   "nature": "service",
   "troves": [
@@ -15356,7 +15697,7 @@
  },
  {
   "name": "The Lobster Shack",
-  "group": "G156",
+  "group": "G157",
   "modelId": 17047,
   "nature": "service",
   "troves": [
@@ -15409,7 +15750,7 @@
  },
  {
   "name": "The Lucky Star Hotel",
-  "group": "G041",
+  "group": "G043",
   "modelId": 18451,
   "nature": "service",
   "troves": [
@@ -15587,7 +15928,7 @@
  },
  {
   "name": "The Patty Shack",
-  "group": "G060",
+  "group": "G061",
   "modelId": 17825,
   "nature": "service",
   "troves": [
@@ -15710,7 +16051,7 @@
  },
  {
   "name": "The Salty Twist Pretzel Stand",
-  "group": "G039",
+  "group": "G040",
   "modelId": 19005,
   "nature": "service",
   "troves": [
@@ -15755,7 +16096,7 @@
  },
  {
   "name": "The Skyline Courthouse",
-  "group": "G048",
+  "group": "G049",
   "modelId": 18450,
   "nature": "service",
   "troves": [
@@ -15795,7 +16136,7 @@
  },
  {
   "name": "The Slice Station",
-  "group": "G094",
+  "group": "G095",
   "modelId": 17867,
   "nature": "service",
   "troves": [
@@ -15889,7 +16230,7 @@
  },
  {
   "name": "The Starline Theater",
-  "group": "G098",
+  "group": "G099",
   "modelId": 18541,
   "nature": "service",
   "troves": [
@@ -15912,7 +16253,7 @@
   "recipes": [
    "applause-2",
    "cloud-nine-2",
-   "confetti-toss-2",
+   "confetti-toss-1",
    "crowd-pleaser-1",
    "crown-2",
    "encore-2",
@@ -15948,7 +16289,7 @@
  },
  {
   "name": "The Sugar Ring Donut Kiosk",
-  "group": "G039",
+  "group": "G040",
   "modelId": 21273,
   "nature": "service",
   "troves": [
@@ -15993,7 +16334,7 @@
  },
  {
   "name": "The Thrift Gap",
-  "group": "G157",
+  "group": "G158",
   "modelId": 17828,
   "nature": "service",
   "troves": [
@@ -16291,7 +16632,7 @@
  },
  {
   "name": "The Totally Official Cup Flag Stand",
-  "group": "G158",
+  "group": "G159",
   "modelId": 18181,
   "nature": "service",
   "troves": [
@@ -16331,7 +16672,7 @@
  },
  {
   "name": "The Twisted Pretzel",
-  "group": "G039",
+  "group": "G040",
   "modelId": 20873,
   "nature": "service",
   "troves": [
@@ -16376,7 +16717,7 @@
  },
  {
   "name": "The Upland Needle",
-  "group": "G159",
+  "group": "G160",
   "modelId": 19004,
   "nature": "service",
   "troves": [
@@ -16410,7 +16751,7 @@
  },
  {
   "name": "The Upland Rodeo",
-  "group": "G160",
+  "group": "G161",
   "modelId": 19236,
   "nature": "service",
   "troves": [
@@ -16511,7 +16852,7 @@
  },
  {
   "name": "The Victory Gym",
-  "group": "G082",
+  "group": "G083",
   "modelId": 18573,
   "nature": "service",
   "troves": [
@@ -16734,7 +17075,7 @@
  },
  {
   "name": "Theater",
-  "group": "G098",
+  "group": "G099",
   "modelId": 8919,
   "nature": "service",
   "troves": [
@@ -16757,7 +17098,7 @@
   "recipes": [
    "applause-2",
    "cloud-nine-2",
-   "confetti-toss-2",
+   "confetti-toss-1",
    "crowd-pleaser-1",
    "crown-2",
    "encore-2",
@@ -16793,7 +17134,7 @@
  },
  {
   "name": "Thee Olde Spaghetti Factory",
-  "group": "G161",
+  "group": "G162",
   "modelId": 17681,
   "nature": "service",
   "troves": [
@@ -16848,7 +17189,7 @@
  },
  {
   "name": "Tire shop",
-  "group": "G162",
+  "group": "G163",
   "modelId": 16682,
   "nature": "service",
   "troves": [
@@ -16888,7 +17229,7 @@
  },
  {
   "name": "Totally Official Cup Merch Kiosk",
-  "group": "G158",
+  "group": "G159",
   "modelId": 17952,
   "nature": "service",
   "troves": [
@@ -16939,7 +17280,7 @@
  },
  {
   "name": "Toy Store",
-  "group": "G163",
+  "group": "G164",
   "modelId": 16686,
   "nature": "service",
   "troves": [
@@ -17045,7 +17386,7 @@
  },
  {
   "name": "Try Harder Gym",
-  "group": "G082",
+  "group": "G083",
   "modelId": 16918,
   "nature": "service",
   "troves": [
@@ -17102,7 +17443,7 @@
  },
  {
   "name": "Ultra Beauty Co",
-  "group": "G164",
+  "group": "G165",
   "modelId": 17037,
   "nature": "service",
   "troves": [
@@ -17152,7 +17493,7 @@
  },
  {
   "name": "University",
-  "group": "G090",
+  "group": "G091",
   "modelId": 15908,
   "nature": "service",
   "troves": [
@@ -17240,7 +17581,7 @@
  },
  {
   "name": "UPhone Store",
-  "group": "G062",
+  "group": "G063",
   "modelId": 17955,
   "nature": "service",
   "troves": [
@@ -17353,7 +17694,7 @@
  },
  {
   "name": "Upland Junior High",
-  "group": "G049",
+  "group": "G050",
   "modelId": 17953,
   "nature": "service",
   "troves": [
@@ -17442,8 +17783,98 @@
   ]
  },
  {
+  "name": "Uppie Research Center",
+  "group": "G166",
+  "modelId": null,
+  "nature": "service",
+  "troves": [
+   "Ancient Scroll",
+   "Clay",
+   "Cookie",
+   "Fist Bump",
+   "Fossil",
+   "Gather Round",
+   "High Five",
+   "Lens",
+   "Mittens",
+   "Photograph",
+   "Postcard",
+   "Quartz",
+   "Sand",
+   "Scout Patch",
+   "Scrapbook"
+  ],
+  "recipes": [
+   "action-figure-1",
+   "ancient-scroll-1",
+   "asparagus-2",
+   "babysitting-2",
+   "basketball-1",
+   "battery-pack-2",
+   "bedtime-story-2",
+   "birthday-wish-2",
+   "carpenter-square-1",
+   "chickpea-2",
+   "coat-drive-2",
+   "cranberry-2",
+   "cucumber-2",
+   "family-crest-1",
+   "football-1",
+   "frisbee-1",
+   "geode-2",
+   "graduation-2",
+   "hammer-1",
+   "happy-tears-1",
+   "kite-1",
+   "laurel-wreath-1",
+   "medal-1",
+   "medallion-2",
+   "microscope-2",
+   "moral-support-1",
+   "new-friend-1",
+   "oil-painting-1",
+   "passion-fruit-2",
+   "pinky-promise-2",
+   "potluck-2",
+   "pumpkin-2",
+   "sleepover-2",
+   "snuggle-2",
+   "squad-1",
+   "talent-show-1",
+   "time-capsule-1",
+   "time-capsule-2",
+   "tomato-2",
+   "varsity-jacket-2"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Belly Laugh",
+   "Boxing Gloves",
+   "Compass",
+   "Fruit Basket",
+   "Ginger",
+   "Gyroscope",
+   "Huddle",
+   "Ice Cream",
+   "Ingot",
+   "Multitool",
+   "Photograph",
+   "Pure Joy",
+   "Ramen Bowl",
+   "Shy Giggle",
+   "Skateboard",
+   "Soldering Iron",
+   "Standing Ovation",
+   "Sunlight",
+   "Tennis Racket",
+   "Title Belt",
+   "Tool Chest"
+  ]
+ },
+ {
   "name": "Uppie Research Lab",
-  "group": "G165",
+  "group": "G166",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -17555,7 +17986,7 @@
  },
  {
   "name": "Urgent care center",
-  "group": "G042",
+  "group": "G044",
   "modelId": 16882,
   "nature": "service",
   "troves": [
@@ -17623,7 +18054,7 @@
  },
  {
   "name": "Veterinary Clinic",
-  "group": "G166",
+  "group": "G167",
   "modelId": 16181,
   "nature": "service",
   "troves": [
@@ -17661,7 +18092,7 @@
  },
  {
   "name": "Waffle Home Diner",
-  "group": "G167",
+  "group": "G168",
   "modelId": 19048,
   "nature": "service",
   "troves": [
@@ -17713,7 +18144,7 @@
  },
  {
   "name": "Welcome Point Travel Center",
-  "group": "G088",
+  "group": "G089",
   "modelId": 19150,
   "nature": "service",
   "troves": [
@@ -17751,7 +18182,7 @@
  },
  {
   "name": "Wheel Alignment center",
-  "group": "G168",
+  "group": "G169",
   "modelId": 16894,
   "nature": "service",
   "troves": [
@@ -17788,7 +18219,7 @@
  },
  {
   "name": "ÜPKEA",
-  "group": "G169",
+  "group": "G170",
   "modelId": 17866,
   "nature": "service",
   "troves": [

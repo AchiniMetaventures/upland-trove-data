@@ -1,33 +1,33 @@
 {
  "schemaVersion": 1,
- "dataVersion": "2026.11.26-1",
- "generatedAt": "2026-11-26T13:33:28Z",
+ "dataVersion": "2026.12.02-1",
+ "generatedAt": "2026-12-02T07:38:14Z",
  "counts": {
   "troves": 501,
-  "buildings": 389,
+  "buildings": 395,
   "recipes": 710,
-  "plants": 43
+  "plants": 44
  },
  "files": {
   "troves.json": {
-   "bytes": 299668,
-   "sha256": "a03f338271e19bf0075bf6261bb61754e9b0383838b9e9cfe3b6d6f63a795168"
+   "bytes": 305347,
+   "sha256": "34821adb9ec52763389479cfa96420b941e6d4eb10ac54615339fcd245757f81"
   },
   "buildings.json": {
-   "bytes": 294959,
-   "sha256": "b144015f9d91102023c9e527ec5175dcc30e9a1e63f19f5bb7b59cec0f9b4dc8"
+   "bytes": 302241,
+   "sha256": "29188166533e08dcfe3dd7d5a4ee3beb6ef68cad85d00ddad8e9145452547375"
   },
   "recipes.json": {
-   "bytes": 327442,
-   "sha256": "dcef071d657e4c14d587ca3fd3538c7a20bfc798d39eabb5f22b4e5e9616ecc8"
+   "bytes": 333043,
+   "sha256": "0aaff26faee8c6b6083505d9d6d032a7f60c5492d27d3fb481f4af494300ff82"
   },
   "plants.json": {
-   "bytes": 11236,
-   "sha256": "9ff3eefe6ed474a09d9e06ab62e38f62a18ece6d51633557344d06651d093c08"
+   "bytes": 11494,
+   "sha256": "cbdfad0af378a21777ace8560fb4625ceeede342681a108de0fcffb355fb6c4f"
   },
   "catalog.json": {
-   "bytes": 75450,
-   "sha256": "8f57706918daa90cfb33304e52402a3fab23d0fe5c49d54e0484054c06cd88d6"
+   "bytes": 77033,
+   "sha256": "e24456ad914632998af4b241f2c8ada23d962803cf4a81bee6ba55e0bb7130f2"
   }
  },
  "notice": "Community data for the Smart Address Clipboard extension.",
