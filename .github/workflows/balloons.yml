@@ -30,13 +30,13 @@ on:
         required: false
         default: ""
       read_zones:
-        description: "Signal: map rectangles as JSON [[south,north,west,east],...] (empty = the zones of each city from zones.json, or balloons.json; up to 1500 when sent)"
+        description: "Signal: map rectangles as JSON [[south,north,west,east],...] (empty = the zones of each city from zones.json, the same tiles as Achini Upland Lab; up to 1500 when sent)"
         required: false
         default: ""
       read_parallel:
         description: "Signal: requests at the same time (1 to 10)"
         required: false
-        default: "5"
+        default: "10"
       read_minute:
         description: "Signal: minute of the hour when the balloons move"
         required: false
@@ -101,7 +101,7 @@ jobs:
         run: |
           args=(--data live-data --boxes balloons.json --cycle)
           if [ "$READ_NOW" = "true" ]; then
-            args=(--data live-data --boxes balloons.json --now --cities "$READ_CITIES" --parallel "${READ_PARALLEL:-5}" --minute "${READ_MINUTE:-11}")
+            args=(--data live-data --boxes balloons.json --now --cities "$READ_CITIES" --parallel "${READ_PARALLEL:-10}" --minute "${READ_MINUTE:-11}")
             if [ -n "$READ_CITY_IDS" ]; then args+=(--ids "$READ_CITY_IDS"); fi
             if [ -n "$READ_ZONES" ]; then args+=(--zones "$READ_ZONES"); fi
             if [ -n "$READ_INFO" ]; then args+=(--info "$READ_INFO"); fi

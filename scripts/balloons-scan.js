@@ -26,7 +26,7 @@ const fs = require("fs");
 const path = require("path");
 
 const API = process.env.UPLAND_API || "https://api.prod.upland.me";
-let PARALLEL = Number(process.env.BALLOON_PARALLEL) || 3;
+let PARALLEL = Number(process.env.BALLOON_PARALLEL) || 10;
 const GAP_MS = Number(process.env.BALLOON_GAP_MS) || 300;
 const FULL_EVERY_MIN = 60;       // balloons known: a full read at least this often
 const EMPTY_EVERY_MIN = 120;     // no balloon known: a full read this often
@@ -156,8 +156,10 @@ async function main() {
   if (!cfg || !Array.isArray(cfg.cities)) throw new Error("no city list in " + o.boxes);
   // every city we know zones for: the hand-checked list first, then the shared zone file (every Upland city)
   const zf = readJson(o.zonesFile, null);
-  const cityTable = cfg.cities.map((c) => ({ id: c.id !== undefined ? String(c.id) : "", name: c.name, boxes: c.boxes }));
-  if (zf && Array.isArray(zf.cities)) for (const c of zf.cities) if (c && Array.isArray(c.boxes) && !cityTable.some((k) => k.name.toLowerCase() === String(c.name).toLowerCase())) cityTable.push({ id: String(c.id || ""), name: String(c.name), boxes: c.boxes });
+  // zones.json (the same tiles as Achini Upland Lab, known to work everywhere) is the reference; balloons.json only adds a city it does not hold
+  const cityTable = [];
+  if (zf && Array.isArray(zf.cities)) for (const c of zf.cities) if (c && Array.isArray(c.boxes)) cityTable.push({ id: String(c.id || ""), name: String(c.name), boxes: c.boxes });
+  for (const c of cfg.cities) if (!cityTable.some((k) => k.name.toLowerCase() === String(c.name).toLowerCase())) cityTable.push({ id: c.id !== undefined ? String(c.id) : "", name: c.name, boxes: c.boxes });
   const cityNames = cityTable.map((c) => c.name);
   const okBox = (b) => Array.isArray(b) && b.length === 4 && b.every(Number.isFinite) && b[0] < b[1] && b[2] < b[3] && b[1] - b[0] <= 0.0701 && b[3] - b[2] <= 0.0701 && Math.abs(b[0]) <= 90 && Math.abs(b[1]) <= 90 && Math.abs(b[2]) <= 180 && Math.abs(b[3]) <= 180;
   const idListIn = String(o.ids || "").split(",").map((x) => x.trim());
@@ -230,9 +232,22 @@ async function main() {
     const found = new Map(); // propId -> { model, zone }
     const zoneBalloons = {}, zoneBytes = {};
     const { failure } = await pool(zones, PARALLEL, async (z) => {
-      const { data, bytes } = await get(mapPath(z.box));
+      let { data, bytes } = await get(mapPath(z.box));
+      let list = balloonsOf(data, o.testType);
+      // Upland answers a zone it finds too dense with an empty list and no error: an empty zone is read again in 4 parts, once
+      const propsIn = (d) => (Array.isArray(d) ? d.length : (d && Array.isArray(d.properties) ? d.properties.length : 0));
+      if (!propsIn(data) && !o.testType) {
+        const [s, n, w, e] = z.box, ms = (s + n) / 2, mw = (w + e) / 2, r5 = (x) => Math.round(x * 1e5) / 1e5;
+        let total = 0;
+        for (const q of [[s, ms, w, mw], [s, ms, mw, e], [ms, n, w, mw], [ms, n, mw, e]].map((b) => b.map(r5))) {
+          await sleep(GAP_MS);
+          const r = await get(mapPath(q));
+          bytes += r.bytes; total += propsIn(r.data);
+          list = list.concat(balloonsOf(r.data, o.testType));
+        }
+        if (total) console.log("zone " + z.key + " answered empty but holds " + total + " properties when cut in 4: too dense for one request");
+      }
       zoneBytes[z.key] = bytes;
-      const list = balloonsOf(data, o.testType);
       zoneBalloons[z.key] = list.map((b) => b.propId);
       for (const b of list) if (!found.has(b.propId)) found.set(b.propId, { model: b.model, zone: z.key, boxCity: z.city, lat: b.lat, lng: b.lng });
     });
