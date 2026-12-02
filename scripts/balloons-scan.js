@@ -1,7 +1,7 @@
 // Balloon reader: finds the hot air balloons hovering over Upland properties and writes a small public list.
 // Reads only public data (the map and property sheets), no login. Three requests at a time at most, stops at the first refusal.
 //
-//   node scripts/balloons-scan.js [--data DIR] [--boxes FILE] [--force-full]
+//   node scripts/balloons-scan.js [--data DIR] [--boxes FILE] [--zones-file FILE] [--force-full]
 //   test run with another kind of asset:  --test-type car --max-zones 2 --max-sheets 3 --out balloons-test.json --state state-test.json
 //
 // What one run does:
@@ -11,7 +11,11 @@
 //   - a refusal (429, 403, 503, a page that is not JSON) stops everything and pauses the next runs.
 //
 // Signal mode (--now --cities "A,B" [--zones JSON] [--parallel N] [--minute M]): a watcher (Achini Lab) saw the balloons move and asks for
-// one full read right now. Zones come with the signal or from the city list; the list is published and the run ends.
+// one full read right now. Zones come with the signal, or (usual case) from the shared zone file zones.json by city code or name,
+// or from the older city list balloons.json; the list is published and the run ends.
+//
+// Zones: zones.json holds the map rectangles of every Upland city (built once from the neighborhood outlines, see export_zones.js).
+// balloons.json keeps its hand-checked rectangles for Istanbul, Miami and Miami Beach and goes first when a city is in both files.
 //
 // Event mode (--cycle): the balloons all move at the same minute of every hour (minute 11). control.json (set on GitHub: on/off and the
 // city) says what to watch. A run waits without asking Upland anything, looks at the lightest zone once a minute around that minute,
@@ -42,7 +46,7 @@ const DEFAULT_MINUTE = Number(process.env.BALLOON_CHANGE_MINUTE) || 11;
 const IS_BALLOON = /balloon|blimp|airship|zeppelin/i;
 
 function parseArgs(argv) {
-  const o = { data: "live-data", boxes: "balloons.json", out: "balloons-live.json", state: "state.json", forceFull: false, cycle: false, now: false, cities: "", ids: "", zones: "", info: "", parallel: 0, minute: 0, testType: "", maxZones: 0, maxSheets: 0 };
+  const o = { data: "live-data", boxes: "balloons.json", zonesFile: "zones.json", out: "balloons-live.json", state: "state.json", forceFull: false, cycle: false, now: false, cities: "", ids: "", zones: "", info: "", parallel: 0, minute: 0, testType: "", maxZones: 0, maxSheets: 0 };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--force-full") o.forceFull = true;
@@ -56,6 +60,7 @@ function parseArgs(argv) {
     else if (a === "--minute") o.minute = Number(argv[++i]) || 0;
     else if (a === "--data") o.data = argv[++i];
     else if (a === "--boxes") o.boxes = argv[++i];
+    else if (a === "--zones-file") o.zonesFile = argv[++i];
     else if (a === "--out") o.out = argv[++i];
     else if (a === "--state") o.state = argv[++i];
     else if (a === "--test-type") o.testType = argv[++i];
@@ -149,11 +154,19 @@ async function main() {
   const iso = () => new Date().toISOString();
   const cfg = readJson(o.boxes, null);
   if (!cfg || !Array.isArray(cfg.cities)) throw new Error("no city list in " + o.boxes);
-  const cityNames = cfg.cities.map((c) => c.name);
+  // every city we know zones for: the hand-checked list first, then the shared zone file (every Upland city)
+  const zf = readJson(o.zonesFile, null);
+  const cityTable = cfg.cities.map((c) => ({ id: c.id !== undefined ? String(c.id) : "", name: c.name, boxes: c.boxes }));
+  if (zf && Array.isArray(zf.cities)) for (const c of zf.cities) if (c && Array.isArray(c.boxes) && !cityTable.some((k) => k.name.toLowerCase() === String(c.name).toLowerCase())) cityTable.push({ id: String(c.id || ""), name: String(c.name), boxes: c.boxes });
+  const cityNames = cityTable.map((c) => c.name);
+  const okBox = (b) => Array.isArray(b) && b.length === 4 && b.every(Number.isFinite) && b[0] < b[1] && b[2] < b[3] && b[1] - b[0] <= 0.0701 && b[3] - b[2] <= 0.0701 && Math.abs(b[0]) <= 90 && Math.abs(b[1]) <= 90 && Math.abs(b[2]) <= 180 && Math.abs(b[3]) <= 180;
+  const idListIn = String(o.ids || "").split(",").map((x) => x.trim());
+  /** The zones of a city asked by the watcher: by name, else by its Upland city code. */
+  const findCity = (name, i) => cityTable.find((k) => k.name.toLowerCase() === name.toLowerCase()) || (/^\d{1,6}$/.test(idListIn[i] || "") ? cityTable.find((k) => k.id === idListIn[i]) : null);
 
   // event mode: what to watch comes from control.json (on/off and the cities), written from GitHub
   const control = o.cycle ? readJson(file("control.json"), { on: false }) : null;
-  let active = cfg.cities.map((c) => c.name);
+  let active = cfg.cities.map((c) => c.name);   // plain run: the hand-checked cities only
   let nowZones = null;
   if (o.parallel) PARALLEL = Math.max(1, Math.min(10, Math.round(o.parallel)));
   if (o.now) {
@@ -162,10 +175,9 @@ async function main() {
     if (o.zones) {
       let list;
       try { list = JSON.parse(o.zones); } catch (e) { throw new Error("signal: zones are not JSON"); }
-      const okBox = (b) => Array.isArray(b) && b.length === 4 && b.every(Number.isFinite) && b[0] < b[1] && b[2] < b[3] && b[1] - b[0] <= 0.0701 && b[3] - b[2] <= 0.0701 && Math.abs(b[0]) <= 90 && Math.abs(b[1]) <= 90 && Math.abs(b[2]) <= 180 && Math.abs(b[3]) <= 180;
       if (!Array.isArray(list) || !list.length || list.length > 1500 || !list.every(okBox)) throw new Error("signal: zones refused (at most 1500 rectangles of 0.07 degree)");
       nowZones = list;
-    } else if (!active.every((n) => cityNames.includes(n))) throw new Error("signal: unknown city and no zones sent");
+    } else if (!active.every((n, i) => findCity(n, i))) throw new Error("signal: unknown city and no zones sent");
   } else if (o.cycle) {
     if (!control || control.on !== true) { console.log("switched off: nothing asked"); return; }
     active = (Array.isArray(control.cities) ? control.cities : []).filter((n) => cityNames.includes(n));
@@ -173,7 +185,10 @@ async function main() {
   }
   let zones = [];
   if (nowZones) for (const b of nowZones) zones.push({ city: active[0], box: b, key: zoneKey(b) });
-  else for (const c of cfg.cities) if (active.includes(c.name)) for (const b of c.boxes) zones.push({ city: c.name, box: b, key: zoneKey(b) });
+  else if (o.now) {
+    const seen = new Set();
+    active.forEach((n, i) => { const c = findCity(n, i); for (const b of c.boxes) if (okBox(b) && !seen.has(zoneKey(b))) { seen.add(zoneKey(b)); zones.push({ city: c.name, box: b, key: zoneKey(b) }); } });
+  } else for (const c of cityTable) if (active.includes(c.name)) for (const b of c.boxes) zones.push({ city: c.name, box: b, key: zoneKey(b) });
   if (o.maxZones) zones = zones.slice(0, o.maxZones);
 
   const state = Object.assign({ version: 1, lastFull: 0, lastCheck: 0, backoffUntil: 0, active: "", balloons: {}, zoneBytes: {}, zoneBalloons: {}, sheets: {} }, readJson(file(o.state), {}));
@@ -242,7 +257,7 @@ async function main() {
     const idList = String(o.ids || "").split(",").map((x) => x.trim());
     const cityIds = new Map();
     active.forEach((n, i) => { if (/^\d{1,6}$/.test(idList[i] || "")) cityIds.set(n, idList[i]); });
-    for (const c of cfg.cities) if (c.id !== undefined && /^\d{1,6}$/.test(String(c.id)) && !cityIds.has(c.name)) cityIds.set(c.name, String(c.id));
+    for (const c of cityTable) if (/^\d{1,6}$/.test(c.id) && !cityIds.has(c.name)) cityIds.set(c.name, c.id);
     const byCity = new Map(active.map((n) => [n, []]));
     for (const [id, f] of found) {
       const sheet = state.sheets[id] || sheetsNoCity[id];

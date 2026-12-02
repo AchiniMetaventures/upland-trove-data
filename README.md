@@ -15,6 +15,7 @@ This project is independent and not affiliated with Uplandme, Inc. Use at your o
 | `recipes.json` | Recipes with ingredients and quantities, and where they are crafted. A product can have two variants (`product-1`, `product-2`). |
 | `suggestions/<city>.json` | Short list of suggested addresses per city, with the buildings and plants found there. |
 | `extended/<city>.json` | Extended list per city (up to 225 properties ranked by number of troves their service structures give). Buildings and plants are read by the extension after download. |
+| `zones.json` | Map rectangles `[south, north, west, east]` to read for each Upland city (at most 0.07 degree per side), built from the neighborhood outlines. Shared by the scan scripts and the extensions. |
 | `plants.json` | Plant species that give troves. Species not listed give none yet. |
 
 ## Notes on the data

@@ -33,7 +33,7 @@ on:
         required: false
         default: ""
       read_zones:
-        description: "Signal: map rectangles as JSON [[south,north,west,east],...] (empty = use balloons.json, up to 1500)"
+        description: "Signal: map rectangles as JSON [[south,north,west,east],...] (empty = the zones of each city from zones.json, or balloons.json; up to 1500 when sent)"
         required: false
         default: ""
       read_parallel:
