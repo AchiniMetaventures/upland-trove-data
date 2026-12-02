@@ -1,13 +1,10 @@
 name: Balloons
 
 # Hot air balloons. All the balloons move at the same minute of every hour (minute 11).
-# - Runs at minute 20 and 45 of every hour. When switched off it asks Upland for nothing.
-# - When switched on it waits (no request), looks at one light zone every minute around minute 11,
-#   and as soon as the balloons have moved reads the whole city once and publishes the list (branch "live").
-# - To switch on or off and to choose the city: Actions > Balloons > Run workflow.
+# - Nothing starts by itself any more (the automatic start at minute 20 and 45 was removed on 2 December 2026).
+# - Achini Upland Lab sends a signal (read_now) as soon as the balloons have moved: the workflow reads the cities and publishes the list (branch "live").
+# - By hand: Actions > Balloons > Run workflow.
 on:
-  schedule:
-    - cron: "20,45 * * * *"
   workflow_dispatch:
     inputs:
       switch:
