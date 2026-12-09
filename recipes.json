@@ -184,6 +184,7 @@
    "Dairy King Ice Cream",
    "East Coast Modular Apartments: Bakery Edition",
    "European Modular Apartments: Ice Cream Shop",
+   "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
    "Sugar & Spell Candy Shop",
@@ -309,9 +310,11 @@
    "Mainstreet Modular Apartments: Pawn Shop Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
    "Pawn shop",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -459,9 +462,11 @@
    "Mainstreet Modular Apartments: Pawn Shop Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
    "Pawn shop",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -629,6 +634,7 @@
    "CineSpark Theatre",
    "Circus",
    "Comedy Club",
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -805,8 +811,10 @@
    "Main Street Modular Apartments: Uppany & Co. Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -979,6 +987,7 @@
   "craftedAt": [
    "Bakery",
    "East Coast Modular Apartments: Bakery Edition",
+   "Gingerbread Bakery",
    "Sugar & Spell Candy Shop",
    "The Atomic Oven Bakery",
    "The Harvest Oven"
@@ -1434,6 +1443,7 @@
    "Asian Modular Apartments: Hawker Centre Edition",
    "Beachside Taco's",
    "Big Fish Balls",
+   "Burger Pavilion",
    "Cinnamon Bun Stand",
    "Coffee Stand",
    "Coney Island Franks",
@@ -1643,6 +1653,7 @@
    "Dairy King Ice Cream",
    "East Coast Modular Apartments: Bakery Edition",
    "European Modular Apartments: Ice Cream Shop",
+   "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
    "Sugar & Spell Candy Shop",
@@ -2016,25 +2027,6 @@
   "id": "bouquet-2"
  },
  {
-  "product": "Bouquet",
-  "ingredients": [
-   {
-    "name": "Solemn Vow",
-    "qty": 3
-   },
-   {
-    "name": "Gold Ring",
-    "qty": 2
-   }
-  ],
-  "craftedAt": [
-   "Court House",
-   "Large Court house",
-   "The Skyline Courthouse"
-  ],
-  "id": "bouquet-3"
- },
- {
   "product": "Boxing Gloves",
   "ingredients": [
    {
@@ -2126,6 +2118,7 @@
    "Bakery",
    "Cinnaboom",
    "East Coast Modular Apartments: Bakery Edition",
+   "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Sugar & Spell Candy Shop",
    "The Atomic Oven Bakery",
@@ -2170,8 +2163,10 @@
    "Mainstreet Modular Apartments: Clothing Boutique",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -2239,8 +2234,10 @@
    "Main Street Modular Apartments: Uppany & Co. Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -2313,6 +2310,7 @@
    "Beachside Taco's",
    "Big Fish Balls",
    "Bodega",
+   "Burger Pavilion",
    "Cinnamon Bun Stand",
    "Coffee Stand",
    "Coney Island Franks",
@@ -3103,8 +3101,10 @@
    "Mainstreet Modular Apartments: Clothing Boutique",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -3181,6 +3181,7 @@
    "Dairy King Ice Cream",
    "East Coast Modular Apartments: Bakery Edition",
    "European Modular Apartments: Ice Cream Shop",
+   "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
    "Sugar & Spell Candy Shop",
@@ -3552,6 +3553,7 @@
    "Dairy King Ice Cream",
    "East Coast Modular Apartments: Bakery Edition",
    "European Modular Apartments: Ice Cream Shop",
+   "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
    "Sugar & Spell Candy Shop",
@@ -3724,6 +3726,7 @@
    "Dairy King Ice Cream",
    "East Coast Modular Apartments: Bakery Edition",
    "European Modular Apartments: Ice Cream Shop",
+   "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
    "Sugar & Spell Candy Shop",
@@ -3756,6 +3759,8 @@
    "Circus",
    "Comedy Club",
    "Dreamspace VR",
+   "Festival Courtyard Haveli",
+   "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
    "Madame Moon's Fortune Telling",
@@ -4132,6 +4137,7 @@
   ],
   "craftedAt": [
    "Circus",
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -4264,8 +4270,10 @@
    "Mainstreet Modular Apartments: Farmer Supply Editions",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -4362,8 +4370,10 @@
    "Main Street Modular Apartments: Uppany & Co. Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -4473,6 +4483,7 @@
    "CineSpark Theatre",
    "Circus",
    "Comedy Club",
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -4569,6 +4580,8 @@
    }
   ],
   "craftedAt": [
+   "Festival Courtyard Haveli",
+   "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
@@ -5267,8 +5280,10 @@
    "Mainstreet Modular Apartments: Clothing Boutique",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -5317,9 +5332,11 @@
    "Main Street Modular: Pacific Northwest Trading Post Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Musical Instrument Store",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -5380,8 +5397,10 @@
    "Main Street Modular Apartments: Uppany & Co. Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -5417,39 +5436,6 @@
   "product": "Electric Guitar",
   "ingredients": [
    {
-    "name": "Blue Diamond",
-    "qty": 2
-   },
-   {
-    "name": "Pharaoh Mask",
-    "qty": 2
-   },
-   {
-    "name": "Punchline",
-    "qty": 2
-   },
-   {
-    "name": "Drone",
-    "qty": 3
-   },
-   {
-    "name": "Full Recovery",
-    "qty": 2
-   },
-   {
-    "name": "Violin",
-    "qty": 8
-   }
-  ],
-  "craftedAt": [
-   "Radio Station"
-  ],
-  "id": "electric-guitar-1"
- },
- {
-  "product": "Electric Guitar",
-  "ingredients": [
-   {
     "name": "Sandalwood",
     "qty": 2
    },
@@ -5469,7 +5455,7 @@
    "Musical Instrument Store",
    "Pawn shop"
   ],
-  "id": "electric-guitar-2"
+  "id": "electric-guitar-1"
  },
  {
   "product": "Electric Guitar",
@@ -5497,7 +5483,7 @@
    "The Tipsy Pilgrim Tavern",
    "The Tipsy Tiki Bar"
   ],
-  "id": "electric-guitar-3"
+  "id": "electric-guitar-2"
  },
  {
   "product": "Electromagnet",
@@ -5538,6 +5524,33 @@
    "Science Museum"
   ],
   "id": "electromagnet-2"
+ },
+ {
+  "product": "Elf Hat",
+  "ingredients": [
+   {
+    "name": "Wool",
+    "qty": 5
+   },
+   {
+    "name": "Thread",
+    "qty": 3
+   },
+   {
+    "name": "Sewing Kit",
+    "qty": 1
+   }
+  ],
+  "craftedAt": [
+   "Festival Courtyard Haveli",
+   "Haunted Ghost Tour House",
+   "Live Jams Stage",
+   "Live Theater",
+   "Performing Arts Center",
+   "The Starline Theater",
+   "Theater"
+  ],
+  "id": "elf-hat-1"
  },
  {
   "product": "Embrace",
@@ -5671,6 +5684,7 @@
   "craftedAt": [
    "Circus",
    "Comedy Club",
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -5979,6 +5993,7 @@
    }
   ],
   "craftedAt": [
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -5987,25 +6002,6 @@
    "Theater"
   ],
   "id": "fireworks-2"
- },
- {
-  "product": "Flashlight",
-  "ingredients": [
-   {
-    "name": "Camera",
-    "qty": 3
-   },
-   {
-    "name": "Thermometer",
-    "qty": 1
-   }
-  ],
-  "craftedAt": [
-   "Fire Station",
-   "Fire Station Headquarters",
-   "The Atomic Firehouse"
-  ],
-  "id": "flashlight-1"
  },
  {
   "product": "Flashlight",
@@ -6043,10 +6039,12 @@
    "Main Street Modular: Pacific Northwest Trading Post Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Mile's Beach Bikes",
    "Olde Wonder Toys",
    "Rick's Sporting Goods",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -6056,7 +6054,7 @@
    "The Tick & Tock Clockworks",
    "The Witching Wardrobe"
   ],
-  "id": "flashlight-2"
+  "id": "flashlight-1"
  },
  {
   "product": "Flashlight",
@@ -6077,7 +6075,7 @@
    "Regional Police Station",
    "Starlite Precinct"
   ],
-  "id": "flashlight-3"
+  "id": "flashlight-2"
  },
  {
   "product": "Flax",
@@ -6134,8 +6132,10 @@
    "Mainstreet Modular Apartments: Farmer Supply Editions",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -6162,6 +6162,7 @@
   ],
   "craftedAt": [
    "Asian Modular Apartments: Hawker Centre Edition",
+   "Burger Pavilion",
    "Cinnamon Bun Stand",
    "Coney Island Franks",
    "Crêpe Stand",
@@ -6210,6 +6211,7 @@
    "Bakery",
    "Cinnaboom",
    "East Coast Modular Apartments: Bakery Edition",
+   "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Sugar & Spell Candy Shop",
    "The Atomic Oven Bakery",
@@ -6933,6 +6935,36 @@
   "id": "ginger-2"
  },
  {
+  "product": "Gingerbread Uppie",
+  "ingredients": [
+   {
+    "name": "Flour",
+    "qty": 3
+   },
+   {
+    "name": "Ginger",
+    "qty": 2
+   },
+   {
+    "name": "Honey",
+    "qty": 3
+   },
+   {
+    "name": "Sugar Cane",
+    "qty": 1
+   }
+  ],
+  "craftedAt": [
+   "Bakery",
+   "East Coast Modular Apartments: Bakery Edition",
+   "Gingerbread Bakery",
+   "Sugar & Spell Candy Shop",
+   "The Atomic Oven Bakery",
+   "The Harvest Oven"
+  ],
+  "id": "gingerbread-uppie-1"
+ },
+ {
   "product": "Ginseng Root",
   "ingredients": [
    {
@@ -7172,6 +7204,39 @@
   "product": "Golden Record",
   "ingredients": [
    {
+    "name": "Blue Diamond",
+    "qty": 2
+   },
+   {
+    "name": "Pharaoh Mask",
+    "qty": 2
+   },
+   {
+    "name": "Punchline",
+    "qty": 2
+   },
+   {
+    "name": "Drone",
+    "qty": 3
+   },
+   {
+    "name": "Full Recovery",
+    "qty": 2
+   },
+   {
+    "name": "Violin",
+    "qty": 8
+   }
+  ],
+  "craftedAt": [
+   "Radio Station"
+  ],
+  "id": "golden-record-1"
+ },
+ {
+  "product": "Golden Record",
+  "ingredients": [
+   {
     "name": "Doubloon",
     "qty": 4
    },
@@ -7197,6 +7262,8 @@
    }
   ],
   "craftedAt": [
+   "Festival Courtyard Haveli",
+   "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
@@ -7204,7 +7271,7 @@
    "The Starline Theater",
    "Theater"
   ],
-  "id": "golden-record-1"
+  "id": "golden-record-2"
  },
  {
   "product": "Good Hands",
@@ -7293,6 +7360,7 @@
    "Beachside Taco's",
    "Big Fish Balls",
    "Blockade Arcade",
+   "Burger Pavilion",
    "CineSpark Theatre",
    "Cinnamon Bun Stand",
    "Coffee Stand",
@@ -7431,6 +7499,7 @@
    "Beachside Taco's",
    "Big Fish Balls",
    "Bodega",
+   "Burger Pavilion",
    "Cinnamon Bun Stand",
    "Coffee Stand",
    "Coney Island Franks",
@@ -7958,6 +8027,7 @@
    "Dairy King Ice Cream",
    "East Coast Modular Apartments: Bakery Edition",
    "European Modular Apartments: Ice Cream Shop",
+   "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
    "Sugar & Spell Candy Shop",
@@ -8018,9 +8088,11 @@
    "Main Street Modular Apartments: Uppany & Co. Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Musical Instrument Store",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -8061,6 +8133,8 @@
    }
   ],
   "craftedAt": [
+   "Festival Courtyard Haveli",
+   "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
@@ -8938,6 +9012,7 @@
    "Dairy King Ice Cream",
    "East Coast Modular Apartments: Bakery Edition",
    "European Modular Apartments: Ice Cream Shop",
+   "Gingerbread Bakery",
    "Ice cream Parlor",
    "Sugar & Spell Candy Shop",
    "Swiggly Soda Shop",
@@ -8999,6 +9074,25 @@
    "Starlite Precinct"
   ],
   "id": "infrared-goggles-1"
+ },
+ {
+  "product": "Infrared Goggles",
+  "ingredients": [
+   {
+    "name": "Camera",
+    "qty": 3
+   },
+   {
+    "name": "Thermometer",
+    "qty": 1
+   }
+  ],
+  "craftedAt": [
+   "Fire Station",
+   "Fire Station Headquarters",
+   "The Atomic Firehouse"
+  ],
+  "id": "infrared-goggles-2"
  },
  {
   "product": "Ingot",
@@ -9165,7 +9259,9 @@
   ],
   "craftedAt": [
    "Circus",
+   "Festival Courtyard Haveli",
    "Hallow Spirit Costumes",
+   "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
    "Madame Moon's Fortune Telling",
@@ -10188,9 +10284,11 @@
    "Mainstreet Modular Apartments: Pawn Shop Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
    "Pawn shop",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -10262,6 +10360,7 @@
    "Bakery",
    "Candy shop",
    "East Coast Modular Apartments: Bakery Edition",
+   "Gingerbread Bakery",
    "Sugar & Spell Candy Shop",
    "The Atomic Oven Bakery",
    "The Harvest Oven"
@@ -10317,8 +10416,10 @@
    "Main Street Modular Apartments: Uppany & Co. Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -10546,6 +10647,7 @@
    "Dairy King Ice Cream",
    "East Coast Modular Apartments: Bakery Edition",
    "European Modular Apartments: Ice Cream Shop",
+   "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
    "Sugar & Spell Candy Shop",
@@ -10882,6 +10984,7 @@
    }
   ],
   "craftedAt": [
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -11113,6 +11216,7 @@
   ],
   "craftedAt": [
    "Comedy Club",
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -11470,8 +11574,10 @@
    "Main Street Modular Apartments: Uppany & Co. Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -11590,9 +11696,11 @@
    "Mainstreet Modular Apartments: Pawn Shop Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
    "Pawn shop",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -11689,6 +11797,7 @@
    "Dreamspace VR",
    "East Coast Modular Apartments: Bakery Edition",
    "European Modular Apartments: Ice Cream Shop",
+   "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
    "Mainstreet Modular Apartments: Arcade Edition",
@@ -12102,6 +12211,7 @@
    "Dairy King Ice Cream",
    "East Coast Modular Apartments: Bakery Edition",
    "European Modular Apartments: Ice Cream Shop",
+   "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
    "Sugar & Spell Candy Shop",
@@ -12153,6 +12263,7 @@
   ],
   "craftedAt": [
    "CineSpark Theatre",
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -12258,6 +12369,7 @@
    "CineSpark Theatre",
    "Circus",
    "Comedy Club",
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -12326,6 +12438,7 @@
    }
   ],
   "craftedAt": [
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -12443,8 +12556,10 @@
    "Mainstreet Modular Apartments: Clothing Boutique",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -12698,6 +12813,7 @@
    "Asian Modular Apartments: Hawker Centre Edition",
    "Beachside Taco's",
    "Big Fish Balls",
+   "Burger Pavilion",
    "Cinnamon Bun Stand",
    "Coney Island Franks",
    "Crêpe Stand",
@@ -13040,6 +13156,7 @@
    "Asian Modular Apartments: Hawker Centre Edition",
    "Beachside Taco's",
    "Big Fish Balls",
+   "Burger Pavilion",
    "Cinnamon Bun Stand",
    "Coney Island Franks",
    "Crêpe Stand",
@@ -13112,9 +13229,11 @@
    "Main Street Modular: Pacific Northwest Trading Post Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
    "Rick's Sporting Goods",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -13385,6 +13504,7 @@
   ],
   "craftedAt": [
    "Comedy Club",
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -13450,6 +13570,7 @@
    "Dairy King Ice Cream",
    "East Coast Modular Apartments: Bakery Edition",
    "European Modular Apartments: Ice Cream Shop",
+   "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
    "Sugar & Spell Candy Shop",
@@ -13483,7 +13604,9 @@
    "Junior College",
    "Large Day care",
    "University",
-   "Upland Junior High"
+   "Upland Junior High",
+   "Uppie Research Center",
+   "Uppie Research Lab"
   ],
   "id": "pure-joy-2"
  },
@@ -13844,9 +13967,11 @@
    "Mainstreet Modular Apartments: Farmer Supply Editions",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
    "Pet Shop",
+   "Royal Nutcracker Shop",
    "Sneaker Store",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
@@ -14070,6 +14195,7 @@
    }
   ],
   "craftedAt": [
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -14113,9 +14239,11 @@
    "Mainstreet Modular Apartments: Pawn Shop Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
    "Pawn shop",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -14140,6 +14268,7 @@
    }
   ],
   "craftedAt": [
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -14583,9 +14712,11 @@
    "Main Street Modular: Pacific Northwest Trading Post Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Musical Instrument Store",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -14596,6 +14727,51 @@
    "The Witching Wardrobe"
   ],
   "id": "sandalwood-2"
+ },
+ {
+  "product": "Santa Hat",
+  "ingredients": [
+   {
+    "name": "Wool",
+    "qty": 5
+   },
+   {
+    "name": "Cotton Boll",
+    "qty": 2
+   },
+   {
+    "name": "Sewing Kit",
+    "qty": 1
+   }
+  ],
+  "craftedAt": [
+   "Black Cat Curiosities Shop",
+   "Cobweb & Co Antiques",
+   "Crooked Coffin Workshop",
+   "East Coast Modular Apartments: Sandlot Sporting Goods",
+   "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: The Brolly Shoppe",
+   "Field & Supply",
+   "Going Under Dive Shop",
+   "Grim Hollow Tombstone Makers",
+   "Main Street Modular Apartments: Texas Mercantile General Store",
+   "Main Street Modular Apartments: Uppany & Co. Edition",
+   "Mainstreet Modular Apartments: Uppie Outfitters Edition",
+   "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
+   "Mall of Upland",
+   "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
+   "Stitch & Spell Tailors",
+   "The Black Iron Forge",
+   "The Curious Cauldron",
+   "The Flickering Wick",
+   "The Lantern & Wick Shoppe",
+   "The Patchwork Hearth Quilt Shop",
+   "The Tick & Tock Clockworks",
+   "The Witching Wardrobe"
+  ],
+  "id": "santa-hat-1"
  },
  {
   "product": "Sapphire",
@@ -14787,6 +14963,7 @@
    }
   ],
   "craftedAt": [
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -14842,6 +15019,7 @@
    "Department store",
    "Dollar Store",
    "East Coast Modular Apartments: Bakery Edition",
+   "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Neighborhood Market",
    "Old Crow Farm Market",
@@ -15256,8 +15434,10 @@
    "Mainstreet Modular Apartments: Farmer Supply Editions",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -15719,6 +15899,7 @@
    "Blockade Arcade",
    "Comedy Club",
    "Dreamspace VR",
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -15752,6 +15933,7 @@
    "CineSpark Theatre",
    "Circus",
    "Dreamspace VR",
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -15956,6 +16138,7 @@
   ],
   "craftedAt": [
    "Block & Beans Coffee",
+   "Cape Town Modular: Cafe Edition",
    "Coffee Shop",
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
@@ -16117,6 +16300,7 @@
    "CineSpark Theatre",
    "Circus",
    "Comedy Club",
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -16368,6 +16552,7 @@
    }
   ],
   "craftedAt": [
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -16440,6 +16625,7 @@
   "craftedAt": [
    "Circus",
    "Comedy Club",
+   "Festival Courtyard Haveli",
    "Haunted Ghost Tour House",
    "Live Jams Stage",
    "Live Theater",
@@ -16820,8 +17006,10 @@
    "Main Street Modular Apartments: Uppany & Co. Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -16997,6 +17185,7 @@
    "Candy shop",
    "Cinnaboom",
    "East Coast Modular Apartments: Bakery Edition",
+   "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Sugar & Spell Candy Shop",
    "The Atomic Oven Bakery",
@@ -17735,8 +17924,10 @@
    "Mainstreet Modular Apartments: Clothing Boutique",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -18400,6 +18591,7 @@
    "Asian Modular Apartments: Hawker Centre Edition",
    "Beachside Taco's",
    "Big Fish Balls",
+   "Burger Pavilion",
    "Cinnamon Bun Stand",
    "Coffee Stand",
    "Coney Island Franks",
@@ -18773,6 +18965,26 @@
   "id": "wedding-1"
  },
  {
+  "product": "Wedding",
+  "ingredients": [
+   {
+    "name": "Solemn Vow",
+    "qty": 3
+   },
+   {
+    "name": "Gold Ring",
+    "qty": 2
+   }
+  ],
+  "craftedAt": [
+   "Court House",
+   "Large Court house",
+   "QuickCash ATM",
+   "The Skyline Courthouse"
+  ],
+  "id": "wedding-2"
+ },
+ {
   "product": "Wedding Ring",
   "ingredients": [
    {
@@ -18898,9 +19110,11 @@
    "Main Street Modular Apartments: Uppany & Co. Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
    "Pet Shop",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -19256,9 +19470,11 @@
    "Mainstreet Modular Apartments: Pawn Shop Edition",
    "Mainstreet Modular Apartments: Uppie Outfitters Edition",
    "Mainstreet Modular: The Salty Anchor Marine Supply",
+   "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
    "Pawn shop",
+   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "Sunglass Shack",
    "The Black Iron Forge",

@@ -609,6 +609,24 @@
   "source": "catalog"
  },
  {
+  "species": "Rosemary",
+  "troves": [
+   "Deep Breath",
+   "Friendly Wave",
+   "Geode",
+   "Grin",
+   "Knowing Nod",
+   "Peace Sign",
+   "Polite Bow",
+   "Rake",
+   "Shy Giggle",
+   "Sunlight",
+   "Wink",
+   "Zen Stone"
+  ],
+  "source": "catalog"
+ },
+ {
   "species": "Sod Grass 2x2",
   "troves": [
    "Cozy Blanket",
