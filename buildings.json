@@ -46,6 +46,144 @@
   ]
  },
  {
+  "name": "Alpine Snowflake Glassworks",
+  "group": "G002",
+  "modelId": null,
+  "nature": "service",
+  "troves": [
+   "Brass Token",
+   "Brooch",
+   "Charm Bracelet",
+   "Coil Spring",
+   "Dollar Bill",
+   "Glass Bead",
+   "Grin",
+   "Incense Stick",
+   "Silver Coin",
+   "Sunlight",
+   "Thread",
+   "Thumbs Up",
+   "Twine",
+   "Wink",
+   "Wool"
+  ],
+  "recipes": [
+   "amulet-1",
+   "antique-vase-2",
+   "baby-monitor-2",
+   "brooch-1",
+   "bubble-bath-1",
+   "charm-bracelet-2",
+   "cotton-boll-2",
+   "cradle-1",
+   "earring-2",
+   "ebony-log-1",
+   "electric-blanket-1",
+   "flashlight-1",
+   "flax-2",
+   "harmonica-2",
+   "locket-1",
+   "lotus-2",
+   "mud-mask-1",
+   "necklace-1",
+   "pendant-1",
+   "pocket-knife-2",
+   "rawhide-1",
+   "royal-robe-1",
+   "sandalwood-2",
+   "santa-hat-1",
+   "sheepskin-2",
+   "straight-razor-2",
+   "tiara-2",
+   "welcome-mat-1",
+   "wristwatch-2"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Compass",
+   "Crown Jewel",
+   "Gold Ring",
+   "Heart",
+   "Horn",
+   "Knitting Circle",
+   "Lanolin",
+   "Lucky Penny",
+   "Lullaby",
+   "Multitool",
+   "Tool Chest"
+  ]
+ },
+ {
+  "name": "Alpine Winter Sports Shop",
+  "group": "G002",
+  "modelId": null,
+  "nature": "service",
+  "troves": [
+   "Brass Token",
+   "Brooch",
+   "Charm Bracelet",
+   "Coil Spring",
+   "Dollar Bill",
+   "Glass Bead",
+   "Grin",
+   "Incense Stick",
+   "Silver Coin",
+   "Sunlight",
+   "Thread",
+   "Thumbs Up",
+   "Twine",
+   "Wink",
+   "Wool"
+  ],
+  "recipes": [
+   "amulet-1",
+   "antique-vase-2",
+   "baby-monitor-2",
+   "brooch-1",
+   "bubble-bath-1",
+   "charm-bracelet-2",
+   "cotton-boll-2",
+   "cradle-1",
+   "earring-2",
+   "ebony-log-1",
+   "electric-blanket-1",
+   "flashlight-1",
+   "flax-2",
+   "harmonica-2",
+   "locket-1",
+   "lotus-2",
+   "mud-mask-1",
+   "necklace-1",
+   "pendant-1",
+   "pocket-knife-2",
+   "rawhide-1",
+   "royal-robe-1",
+   "sandalwood-2",
+   "santa-hat-1",
+   "sheepskin-2",
+   "straight-razor-2",
+   "tiara-2",
+   "welcome-mat-1",
+   "wristwatch-2"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Compass",
+   "Crown Jewel",
+   "Gold Ring",
+   "Heart",
+   "Horn",
+   "Knitting Circle",
+   "Lanolin",
+   "Lucky Penny",
+   "Lullaby",
+   "Multitool",
+   "Tool Chest"
+  ]
+ },
+ {
   "name": "Amsterdam Townhouse",
   "group": null,
   "modelId": 19184,
@@ -58,7 +196,7 @@
  },
  {
   "name": "Animal Shelter",
-  "group": "G002",
+  "group": "G003",
   "modelId": 16039,
   "nature": "service",
   "troves": [
@@ -96,7 +234,7 @@
  },
  {
   "name": "Antique Store",
-  "group": "G003",
+  "group": "G004",
   "modelId": 16886,
   "nature": "service",
   "troves": [
@@ -180,7 +318,7 @@
  },
  {
   "name": "Aquarium",
-  "group": "G004",
+  "group": "G005",
   "modelId": 16376,
   "nature": "service",
   "troves": [
@@ -214,7 +352,7 @@
  },
  {
   "name": "Arcade",
-  "group": "G005",
+  "group": "G006",
   "modelId": 15393,
   "nature": "service",
   "troves": [
@@ -260,7 +398,7 @@
  },
  {
   "name": "Art Gallery",
-  "group": "G006",
+  "group": "G007",
   "modelId": 16895,
   "nature": "service",
   "troves": [
@@ -317,7 +455,7 @@
  },
  {
   "name": "Art Museum",
-  "group": "G007",
+  "group": "G008",
   "modelId": 16355,
   "nature": "service",
   "troves": [
@@ -374,7 +512,7 @@
  },
  {
   "name": "Asian Modular Apartments: Hawker Centre Edition",
-  "group": "G008",
+  "group": "G009",
   "modelId": 17758,
   "nature": "service",
   "troves": [
@@ -418,7 +556,7 @@
  },
  {
   "name": "Asian Modular Apartments: Rattan Shop Edition",
-  "group": "G009",
+  "group": "G010",
   "modelId": 19268,
   "nature": "service",
   "troves": [
@@ -452,7 +590,7 @@
  },
  {
   "name": "Assisted Living Center",
-  "group": "G010",
+  "group": "G011",
   "modelId": 16377,
   "nature": "service",
   "troves": [
@@ -503,7 +641,7 @@
  },
  {
   "name": "Atomic Auto Service",
-  "group": "G011",
+  "group": "G012",
   "modelId": 17943,
   "nature": "service",
   "troves": [
@@ -560,7 +698,7 @@
  },
  {
   "name": "Auto Carwash",
-  "group": "G012",
+  "group": "G013",
   "modelId": 16013,
   "nature": "service",
   "troves": [
@@ -592,7 +730,7 @@
  },
  {
   "name": "Auto Repair",
-  "group": "G011",
+  "group": "G012",
   "modelId": 16424,
   "nature": "service",
   "troves": [
@@ -649,7 +787,7 @@
  },
  {
   "name": "Bakery",
-  "group": "G013",
+  "group": "G014",
   "modelId": 15590,
   "nature": "service",
   "troves": [
@@ -704,7 +842,7 @@
  },
  {
   "name": "Bank",
-  "group": "G014",
+  "group": "G015",
   "modelId": 16693,
   "nature": "service",
   "troves": [
@@ -745,7 +883,7 @@
  },
  {
   "name": "Bank Headquarters",
-  "group": "G014",
+  "group": "G015",
   "modelId": 16899,
   "nature": "service",
   "troves": [
@@ -786,7 +924,7 @@
  },
  {
   "name": "Barbershop",
-  "group": "G015",
+  "group": "G016",
   "modelId": 15133,
   "nature": "service",
   "troves": [
@@ -838,7 +976,7 @@
  },
  {
   "name": "Barn & Nobles",
-  "group": "G016",
+  "group": "G017",
   "modelId": 16927,
   "nature": "service",
   "troves": [
@@ -880,7 +1018,7 @@
  },
  {
   "name": "Basketball court",
-  "group": "G017",
+  "group": "G018",
   "modelId": 17048,
   "nature": "service",
   "troves": [
@@ -930,7 +1068,7 @@
  },
  {
   "name": "Beach Feet Sandals",
-  "group": "G018",
+  "group": "G019",
   "modelId": 19003,
   "nature": "service",
   "troves": [
@@ -966,7 +1104,7 @@
  },
  {
   "name": "Beach Pavilion",
-  "group": "G019",
+  "group": "G020",
   "modelId": 19724,
   "nature": "service",
   "troves": [
@@ -1029,7 +1167,7 @@
  },
  {
   "name": "Beachside Taco's",
-  "group": "G020",
+  "group": "G021",
   "modelId": 19485,
   "nature": "service",
   "troves": [
@@ -1071,7 +1209,7 @@
  },
  {
   "name": "Beyond the Bath",
-  "group": "G021",
+  "group": "G022",
   "modelId": 17954,
   "nature": "service",
   "troves": [
@@ -1106,7 +1244,7 @@
  },
  {
   "name": "Big Fish Balls",
-  "group": "G022",
+  "group": "G023",
   "modelId": 18570,
   "nature": "service",
   "troves": [
@@ -1150,7 +1288,7 @@
  },
  {
   "name": "Bike Shop",
-  "group": "G023",
+  "group": "G024",
   "modelId": 16917,
   "nature": "service",
   "troves": [
@@ -1187,7 +1325,7 @@
  },
  {
   "name": "Black Cat Curiosities Shop",
-  "group": "G024",
+  "group": "G002",
   "modelId": 20709,
   "nature": "service",
   "troves": [
@@ -1326,7 +1464,7 @@
  },
  {
   "name": "Blockade Arcade",
-  "group": "G005",
+  "group": "G006",
   "modelId": 19205,
   "nature": "service",
   "troves": [
@@ -1516,7 +1654,7 @@
  },
  {
   "name": "Bowling",
-  "group": "G019",
+  "group": "G020",
   "modelId": 15592,
   "nature": "service",
   "troves": [
@@ -2591,7 +2729,7 @@
  },
  {
   "name": "Cobweb & Co Antiques",
-  "group": "G024",
+  "group": "G002",
   "modelId": 20360,
   "nature": "service",
   "troves": [
@@ -2992,7 +3130,7 @@
  },
  {
   "name": "Cornerstone Barbershop",
-  "group": "G015",
+  "group": "G016",
   "modelId": 17015,
   "nature": "service",
   "troves": [
@@ -3185,7 +3323,7 @@
  },
  {
   "name": "Crooked Coffin Workshop",
-  "group": "G024",
+  "group": "G002",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -3726,7 +3864,7 @@
  },
  {
   "name": "East Coast Modular Apartments: Bakery Edition",
-  "group": "G013",
+  "group": "G014",
   "modelId": 16903,
   "nature": "mixed",
   "troves": [
@@ -3781,7 +3919,7 @@
  },
  {
   "name": "East Coast Modular Apartments: Bank Edition",
-  "group": "G014",
+  "group": "G015",
   "modelId": 16790,
   "nature": "mixed",
   "troves": [
@@ -3822,7 +3960,7 @@
  },
  {
   "name": "East Coast Modular Apartments: Barber Shop",
-  "group": "G015",
+  "group": "G016",
   "modelId": 17041,
   "nature": "mixed",
   "troves": [
@@ -4118,7 +4256,7 @@
  },
  {
   "name": "East Coast Modular Apartments: Nail Salon",
-  "group": "G015",
+  "group": "G016",
   "modelId": 17057,
   "nature": "mixed",
   "troves": [
@@ -4212,7 +4350,7 @@
  },
  {
   "name": "East Coast Modular Apartments: Sandlot Sporting Goods",
-  "group": "G024",
+  "group": "G002",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -4364,7 +4502,7 @@
  },
  {
   "name": "East Coast Modular: Liquor Store Edition",
-  "group": "G024",
+  "group": "G002",
   "modelId": 20229,
   "nature": "mixed",
   "troves": [
@@ -4714,8 +4852,53 @@
   ]
  },
  {
+  "name": "European Cocoa Kiosk",
+  "group": "G030",
+  "modelId": null,
+  "nature": "service",
+  "troves": [
+   "Banana",
+   "Chili Powder",
+   "Corn Cob",
+   "Fresh Egg",
+   "Fruit Basket",
+   "Grin",
+   "Hearty Broth",
+   "Milk Pail",
+   "Pork",
+   "Salt",
+   "Shy Giggle",
+   "Strawberry",
+   "Sunlight",
+   "Wheat",
+   "Wink"
+  ],
+  "recipes": [
+   "belly-laugh-2",
+   "bucket-2",
+   "flour-1",
+   "good-times-1",
+   "goofy-face-2",
+   "picnic-2",
+   "pocket-knife-1",
+   "umbrella-1"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Baguette Loaf",
+   "Come Anytime",
+   "Multitool",
+   "Pizza Slice",
+   "Potluck",
+   "Snappy Comeback",
+   "Talent Show",
+   "Welcome Mat"
+  ]
+ },
+ {
   "name": "European Modular Apartments: Antiquaire Edition",
-  "group": "G003",
+  "group": "G004",
   "modelId": 17284,
   "nature": "mixed",
   "troves": [
@@ -4863,7 +5046,7 @@
  },
  {
   "name": "European Modular Apartments: Galerie d'Art Edition",
-  "group": "G006",
+  "group": "G007",
   "modelId": 18519,
   "nature": "mixed",
   "troves": [
@@ -4992,6 +5175,75 @@
   "verified": false
  },
  {
+  "name": "European Modular Apartments: Parisian Memorabilia Shop",
+  "group": "G002",
+  "modelId": null,
+  "nature": "service",
+  "troves": [
+   "Brass Token",
+   "Brooch",
+   "Charm Bracelet",
+   "Coil Spring",
+   "Dollar Bill",
+   "Glass Bead",
+   "Grin",
+   "Incense Stick",
+   "Silver Coin",
+   "Sunlight",
+   "Thread",
+   "Thumbs Up",
+   "Twine",
+   "Wink",
+   "Wool"
+  ],
+  "recipes": [
+   "amulet-1",
+   "antique-vase-2",
+   "baby-monitor-2",
+   "brooch-1",
+   "bubble-bath-1",
+   "charm-bracelet-2",
+   "cotton-boll-2",
+   "cradle-1",
+   "earring-2",
+   "ebony-log-1",
+   "electric-blanket-1",
+   "flashlight-1",
+   "flax-2",
+   "harmonica-2",
+   "locket-1",
+   "lotus-2",
+   "mud-mask-1",
+   "necklace-1",
+   "pendant-1",
+   "pocket-knife-2",
+   "rawhide-1",
+   "royal-robe-1",
+   "sandalwood-2",
+   "santa-hat-1",
+   "sheepskin-2",
+   "straight-razor-2",
+   "tiara-2",
+   "welcome-mat-1",
+   "wristwatch-2"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Compass",
+   "Crown Jewel",
+   "Gold Ring",
+   "Heart",
+   "Horn",
+   "Knitting Circle",
+   "Lanolin",
+   "Lucky Penny",
+   "Lullaby",
+   "Multitool",
+   "Tool Chest"
+  ]
+ },
+ {
   "name": "European Modular Apartments: Restaurant Edition",
   "group": "G037",
   "modelId": 16576,
@@ -5109,7 +5361,7 @@
  },
  {
   "name": "European Modular Apartments: The Brolly Shoppe",
-  "group": "G024",
+  "group": "G002",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -5396,7 +5648,7 @@
  },
  {
   "name": "Field & Supply",
-  "group": "G024",
+  "group": "G002",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -5637,7 +5889,7 @@
  },
  {
   "name": "Fish Ball Stand",
-  "group": "G022",
+  "group": "G023",
   "modelId": 16358,
   "nature": "service",
   "troves": [
@@ -6014,7 +6266,7 @@
  },
  {
   "name": "Gingerbread Bakery",
-  "group": "G013",
+  "group": "G014",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -6127,7 +6379,7 @@
  },
  {
   "name": "Going Under Dive Shop",
-  "group": "G024",
+  "group": "G002",
   "modelId": 19726,
   "nature": "service",
   "troves": [
@@ -6195,8 +6447,90 @@
   ]
  },
  {
+  "name": "Golden Shawarma Restaurant",
+  "group": "G037",
+  "modelId": null,
+  "nature": "service",
+  "troves": [
+   "Barley",
+   "Carrot",
+   "Fruit Basket",
+   "Garlic Clove",
+   "Gather Round",
+   "Grin",
+   "Handshake",
+   "Hearty Broth",
+   "Home Cooking",
+   "Kind Word",
+   "Oak Log",
+   "Pork",
+   "Rice",
+   "Salt",
+   "Silver Coin"
+  ],
+  "recipes": [
+   "all-here-2",
+   "apology-accepted-2",
+   "avocado-1",
+   "beef-1",
+   "bell-pepper-1",
+   "bouquet-2",
+   "bread-mother-1",
+   "casserole-1",
+   "caviar-1",
+   "charcoal-2",
+   "chicken-soup-2",
+   "chili-powder-1",
+   "cod-1",
+   "confetti-toss-2",
+   "crab-2",
+   "fire-extinguisher-1",
+   "graduation-1",
+   "high-spirits-1",
+   "home-cooking-2",
+   "lamb-2",
+   "lentil-2",
+   "lobster-2",
+   "olive-1",
+   "olive-oil-2",
+   "oyster-1",
+   "pizza-slice-1",
+   "ramen-bowl-1",
+   "roast-1",
+   "royal-treatment-2",
+   "saffron-2",
+   "salami-2",
+   "salmon-1",
+   "second-family-1",
+   "silver-spoon-2",
+   "smoke-alarm-1",
+   "soybean-1",
+   "stopwatch-2",
+   "sturgeon-2",
+   "sunday-dinner-1",
+   "sushi-roll-1",
+   "swoon-1",
+   "taco-2",
+   "truffle-1"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Birthday Wish",
+   "Block Party",
+   "Healing Kit",
+   "Love Letter",
+   "Moral Support",
+   "Packed House",
+   "Potluck",
+   "Wax Seal",
+   "Wine Bottle",
+   "Wristwatch"
+  ]
+ },
+ {
   "name": "Grim Hollow Tombstone Makers",
-  "group": "G024",
+  "group": "G002",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -6447,6 +6781,70 @@
    "Headphones",
    "Lucky Penny",
    "Soldering Iron"
+  ]
+ },
+ {
+  "name": "Harvest Table Inn",
+  "group": "G042",
+  "modelId": null,
+  "nature": "service",
+  "troves": [
+   "Bathrobe",
+   "Blue Ribbon",
+   "Brass Token",
+   "Cozy Blanket",
+   "Friendly Wave",
+   "Handkerchief",
+   "Hinge",
+   "Hooray",
+   "Incense Stick",
+   "Key Ring",
+   "Light Bulb",
+   "Postcard",
+   "Thread",
+   "Thumbs Up",
+   "Welcome Mat"
+  ],
+  "recipes": [
+   "aged-whiskey-1",
+   "bathrobe-1",
+   "bed-rest-2",
+   "champagne-2",
+   "city-key-1",
+   "come-anytime-2",
+   "deadbolt-2",
+   "fireworks-1",
+   "fresh-air-2",
+   "full-recovery-1",
+   "grand-reunion-1",
+   "homecoming-2",
+   "oasis-2",
+   "open-door-2",
+   "plush-pillow-1",
+   "safe-haven-2",
+   "sewing-kit-1",
+   "skeleton-key-1",
+   "sleepover-1",
+   "smoke-alarm-2",
+   "snow-globe-2",
+   "special-guest-2",
+   "treasure-map-1",
+   "true-love-2",
+   "vacation-1"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Compass",
+   "Happy Tears",
+   "Lucky Penny",
+   "Rare Coin",
+   "Sea Shell",
+   "Strongbox",
+   "Support Group",
+   "Teddy Bear",
+   "Treasure Chest",
+   "Welcome Mat"
   ]
  },
  {
@@ -6749,7 +7147,7 @@
  },
  {
   "name": "Ice Rink",
-  "group": "G019",
+  "group": "G020",
   "modelId": 16681,
   "nature": "service",
   "troves": [
@@ -7400,7 +7798,7 @@
  },
  {
   "name": "Large Assisted Living Center",
-  "group": "G010",
+  "group": "G011",
   "modelId": 16908,
   "nature": "service",
   "troves": [
@@ -8551,7 +8949,7 @@
  },
  {
   "name": "Main Street Modular Apartments: Texas Mercantile General Store",
-  "group": "G024",
+  "group": "G002",
   "modelId": 20772,
   "nature": "mixed",
   "troves": [
@@ -8620,7 +9018,7 @@
  },
  {
   "name": "Main Street Modular Apartments: Uppany & Co. Edition",
-  "group": "G024",
+  "group": "G002",
   "modelId": 17940,
   "nature": "mixed",
   "troves": [
@@ -8745,7 +9143,7 @@
  },
  {
   "name": "Mainstreet Modular Apartments: Arcade Edition",
-  "group": "G005",
+  "group": "G006",
   "modelId": 16896,
   "nature": "mixed",
   "troves": [
@@ -9026,7 +9424,7 @@
  },
  {
   "name": "Mainstreet Modular Apartments: Pawn Shop Edition",
-  "group": "G003",
+  "group": "G004",
   "modelId": 18567,
   "nature": "mixed",
   "troves": [
@@ -9159,7 +9557,7 @@
  },
  {
   "name": "Mainstreet Modular Apartments: Uppie Outfitters Edition",
-  "group": "G024",
+  "group": "G002",
   "modelId": 20701,
   "nature": "mixed",
   "troves": [
@@ -9255,7 +9653,7 @@
  },
  {
   "name": "Mainstreet Modular: The Salty Anchor Marine Supply",
-  "group": "G024",
+  "group": "G002",
   "modelId": 20864,
   "nature": "mixed",
   "troves": [
@@ -9324,7 +9722,7 @@
  },
  {
   "name": "Mainstreet Modular: The Wandering Magic Shop",
-  "group": "G024",
+  "group": "G002",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -9393,7 +9791,7 @@
  },
  {
   "name": "Mall of Upland",
-  "group": "G024",
+  "group": "G002",
   "modelId": 17864,
   "nature": "service",
   "troves": [
@@ -9691,7 +10089,7 @@
  },
  {
   "name": "Mile's Beach Bikes",
-  "group": "G023",
+  "group": "G024",
   "modelId": 19051,
   "nature": "service",
   "troves": [
@@ -9773,7 +10171,7 @@
  },
  {
   "name": "Mini Golf",
-  "group": "G019",
+  "group": "G020",
   "modelId": 15764,
   "nature": "service",
   "troves": [
@@ -10142,7 +10540,7 @@
  },
  {
   "name": "Mother Putters",
-  "group": "G019",
+  "group": "G020",
   "modelId": 19728,
   "nature": "service",
   "troves": [
@@ -10275,7 +10673,7 @@
  },
  {
   "name": "Nail Salon",
-  "group": "G015",
+  "group": "G016",
   "modelId": 16588,
   "nature": "service",
   "troves": [
@@ -11104,7 +11502,7 @@
  },
  {
   "name": "Olde Wonder Toys",
-  "group": "G024",
+  "group": "G002",
   "modelId": 20710,
   "nature": "service",
   "troves": [
@@ -11273,7 +11671,7 @@
  },
  {
   "name": "Paintball Upland",
-  "group": "G019",
+  "group": "G020",
   "modelId": 19206,
   "nature": "service",
   "troves": [
@@ -11391,7 +11789,7 @@
  },
  {
   "name": "Pawn shop",
-  "group": "G003",
+  "group": "G004",
   "modelId": 16683,
   "nature": "service",
   "troves": [
@@ -11725,7 +12123,7 @@
  },
  {
   "name": "Pixel Pulse Arcade",
-  "group": "G005",
+  "group": "G006",
   "modelId": 16696,
   "nature": "service",
   "troves": [
@@ -11958,7 +12356,7 @@
  },
  {
   "name": "Pool Hall",
-  "group": "G019",
+  "group": "G020",
   "modelId": 16423,
   "nature": "service",
   "troves": [
@@ -12337,7 +12735,7 @@
  },
  {
   "name": "QuickRinse Self-Serve Carwash",
-  "group": "G012",
+  "group": "G013",
   "modelId": 17016,
   "nature": "service",
   "troves": [
@@ -12542,7 +12940,7 @@
  },
  {
   "name": "Regal Roots Salon",
-  "group": "G015",
+  "group": "G016",
   "modelId": 17294,
   "nature": "service",
   "troves": [
@@ -12764,7 +13162,7 @@
  },
  {
   "name": "Royal Nutcracker Shop",
-  "group": "G024",
+  "group": "G002",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -12874,6 +13272,126 @@
    "Snappy Comeback",
    "Talent Show",
    "Welcome Mat"
+  ]
+ },
+ {
+  "name": "Santa Sleigh House",
+  "group": "G074",
+  "modelId": null,
+  "nature": "service",
+  "troves": [
+   "Brass Token",
+   "Cookie",
+   "Game Night",
+   "Glass Bead",
+   "Glee",
+   "Handshake",
+   "Hooray",
+   "Invite Card",
+   "Light Bulb",
+   "Microphone",
+   "Photograph",
+   "Playbill",
+   "Raffle Ticket",
+   "Scented Candle",
+   "Thread"
+  ],
+  "recipes": [
+   "applause-2",
+   "cloud-nine-2",
+   "confetti-toss-1",
+   "crowd-pleaser-1",
+   "crown-2",
+   "elf-hat-1",
+   "encore-2",
+   "fireworks-2",
+   "golden-record-2",
+   "harmony-1",
+   "invisible-cloak-1",
+   "megaphone-1",
+   "mic-drop-1",
+   "opening-night-1",
+   "packed-house-1",
+   "parade-1",
+   "punchline-1",
+   "royal-orb-2",
+   "royal-robe-2",
+   "scepter-1",
+   "snappy-comeback-2",
+   "snow-globe-1",
+   "special-guest-1",
+   "stadium-wave-2",
+   "standing-ovation-1"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Action Figure",
+   "Birthday Wish",
+   "Blue Ribbon",
+   "Bouquet",
+   "Tiara",
+   "Violin"
+  ]
+ },
+ {
+  "name": "Santas Alpine House",
+  "group": "G074",
+  "modelId": null,
+  "nature": "service",
+  "troves": [
+   "Brass Token",
+   "Cookie",
+   "Game Night",
+   "Glass Bead",
+   "Glee",
+   "Handshake",
+   "Hooray",
+   "Invite Card",
+   "Light Bulb",
+   "Microphone",
+   "Photograph",
+   "Playbill",
+   "Raffle Ticket",
+   "Scented Candle",
+   "Thread"
+  ],
+  "recipes": [
+   "applause-2",
+   "cloud-nine-2",
+   "confetti-toss-1",
+   "crowd-pleaser-1",
+   "crown-2",
+   "elf-hat-1",
+   "encore-2",
+   "fireworks-2",
+   "golden-record-2",
+   "harmony-1",
+   "invisible-cloak-1",
+   "megaphone-1",
+   "mic-drop-1",
+   "opening-night-1",
+   "packed-house-1",
+   "parade-1",
+   "punchline-1",
+   "royal-orb-2",
+   "royal-robe-2",
+   "scepter-1",
+   "snappy-comeback-2",
+   "snow-globe-1",
+   "special-guest-1",
+   "stadium-wave-2",
+   "standing-ovation-1"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Action Figure",
+   "Birthday Wish",
+   "Blue Ribbon",
+   "Bouquet",
+   "Tiara",
+   "Violin"
   ]
  },
  {
@@ -13928,7 +14446,7 @@
  },
  {
   "name": "Stitch & Spell Tailors",
-  "group": "G024",
+  "group": "G002",
   "modelId": 20871,
   "nature": "service",
   "troves": [
@@ -13997,7 +14515,7 @@
  },
  {
   "name": "Sugar & Spell Candy Shop",
-  "group": "G013",
+  "group": "G014",
   "modelId": 20872,
   "nature": "service",
   "troves": [
@@ -14081,7 +14599,7 @@
  },
  {
   "name": "SuperKarts Mini Raceway",
-  "group": "G019",
+  "group": "G020",
   "modelId": 19181,
   "nature": "service",
   "troves": [
@@ -14789,7 +15307,7 @@
  },
  {
   "name": "The Atomic Arcade",
-  "group": "G005",
+  "group": "G006",
   "modelId": 18178,
   "nature": "service",
   "troves": [
@@ -14888,7 +15406,7 @@
  },
  {
   "name": "The Atomic Oven Bakery",
-  "group": "G013",
+  "group": "G014",
   "modelId": 18180,
   "nature": "service",
   "troves": [
@@ -14943,7 +15461,7 @@
  },
  {
   "name": "The Black Iron Forge",
-  "group": "G024",
+  "group": "G002",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -15420,7 +15938,7 @@
  },
  {
   "name": "The Curious Cauldron",
-  "group": "G024",
+  "group": "G002",
   "modelId": 20094,
   "nature": "service",
   "troves": [
@@ -15535,7 +16053,7 @@
  },
  {
   "name": "The Flickering Wick",
-  "group": "G024",
+  "group": "G002",
   "modelId": 20092,
   "nature": "service",
   "troves": [
@@ -15868,7 +16386,7 @@
  },
  {
   "name": "The Harvest Oven",
-  "group": "G013",
+  "group": "G014",
   "modelId": 20093,
   "nature": "service",
   "troves": [
@@ -15955,7 +16473,7 @@
  },
  {
   "name": "The Lantern & Wick Shoppe",
-  "group": "G024",
+  "group": "G002",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -16187,7 +16705,7 @@
  },
  {
   "name": "The Patchwork Hearth Quilt Shop",
-  "group": "G024",
+  "group": "G002",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -16507,7 +17025,7 @@
  },
  {
   "name": "The Starlight Senior Home",
-  "group": "G010",
+  "group": "G011",
   "modelId": 18179,
   "nature": "service",
   "troves": [
@@ -16703,7 +17221,7 @@
  },
  {
   "name": "The Tick & Tock Clockworks",
-  "group": "G024",
+  "group": "G002",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -17119,7 +17637,7 @@
  },
  {
   "name": "The Upland Y Rec Center",
-  "group": "G019",
+  "group": "G020",
   "modelId": 17902,
   "nature": "service",
   "troves": [
@@ -17337,7 +17855,7 @@
  },
  {
   "name": "The Witching Wardrobe",
-  "group": "G024",
+  "group": "G002",
   "modelId": null,
   "nature": "service",
   "troves": [
@@ -17655,7 +18173,7 @@
  },
  {
   "name": "Track & Field Complex",
-  "group": "G019",
+  "group": "G020",
   "modelId": 17038,
   "nature": "service",
   "troves": [
@@ -17952,7 +18470,7 @@
  },
  {
   "name": "Upland Axes",
-  "group": "G019",
+  "group": "G020",
   "modelId": 19207,
   "nature": "service",
   "troves": [
@@ -18547,6 +19065,76 @@
    "Ingot",
    "Multitool",
    "Wristwatch"
+  ]
+ },
+ {
+  "name": "Wonderland Cocoa House",
+  "group": "G025",
+  "modelId": null,
+  "nature": "service",
+  "troves": [
+   "Coffee Bean",
+   "Fresh Egg",
+   "Friendly Wave",
+   "Herbal Tea",
+   "Honey",
+   "Hot Cocoa",
+   "Knowing Nod",
+   "Milk Pail",
+   "Orange",
+   "Postcard",
+   "Strawberry",
+   "Tea Leaf",
+   "Warm Hug",
+   "Wheat",
+   "Wink"
+  ],
+  "recipes": [
+   "baguette-loaf-1",
+   "belly-laugh-1",
+   "best-friend-2",
+   "cacao-pod-2",
+   "check-in-2",
+   "cheers-2",
+   "cheese-wheel-1",
+   "chocolate-bar-1",
+   "day-off-2",
+   "favorite-person-1",
+   "game-night-1",
+   "get-well-1",
+   "ginger-1",
+   "headphones-2",
+   "hello-again-2",
+   "herbal-tea-1",
+   "inside-joke-2",
+   "jam-jar-2",
+   "old-pal-1",
+   "open-arms-1",
+   "snuggle-1",
+   "soulmate-1",
+   "tea-leaf-2",
+   "wind-down-2"
+  ],
+  "source": "catalog",
+  "verified": false,
+  "bonusTroves": [
+   "Birthday Wish",
+   "Block Party",
+   "Chicken Soup",
+   "Come Anytime",
+   "Cookie",
+   "Food Drive",
+   "Game Console",
+   "Ice Cream",
+   "Locket",
+   "Lullaby",
+   "Maple Syrup",
+   "Moral Support",
+   "Open Invitation",
+   "Pinky Promise",
+   "Secret Handshake",
+   "Snappy Comeback",
+   "Vacation"
   ]
  },
  {

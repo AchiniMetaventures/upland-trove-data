@@ -66,6 +66,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -139,6 +140,7 @@
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
@@ -291,6 +293,8 @@
   ],
   "craftedAt": [
    "African Crafts Market",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Antique Store",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -299,6 +303,7 @@
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Antiquaire Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -446,6 +451,8 @@
   ],
   "craftedAt": [
    "African Crafts Market",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Antique Store",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -453,6 +460,7 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Antiquaire Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -555,6 +563,7 @@
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
@@ -641,6 +650,8 @@
    "Movie Theatre",
    "Neon Glide Roller Rink",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "Seattle Music Venue Service Structure",
    "SynthTag Laser Tag",
    "The Starline Theater",
@@ -722,6 +733,7 @@
    "El Plate-o Grande",
    "European Modular Apartments: Restaurant Edition",
    "Fresh Pick Fruit Stand",
+   "Golden Shawarma Restaurant",
    "Mexican Restaurant",
    "Mother Cluckers Chicken",
    "Neighborhood Market",
@@ -796,12 +808,15 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "Electronic Store",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -968,7 +983,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "baguette-loaf-1"
  },
@@ -1085,6 +1101,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -1206,6 +1223,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -1288,6 +1306,7 @@
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Mexican Restaurant",
@@ -1355,6 +1374,7 @@
    "El Plate-o Grande",
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
+   "Golden Shawarma Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
    "Mexican Restaurant",
    "Moonbeam Diner",
@@ -1423,7 +1443,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "belly-laugh-1"
  },
@@ -1451,6 +1472,7 @@
    "Deep Fillings Empanadas",
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
+   "European Cocoa Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -1584,7 +1606,8 @@
    "Mainstreet Modular Apartments: Cafe Edition building",
    "Pet Shop",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "best-friend-2"
  },
@@ -2004,6 +2027,7 @@
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
@@ -2090,6 +2114,7 @@
    "Casual Dining Restaurant",
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
+   "Golden Shawarma Restaurant",
    "Moonbeam Diner",
    "Mother Cluckers Chicken",
    "Tandoor House",
@@ -2144,12 +2169,15 @@
   ],
   "craftedAt": [
    "African Crafts Market",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -2220,12 +2248,15 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Beyond the Bath",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -2320,6 +2351,7 @@
    "Dollar Store",
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
+   "European Cocoa Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -2467,7 +2499,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "cacao-pod-2"
  },
@@ -2737,6 +2770,7 @@
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
@@ -2853,6 +2887,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Luxury Restaurant",
    "Mother Cluckers Chicken"
   ],
@@ -2981,6 +3016,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -3026,6 +3062,7 @@
    "Casual Dining Restaurant",
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
+   "Golden Shawarma Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
    "Moonbeam Diner",
    "Mother Cluckers Chicken",
@@ -3083,12 +3120,15 @@
   ],
   "craftedAt": [
    "African Crafts Market",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -3158,7 +3198,8 @@
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
    "The Tipsy Teapot Cafe",
-   "UPhone Store"
+   "UPhone Store",
+   "Wonderland Cocoa House"
   ],
   "id": "check-in-2"
  },
@@ -3215,7 +3256,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "cheers-2"
  },
@@ -3238,7 +3280,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "cheese-wheel-1"
  },
@@ -3327,6 +3370,7 @@
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
@@ -3426,6 +3470,7 @@
    "El Plate-o Grande",
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Mexican Restaurant",
    "Mother Cluckers Chicken",
@@ -3530,7 +3575,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "chocolate-bar-1"
  },
@@ -3624,6 +3670,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -3769,6 +3816,8 @@
    "Neon Glide Roller Rink",
    "Performing Arts Center",
    "Pixel Pulse Arcade",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "Seattle Music Venue Service Structure",
    "SynthTag Laser Tag",
    "The Atomic Arcade",
@@ -3848,6 +3897,7 @@
    "Casual Dining Restaurant",
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
+   "Golden Shawarma Restaurant",
    "Mother Cluckers Chicken",
    "Nomi Sushi Bar",
    "Tapas Bar",
@@ -3924,6 +3974,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -4142,6 +4193,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "The Starline Theater",
    "Theater"
   ],
@@ -4168,6 +4221,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
    "Mother Cluckers Chicken",
@@ -4250,6 +4304,8 @@
   ],
   "craftedAt": [
    "African Crafts Market",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -4257,6 +4313,7 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular Apartments: Yeehaw Outfitters Edition",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -4330,6 +4387,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Mother Cluckers Chicken",
@@ -4356,12 +4414,15 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Asian Modular Apartments: Rattan Shop Edition",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -4491,6 +4552,8 @@
    "Movie Theatre",
    "Neon Glide Roller Rink",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "Seattle Music Venue Service Structure",
    "SynthTag Laser Tag",
    "The Starline Theater",
@@ -4585,6 +4648,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "The Starline Theater",
    "Theater"
   ],
@@ -4901,7 +4966,8 @@
    "Sneaker Store",
    "Sunglass Shack",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "day-off-2"
  },
@@ -4940,6 +5006,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -5262,12 +5329,15 @@
   ],
   "craftedAt": [
    "African Crafts Market",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -5318,11 +5388,14 @@
   ],
   "craftedAt": [
    "African Crafts Market",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -5380,6 +5453,8 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Asian Modular Apartments: Rattan Shop Edition",
    "Beyond the Bath",
    "Black Cat Curiosities Shop",
@@ -5388,6 +5463,7 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "Electronic Store",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -5547,6 +5623,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "The Starline Theater",
    "Theater"
   ],
@@ -5689,6 +5767,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "Seattle Music Venue Service Structure",
    "The Starline Theater",
    "Theater"
@@ -5818,7 +5898,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "favorite-person-1"
  },
@@ -5863,6 +5944,7 @@
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
@@ -5969,6 +6051,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -5998,6 +6081,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "The Starline Theater",
    "Theater"
   ],
@@ -6020,6 +6105,8 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Bike Shop",
    "Black Cat Curiosities Shop",
    "Camp World",
@@ -6028,6 +6115,7 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "Electronic Store",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -6113,12 +6201,15 @@
   ],
   "craftedAt": [
    "African Crafts Market",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Intimate Apparel Boutique",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -6169,6 +6260,7 @@
    "Deep Fillings Empanadas",
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
+   "European Cocoa Kiosk",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
    "Kiosk - Fried Chicken",
@@ -6379,6 +6471,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -6592,6 +6685,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -6701,7 +6795,8 @@
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
    "The Tipsy Teapot Cafe",
-   "Toy Store"
+   "Toy Store",
+   "Wonderland Cocoa House"
   ],
   "id": "game-night-1"
  },
@@ -6842,7 +6937,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "get-well-1"
  },
@@ -6904,7 +7000,8 @@
    "The Grand Bazaar Spice Shop",
    "The Rocket Cup Cafe",
    "The Tipsy Teapot Cafe",
-   "The Willowbrook Grist Mill"
+   "The Willowbrook Grist Mill",
+   "Wonderland Cocoa House"
   ],
   "id": "ginger-1"
  },
@@ -7267,6 +7364,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "Seattle Music Venue Service Structure",
    "The Starline Theater",
    "Theater"
@@ -7370,6 +7469,7 @@
    "Dreamspace VR",
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
+   "European Cocoa Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -7509,6 +7609,7 @@
    "Dollar Store",
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
+   "European Cocoa Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -7569,6 +7670,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
    "Mother Cluckers Chicken",
@@ -7672,6 +7774,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -8075,11 +8178,14 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -8138,6 +8244,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "Seattle Music Venue Service Structure",
    "The Starline Theater",
    "Theater"
@@ -8309,7 +8417,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "headphones-2"
  },
@@ -8487,7 +8596,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "hello-again-2"
  },
@@ -8515,7 +8625,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "herbal-tea-1"
  },
@@ -8567,6 +8678,7 @@
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
@@ -8707,6 +8819,7 @@
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
@@ -8772,6 +8885,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -9221,7 +9335,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "inside-joke-2"
  },
@@ -9266,6 +9381,8 @@
    "Live Theater",
    "Madame Moon's Fortune Telling",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "The Starline Theater",
    "Theater"
   ],
@@ -9407,7 +9524,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "jam-jar-2"
  },
@@ -9827,6 +9945,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Luxury Restaurant",
    "Mother Cluckers Chicken",
    "South America Modular Apartments: Rodizio Edition",
@@ -10055,6 +10174,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "El Plate-o Grande",
    "European Modular Apartments: Restaurant Edition",
+   "Golden Shawarma Restaurant",
    "Mexican Restaurant",
    "Mother Cluckers Chicken",
    "Pho Whoa",
@@ -10243,6 +10363,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Luxury Restaurant",
    "Mother Cluckers Chicken",
    "The Lobster Shack"
@@ -10266,6 +10387,8 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Antique Store",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -10274,6 +10397,7 @@
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Antiquaire Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -10402,12 +10526,15 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Beyond the Bath",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -10989,6 +11116,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "Seattle Music Venue Service Structure",
    "The Starline Theater",
    "Theater"
@@ -11221,6 +11350,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "Seattle Music Venue Service Structure",
    "The Starline Theater",
    "Theater"
@@ -11560,12 +11691,15 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Beyond the Bath",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -11675,6 +11809,8 @@
   ],
   "craftedAt": [
    "African Crafts Market",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Antique Store",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -11683,6 +11819,7 @@
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Antiquaire Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -11861,6 +11998,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -11943,7 +12081,8 @@
    "Post Office",
    "Post Office Distribution Center",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "old-pal-1"
  },
@@ -11990,6 +12129,7 @@
    "European Modular Apartments: Mantequeria Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fresh Pick Fruit Stand",
+   "Golden Shawarma Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
    "Mother Cluckers Chicken",
    "Neighborhood Market",
@@ -12076,6 +12216,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
    "Mother Cluckers Chicken",
@@ -12113,7 +12254,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "open-arms-1"
  },
@@ -12181,6 +12323,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -12269,6 +12412,8 @@
    "Live Theater",
    "Movie Theatre",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "The Starline Theater",
    "Theater"
   ],
@@ -12314,6 +12459,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Luxury Restaurant",
    "Mother Cluckers Chicken",
    "Nomi Sushi Bar",
@@ -12375,6 +12521,8 @@
    "Live Theater",
    "Movie Theatre",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "Seattle Music Venue Service Structure",
    "The Starline Theater",
    "The Upland Rodeo",
@@ -12443,6 +12591,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "The Starline Theater",
    "Theater"
   ],
@@ -12538,12 +12688,15 @@
   ],
   "craftedAt": [
    "African Crafts Market",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -12820,6 +12973,7 @@
    "Deep Fillings Empanadas",
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
+   "European Cocoa Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -12976,6 +13130,7 @@
    "Casual Dining Restaurant",
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
+   "Golden Shawarma Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
    "Mother Cluckers Chicken",
    "Pizzeria"
@@ -13109,6 +13264,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -13163,6 +13319,7 @@
    "Deep Fillings Empanadas",
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
+   "European Cocoa Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -13212,6 +13369,8 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Camp World",
    "Cobweb & Co Antiques",
@@ -13219,6 +13378,7 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular Apartments: Yeehaw Outfitters Edition",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -13510,6 +13670,8 @@
    "Live Theater",
    "Madame Moon's Fortune Telling",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "The Starline Theater",
    "Theater"
   ],
@@ -13845,6 +14007,7 @@
    "Casual Dining Restaurant",
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
+   "Golden Shawarma Restaurant",
    "Mother Cluckers Chicken",
    "Pho Whoa",
    "Ramen Restaurant"
@@ -13946,6 +14109,8 @@
   ],
   "craftedAt": [
    "African Crafts Market",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Beach Feet Sandals",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -13953,6 +14118,7 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular Apartments: Yeehaw Outfitters Edition",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -14065,6 +14231,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
+   "Golden Shawarma Restaurant",
    "Moonbeam Diner",
    "Mother Cluckers Chicken",
    "South America Modular Apartments: Rodizio Edition",
@@ -14200,6 +14367,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "The Starline Theater",
    "Theater"
   ],
@@ -14222,6 +14391,8 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Antique Store",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -14229,6 +14400,7 @@
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
    "European Modular Apartments: Antiquaire Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -14273,6 +14445,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "The Starline Theater",
    "Theater"
   ],
@@ -14325,6 +14499,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Luxury Restaurant",
    "Mother Cluckers Chicken",
    "Nomi Sushi Bar",
@@ -14481,6 +14656,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -14529,6 +14705,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Luxury Restaurant",
    "Mother Cluckers Chicken",
    "Pho Whoa",
@@ -14587,6 +14764,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
    "Mother Cluckers Chicken",
@@ -14626,6 +14804,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Mother Cluckers Chicken",
@@ -14698,11 +14877,14 @@
   ],
   "craftedAt": [
    "African Crafts Market",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -14745,11 +14927,14 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -14968,6 +15153,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "The Starline Theater",
    "Theater"
   ],
@@ -15164,6 +15351,7 @@
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
@@ -15298,6 +15486,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -15415,12 +15604,15 @@
   ],
   "craftedAt": [
    "African Crafts Market",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular Apartments: Yeehaw Outfitters Edition",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -15624,6 +15816,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Luxury Restaurant",
    "Mother Cluckers Chicken",
    "Thee Olde Spaghetti Factory"
@@ -15704,6 +15897,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -15761,6 +15955,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -15810,6 +16005,7 @@
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
@@ -15850,6 +16046,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -15908,6 +16105,8 @@
    "Neon Glide Roller Rink",
    "Performing Arts Center",
    "Pixel Pulse Arcade",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "SynthTag Laser Tag",
    "The Atomic Arcade",
    "The Starline Theater",
@@ -15942,6 +16141,8 @@
    "Neon Glide Roller Rink",
    "Performing Arts Center",
    "Pixel Pulse Arcade",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "SynthTag Laser Tag",
    "The Atomic Arcade",
    "The Starline Theater",
@@ -15972,6 +16173,7 @@
    "Comic Book Store",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
    "Game Exchange",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -16001,7 +16203,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "snuggle-1"
  },
@@ -16143,7 +16346,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "soulmate-1"
  },
@@ -16187,6 +16391,7 @@
    "Casual Dining Restaurant",
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Mother Cluckers Chicken",
    "Neighborhood Market",
@@ -16307,6 +16512,8 @@
    "Madame Moon's Fortune Telling",
    "Movie Theatre",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "Seattle Music Venue Service Structure",
    "The Starline Theater",
    "The Upland Rodeo",
@@ -16332,6 +16539,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -16557,6 +16765,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "The Starline Theater",
    "The Upland Rodeo",
    "Theater"
@@ -16630,6 +16840,8 @@
    "Live Jams Stage",
    "Live Theater",
    "Performing Arts Center",
+   "Santa Sleigh House",
+   "Santas Alpine House",
    "Seattle Music Venue Service Structure",
    "The Starline Theater",
    "The Upland Rodeo",
@@ -16887,6 +17099,7 @@
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
@@ -16993,11 +17206,14 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -17114,6 +17330,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Luxury Restaurant",
    "Mother Cluckers Chicken",
    "Nomi Sushi Bar",
@@ -17241,6 +17458,7 @@
    "European Modular Apartments: Restaurant Edition",
    "Fast Food Joint",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Lotus of Upland Thai House",
    "Luxury Restaurant",
    "Main Street Modular Apartments: Pizzeria Edition",
@@ -17371,6 +17589,7 @@
    "Casual Dining Restaurant",
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
+   "Golden Shawarma Restaurant",
    "Mother Cluckers Chicken",
    "Nomi Sushi Bar"
   ],
@@ -17423,6 +17642,7 @@
    "El Plate-o Grande",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Luxury Restaurant",
    "Mexican Restaurant",
    "Mother Cluckers Chicken",
@@ -17498,6 +17718,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "El Plate-o Grande",
    "European Modular Apartments: Restaurant Edition",
+   "Golden Shawarma Restaurant",
    "Mexican Restaurant",
    "Mother Cluckers Chicken"
   ],
@@ -17649,7 +17870,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "tea-leaf-2"
  },
@@ -17906,11 +18128,14 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -18286,6 +18511,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -18420,6 +18646,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "The Grimwood Hotel",
@@ -18456,6 +18683,7 @@
    "East Coast Modular Apartments: Little Havana Grill Edition",
    "European Modular Apartments: Restaurant Edition",
    "Fine Dining Restaurant",
+   "Golden Shawarma Restaurant",
    "Luxury Restaurant",
    "Mother Cluckers Chicken",
    "Thee Olde Spaghetti Factory"
@@ -18599,6 +18827,7 @@
    "Deep Fillings Empanadas",
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
+   "European Cocoa Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -18711,6 +18940,7 @@
   ],
   "craftedAt": [
    "Classic Hotel",
+   "Harvest Table Inn",
    "Modern Hotel",
    "Motel",
    "Quickserver Surf Co",
@@ -19095,6 +19325,8 @@
   ],
   "craftedAt": [
    "African Crafts Market",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Asian Modular Apartments: Rattan Shop Edition",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -19102,6 +19334,7 @@
    "Dunder Office Supplies",
    "East Coast Modular Apartments: Sandlot Sporting Goods",
    "East Coast Modular: Liquor Store Edition",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",
@@ -19253,7 +19486,8 @@
    "French Cafe",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "The Rocket Cup Cafe",
-   "The Tipsy Teapot Cafe"
+   "The Tipsy Teapot Cafe",
+   "Wonderland Cocoa House"
   ],
   "id": "wind-down-2"
  },
@@ -19448,6 +19682,8 @@
    }
   ],
   "craftedAt": [
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
    "Antique Store",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -19459,6 +19695,7 @@
    "Electronic Store",
    "European Modular Apartments: Antiquaire Edition",
    "European Modular Apartments: Big Ben’s Gift Shoppe",
+   "European Modular Apartments: Parisian Memorabilia Shop",
    "European Modular Apartments: The Brolly Shoppe",
    "Field & Supply",
    "Going Under Dive Shop",

@@ -50,6 +50,25 @@
   "source": "catalog"
  },
  {
+  "species": "Bald Cypress",
+  "troves": [
+   "Deep Breath",
+   "Friendly Wave",
+   "Gather Round",
+   "Geode",
+   "Grin",
+   "High Five",
+   "Hooray",
+   "Knowing Nod",
+   "Mushroom",
+   "Peace Sign",
+   "Rake",
+   "Sunlight",
+   "Warm Hug"
+  ],
+  "source": "catalog"
+ },
+ {
   "species": "Begonia Rex",
   "troves": [
    "Air Kiss",
