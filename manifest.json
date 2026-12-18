@@ -256,10 +256,10 @@
     "los-angeles": {
       "name": "Los Angeles",
       "file": "plants-top/los-angeles.json",
-      "scannedAt": "2026-12-18T09:19:18.396Z",
+      "scannedAt": "2026-12-18T09:32:30.444Z",
       "properties": 668869,
-      "bytes": 20203,
-      "sha256": "192faf28aec1cdf38ac569a387a1a3ff1372580d5a9f07db7c22ccff025339b1"
+      "bytes": 26909,
+      "sha256": "8e333a12707bf9710b92cd4f523c0467f80bf14fdad5634a697034a79ddc9199"
     },
     "lusail": {
       "name": "Lusail",
