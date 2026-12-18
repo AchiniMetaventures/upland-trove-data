@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "dataVersion": "2026.12.18-1",
- "generatedAt": "2026-12-18T07:49:15Z",
+ "dataVersion": "2026.12.18-2",
+ "generatedAt": "2026-12-18T08:56:15Z",
  "counts": {
   "troves": 504,
   "buildings": 412,
@@ -10,8 +10,8 @@
  },
  "files": {
   "troves.json": {
-   "bytes": 320206,
-   "sha256": "c0532eb00de106ae8143db3b23478e9ed0fc20750d5323ca6eb827bf53e5e53f"
+   "bytes": 320294,
+   "sha256": "bb5ff13ee3fd7e548c8376c1f1e32da15cd3c6f6e31e6e0021dad4acc7bb7d5b"
   },
   "buildings.json": {
    "bytes": 320937,
@@ -22,12 +22,12 @@
    "sha256": "2462a2f096f4f77ce8481d18cfdfbc8369cc94cae76e04e41669e2fb0da277ff"
   },
   "plants.json": {
-   "bytes": 12025,
-   "sha256": "662eb8d4580d9fefa431a684eee368c37739d38e6a9bc5aaa90153442a4ab5e4"
+   "bytes": 12086,
+   "sha256": "7023b6faf0cc7600d6e9e3907d7bd456180e4c282f3f37b7134d971173713849"
   },
   "catalog.json": {
-   "bytes": 81274,
-   "sha256": "70b57a692e07edcc6a63f9a4d0eed1645ac6c187669f21252d7ed8b384ebd9b9"
+   "bytes": 81285,
+   "sha256": "930829fa10da7e7cd98d6af3e2a33490e9a99c287d50efcaef2c6f4d957f2281"
   }
  },
  "notice": "Community data for the Smart Address Clipboard extension.",

@@ -3621,7 +3621,9 @@
    "The Atomic Oven Bakery",
    "The Harvest Oven"
   ],
-  "foundInPlants": [],
+  "foundInPlants": [
+   "Pine Tree"
+  ],
   "recipeIds": [
    "flour-1",
    "flour-2"
@@ -4406,7 +4408,9 @@
   "name": "Ginger",
   "category": "resources",
   "foundInStructures": [],
-  "foundInPlants": [],
+  "foundInPlants": [
+   "Pine Tree"
+  ],
   "recipeIds": [
    "ginger-1",
    "ginger-2"
@@ -6049,6 +6053,7 @@
    "Orange Calla Lily",
    "Orange Daisy",
    "Petunia",
+   "Pine Tree",
    "Pink Rose",
    "Purple Tulip",
    "Purple-White Calla Lily",
@@ -12448,7 +12453,9 @@
    "The Witching Wardrobe",
    "Theater"
   ],
-  "foundInPlants": [],
+  "foundInPlants": [
+   "Pine Tree"
+  ],
   "recipeIds": []
  },
  {
@@ -13671,7 +13678,9 @@
    "Urgent care center",
    "Veterinary Clinic"
   ],
-  "foundInPlants": [],
+  "foundInPlants": [
+   "Pine Tree"
+  ],
   "recipeIds": []
  },
  {

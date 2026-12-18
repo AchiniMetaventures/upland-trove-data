@@ -498,18 +498,23 @@
   "species": "Pine Tree",
   "troves": [
    "Deep Breath",
+   "Flour",
    "Friendly Wave",
    "Gather Round",
    "Geode",
+   "Ginger",
    "Grin",
    "High Five",
+   "Honey",
    "Hooray",
    "Knowing Nod",
    "Mushroom",
    "Peace Sign",
    "Rake",
    "Sunlight",
-   "Warm Hug"
+   "Thread",
+   "Warm Hug",
+   "Wool"
   ],
   "source": "catalog"
  },
