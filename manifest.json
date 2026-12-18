@@ -1,478 +1,488 @@
 {
- "schemaVersion": 1,
- "dataVersion": "2026.12.18-2",
- "generatedAt": "2026-12-18T08:56:15Z",
- "counts": {
-  "troves": 504,
-  "buildings": 412,
-  "recipes": 713,
-  "plants": 46
- },
- "files": {
-  "troves.json": {
-   "bytes": 320294,
-   "sha256": "bb5ff13ee3fd7e548c8376c1f1e32da15cd3c6f6e31e6e0021dad4acc7bb7d5b"
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.18-2",
+  "generatedAt": "2026-12-18T08:56:15Z",
+  "counts": {
+    "troves": 504,
+    "buildings": 412,
+    "recipes": 713,
+    "plants": 46
   },
-  "buildings.json": {
-   "bytes": 320937,
-   "sha256": "dd6d7cd61bb0e496f1466fef3bd6240c416647ce58562e637a471da6c4f86a27"
+  "files": {
+    "troves.json": {
+      "bytes": 320294,
+      "sha256": "bb5ff13ee3fd7e548c8376c1f1e32da15cd3c6f6e31e6e0021dad4acc7bb7d5b"
+    },
+    "buildings.json": {
+      "bytes": 320937,
+      "sha256": "dd6d7cd61bb0e496f1466fef3bd6240c416647ce58562e637a471da6c4f86a27"
+    },
+    "recipes.json": {
+      "bytes": 349906,
+      "sha256": "2462a2f096f4f77ce8481d18cfdfbc8369cc94cae76e04e41669e2fb0da277ff"
+    },
+    "plants.json": {
+      "bytes": 12086,
+      "sha256": "7023b6faf0cc7600d6e9e3907d7bd456180e4c282f3f37b7134d971173713849"
+    },
+    "catalog.json": {
+      "bytes": 81285,
+      "sha256": "930829fa10da7e7cd98d6af3e2a33490e9a99c287d50efcaef2c6f4d957f2281"
+    }
   },
-  "recipes.json": {
-   "bytes": 349906,
-   "sha256": "2462a2f096f4f77ce8481d18cfdfbc8369cc94cae76e04e41669e2fb0da277ff"
+  "notice": "Community data for the Smart Address Clipboard extension.",
+  "balloons": {
+    "file": "balloons.json",
+    "bytes": 1241,
+    "sha256": "55429b115c3a4e429a29114f08e6a23df26113bd928b15d1fe7b006a3da7feae"
   },
-  "plants.json": {
-   "bytes": 12086,
-   "sha256": "7023b6faf0cc7600d6e9e3907d7bd456180e4c282f3f37b7134d971173713849"
+  "plantsTop": {
+    "slough": {
+      "name": "Slough",
+      "file": "plants-top/slough.json",
+      "scannedAt": "2026-12-18T09:08:12.861Z",
+      "properties": 18669,
+      "bytes": 2533,
+      "sha256": "9b341f260cbd6a67bc851591e1fefd84b09c860f23d26c7ebabdf195b991f642"
+    }
   },
-  "catalog.json": {
-   "bytes": 81285,
-   "sha256": "930829fa10da7e7cd98d6af3e2a33490e9a99c287d50efcaef2c6f4d957f2281"
+  "announcement": {
+    "id": "2026-11-21-1",
+    "text": "Trove Toolbox 4.4.1 is out. Restart Chrome to update. The next Balloons cities will be available almost instantly."
+  },
+  "catalogVersion": 1,
+  "extended": {
+    "amsterdam": {
+      "name": "Amsterdam",
+      "city": "AMSTERDAM",
+      "file": "extended/amsterdam.json",
+      "count": 262,
+      "bytes": 36044,
+      "sha256": "fbf953132fea34373ba456ee88617ba7f86fdc5c069845aa794c6ca6e818d82a"
+    },
+    "arlington": {
+      "name": "Arlington",
+      "city": "ARLINGTON",
+      "file": "extended/arlington.json",
+      "count": 305,
+      "bytes": 37598,
+      "sha256": "971360f16d90536de83499313c273d835b64196af8625fb2fa630c570714c7fd"
+    },
+    "bakersfield": {
+      "name": "Bakersfield",
+      "city": "BAKERSFIELD",
+      "file": "extended/bakersfield.json",
+      "count": 301,
+      "bytes": 38991,
+      "sha256": "b8441c5d56596ea3eb1b121d95994264f358c5623d2301e7179c38f7acec0658"
+    },
+    "berlin": {
+      "name": "Berlin",
+      "city": "BERLIN",
+      "file": "extended/berlin.json",
+      "count": 284,
+      "bytes": 36678,
+      "sha256": "89204c6d8e25e66b0f5cee1e287c7a366d71c7065663beb154b94df504f99888"
+    },
+    "bermuda": {
+      "name": "Bermuda",
+      "city": "BERMUDA",
+      "file": "extended/bermuda.json",
+      "count": 276,
+      "bytes": 39310,
+      "sha256": "5bf975198349798a5344384397faba4d440dc01723cf55f6a17b1613a797ab45"
+    },
+    "birmingham": {
+      "name": "Birmingham",
+      "city": "BIRMINGHAM",
+      "file": "extended/birmingham.json",
+      "count": 146,
+      "bytes": 19537,
+      "sha256": "387c66d9d7609e8d06c3a89c707e714bc1899fdbe96e93676f57f63097de4c73"
+    },
+    "bronx": {
+      "name": "Bronx",
+      "city": "BRONX",
+      "file": "extended/bronx.json",
+      "count": 302,
+      "bytes": 38022,
+      "sha256": "ebfe2910b5e6458769743f75b1c6b2523fbbcb1efd654f976c9f36bee97e85cc"
+    },
+    "brooklyn": {
+      "name": "Brooklyn",
+      "city": "BROOKLYN",
+      "file": "extended/brooklyn.json",
+      "count": 295,
+      "bytes": 37041,
+      "sha256": "11f8339572ad85337e741190bb603e11bfa1592cdde22dde5829c295ef1c99b9"
+    },
+    "buenos-aires": {
+      "name": "Buenos Aires",
+      "city": "BUENOS AIRES",
+      "file": "extended/buenos-aires.json",
+      "count": 308,
+      "bytes": 41316,
+      "sha256": "5fed4fe6456f8a29f45e38f13ba2f50a74d0c9f1002b9a852e5ae1fa5b975356"
+    },
+    "cape-town": {
+      "name": "Cape Town",
+      "city": "CAPE TOWN",
+      "file": "extended/cape-town.json",
+      "count": 280,
+      "bytes": 35605,
+      "sha256": "68d5c0e79500cfa3ec9ea29974fd4241816156ad768238f1f7aea42238c36035"
+    },
+    "chicago": {
+      "name": "Chicago",
+      "city": "CHICAGO",
+      "file": "extended/chicago.json",
+      "count": 304,
+      "bytes": 38835,
+      "sha256": "6b94847fa01f19902dfa21f0d7f6877ad27045c368d4793a497ffdcc64ca41ad"
+    },
+    "cleveland": {
+      "name": "Cleveland",
+      "city": "CLEVELAND",
+      "file": "extended/cleveland.json",
+      "count": 256,
+      "bytes": 34516,
+      "sha256": "66de556d8592b41436ea1fc489de20ce5de6715298c3ecbb63e5aea1e5929857"
+    },
+    "cortez": {
+      "name": "Cortez",
+      "city": "CORTEZ",
+      "file": "extended/cortez.json",
+      "count": 175,
+      "bytes": 20610,
+      "sha256": "49b5bb9ad96fa54a928605605e0ff00cf2db6dbbfddbd44ef36064bd15a4f9b2"
+    },
+    "dallas": {
+      "name": "Dallas",
+      "city": "DALLAS",
+      "file": "extended/dallas.json",
+      "count": 308,
+      "bytes": 40125,
+      "sha256": "3ba5596f7e3509e1a7079053c462e5bcdd2e5e051099e656273198984c22dc7b"
+    },
+    "detroit": {
+      "name": "Detroit",
+      "city": "DETROIT",
+      "file": "extended/detroit.json",
+      "count": 311,
+      "bytes": 40164,
+      "sha256": "1d9cf571d59066a5f6ec3ca7ecce808c493a9bce8a9cfc8b92a2386e4ed855c5"
+    },
+    "florence": {
+      "name": "Florence",
+      "city": "FLORENCE",
+      "file": "extended/florence.json",
+      "count": 214,
+      "bytes": 29607,
+      "sha256": "49c68f3f37803ed52e24c3f69ace89e930ddd49abe4d6718792982fe3d4cd540"
+    },
+    "frederick": {
+      "name": "Frederick",
+      "city": "FREDERICK",
+      "file": "extended/frederick.json",
+      "count": 250,
+      "bytes": 33822,
+      "sha256": "adef4a7f0ede316d77dd09373e71aa42fc4d375b11b064cd495ea5bdbd2ad69f"
+    },
+    "fresno": {
+      "name": "Fresno",
+      "city": "FRESNO",
+      "file": "extended/fresno.json",
+      "count": 303,
+      "bytes": 38309,
+      "sha256": "6ce61adeceede2d3dcacb8d6a221d6074f3c9520c3ec19a578383cda82d6b774"
+    },
+    "hong-kong": {
+      "name": "Hong Kong",
+      "city": "HONG KONG",
+      "file": "extended/hong-kong.json",
+      "count": 250,
+      "bytes": 34171,
+      "sha256": "6237db16db8ad8e9ce4cd2fdb0fd609169a39e768ffd640e57619da20e8cb475"
+    },
+    "istanbul": {
+      "name": "Istanbul",
+      "city": "ISTANBUL",
+      "file": "extended/istanbul.json",
+      "count": 123,
+      "bytes": 17536,
+      "sha256": "731bc98d2f33fcf2e7a1ea5e98dae619d0ff895e388ed7e46d2d4abe33fcfe35"
+    },
+    "kansas-city": {
+      "name": "Kansas City",
+      "city": "KANSAS CITY",
+      "file": "extended/kansas-city.json",
+      "count": 301,
+      "bytes": 39864,
+      "sha256": "3eb46fdff90ef0c088abbbedd34a2d2c4d4c6060c0bc5ad8eed0a6838a6b13c3"
+    },
+    "las-vegas": {
+      "name": "Las Vegas",
+      "city": "LAS VEGAS",
+      "file": "extended/las-vegas.json",
+      "count": 276,
+      "bytes": 35283,
+      "sha256": "70fa064ebce82982a7791c722e3955159963053dd044f18b6f9ac77920c84179"
+    },
+    "london": {
+      "name": "London",
+      "city": "LONDON",
+      "file": "extended/london.json",
+      "count": 300,
+      "bytes": 37577,
+      "sha256": "cdc865c54aaa4b4ce2926601748d67467b942ea5607196b33329b0b81e0ca68b"
+    },
+    "los-angeles": {
+      "name": "Los Angeles",
+      "city": "LOS ANGELES",
+      "file": "extended/los-angeles.json",
+      "count": 471,
+      "bytes": 60361,
+      "sha256": "80f512dcb3f0aa6cf9d8e787676cd3093982e5688520e1be6ebcf84a1888cf86"
+    },
+    "lusail": {
+      "name": "Lusail",
+      "city": "LUSAIL",
+      "file": "extended/lusail.json",
+      "count": 3,
+      "bytes": 427,
+      "sha256": "e7543238e05d9bb6a61a504d8e7018ad8a684da6382c43d2cea51e6751f8bf9e"
+    },
+    "madrid": {
+      "name": "Madrid",
+      "city": "MADRID",
+      "file": "extended/madrid.json",
+      "count": 250,
+      "bytes": 34987,
+      "sha256": "1c001b523f6e30ec5b61613095688b783fe2f77fb8383aaed25056210d1076d7"
+    },
+    "manhattan": {
+      "name": "Manhattan",
+      "city": "MANHATTAN",
+      "file": "extended/manhattan.json",
+      "count": 295,
+      "bytes": 37835,
+      "sha256": "32b90ef868048909e3e4b948f79b26f429984ff534ce2990e55ac26ceabc08eb"
+    },
+    "miami-beach": {
+      "name": "Miami Beach",
+      "city": "MIAMI BEACH",
+      "file": "extended/miami-beach.json",
+      "count": 303,
+      "bytes": 39790,
+      "sha256": "b629441e230dbbeda3d510e8fb09898627ab6746d4f226293fa5d830d9133420"
+    },
+    "miami": {
+      "name": "Miami",
+      "city": "MIAMI",
+      "file": "extended/miami.json",
+      "count": 298,
+      "bytes": 38118,
+      "sha256": "4c4952eadebf7b4b260eb30e786d73c105c5549f00ed544f8a4d5df504f43ded"
+    },
+    "nashville": {
+      "name": "Nashville",
+      "city": "NASHVILLE",
+      "file": "extended/nashville.json",
+      "count": 297,
+      "bytes": 37928,
+      "sha256": "e64785a8558a95e7eefe1ca8d9f6bb4ac36f9f19b3eae985dd9e0d832d4e427a"
+    },
+    "new-orleans": {
+      "name": "New Orleans",
+      "city": "NEW ORLEANS",
+      "file": "extended/new-orleans.json",
+      "count": 305,
+      "bytes": 40068,
+      "sha256": "cbb102cb9e6a663d912e83cef02f9bb75fbfa21f8005af9a8d9be01482e245e1"
+    },
+    "oakland": {
+      "name": "Oakland",
+      "city": "OAKLAND",
+      "file": "extended/oakland.json",
+      "count": 312,
+      "bytes": 40051,
+      "sha256": "4b64dbdf3f263a149792155ec95e5a9c2f3ee36b53114fbff9188b33bf69c2bc"
+    },
+    "omaha": {
+      "name": "Omaha",
+      "city": "OMAHA",
+      "file": "extended/omaha.json",
+      "count": 214,
+      "bytes": 26108,
+      "sha256": "5b05d6d8ce68d2eae32fba16e94de885d60e0c0db983b42f5932120b0d6a6ad6"
+    },
+    "paris": {
+      "name": "Paris",
+      "city": "PARIS",
+      "file": "extended/paris.json",
+      "count": 311,
+      "bytes": 40142,
+      "sha256": "f8ea33f683a8db4771f848f8a21ebb5856b6c2379373bfa931881e05e3c3f14b"
+    },
+    "park-city": {
+      "name": "Park City",
+      "city": "PARK CITY",
+      "file": "extended/park-city.json",
+      "count": 193,
+      "bytes": 25997,
+      "sha256": "1dc6ddca572ec0be3b6c7fe9616c0f4e71b6440c1c8bc5091fc2137116a3c433"
+    },
+    "porto": {
+      "name": "Porto",
+      "city": "PORTO",
+      "file": "extended/porto.json",
+      "count": 304,
+      "bytes": 40211,
+      "sha256": "426fb755ec318c3c24f9a81fae6ffde89fa7f98c8a2e4c6836f3b1e0d654bb92"
+    },
+    "queens": {
+      "name": "Queens",
+      "city": "QUEENS",
+      "file": "extended/queens.json",
+      "count": 294,
+      "bytes": 36643,
+      "sha256": "a2feebe7da7f7d76a1c2b3f4e0ae9217aeaa490cb36d8f67a42987342375ed8f"
+    },
+    "rio-de-janeiro": {
+      "name": "Rio de Janeiro",
+      "city": "RIO DE JANEIRO",
+      "file": "extended/rio-de-janeiro.json",
+      "count": 301,
+      "bytes": 43759,
+      "sha256": "e974114ee2c90d0ad0937040095d29ea9bc8003973b59fc9025b1838a49f2fd5"
+    },
+    "rome": {
+      "name": "Rome",
+      "city": "ROME",
+      "file": "extended/rome.json",
+      "count": 250,
+      "bytes": 30609,
+      "sha256": "50b30ab46a0e869e6f251b710fd98d7b8f67af9cef86660e400f7b8515b0c447"
+    },
+    "rutherford": {
+      "name": "Rutherford",
+      "city": "RUTHERFORD",
+      "file": "extended/rutherford.json",
+      "count": 66,
+      "bytes": 8841,
+      "sha256": "6620fd31a0034c6867171e10a8ddcf560dc0f4b22bb95e25f3a034823b48e81d"
+    },
+    "san-francisco": {
+      "name": "San Francisco",
+      "city": "SAN FRANCISCO",
+      "file": "extended/san-francisco.json",
+      "count": 309,
+      "bytes": 41182,
+      "sha256": "8597342384970af49d48fef41f1132cc0c35904d854b8cd15c0fecc61fe9a094"
+    },
+    "santa-clara": {
+      "name": "Santa Clara",
+      "city": "SANTA CLARA",
+      "file": "extended/santa-clara.json",
+      "count": 304,
+      "bytes": 40187,
+      "sha256": "4a1e7f0f1f558b55420e2ee818ef639078fb7e0aec053923595c2dc55ac5c848"
+    },
+    "seattle": {
+      "name": "Seattle",
+      "city": "SEATTLE",
+      "file": "extended/seattle.json",
+      "count": 250,
+      "bytes": 31131,
+      "sha256": "25500c32448af57f284f0e052ff00a6b7b50b9ec6175fe62a26e1cab837df7dd"
+    },
+    "singapore": {
+      "name": "Singapore",
+      "city": "SINGAPORE",
+      "file": "extended/singapore.json",
+      "count": 250,
+      "bytes": 31136,
+      "sha256": "a67a898770aee78e93f19d27063d177a9823ea786f5d2ae93270f0f8ef87f226"
+    },
+    "slough": {
+      "name": "Slough",
+      "city": "SLOUGH",
+      "file": "extended/slough.json",
+      "count": 104,
+      "bytes": 13577,
+      "sha256": "7051d6534dd2c5bf93e869329ee477423457b959ca5b0b63616221d6b9948fa2"
+    },
+    "south-lake-tahoe": {
+      "name": "South Lake Tahoe",
+      "city": "SOUTH LAKE TAHOE",
+      "file": "extended/south-lake-tahoe.json",
+      "count": 222,
+      "bytes": 31148,
+      "sha256": "781a74beebc38086db9c3f9b9fbc14217c28440e9252c594b8f2ddd55733a5f9"
+    },
+    "staten-island": {
+      "name": "Staten Island",
+      "city": "STATEN ISLAND",
+      "file": "extended/staten-island.json",
+      "count": 253,
+      "bytes": 34257,
+      "sha256": "12db2e8f2f6155a97ebf1bb26a4a00969dc8bb3182c0c1f0c7d9b8b839969b1e"
+    },
+    "stockton": {
+      "name": "Stockton",
+      "city": "STOCKTON",
+      "file": "extended/stockton.json",
+      "count": 302,
+      "bytes": 38228,
+      "sha256": "a248d938f45d589863176cd0436a54afc413314fc10c15e29b20b4d8994dccbf"
+    },
+    "sydney": {
+      "name": "Sydney",
+      "city": "SYDNEY",
+      "file": "extended/sydney.json",
+      "count": 305,
+      "bytes": 41115,
+      "sha256": "d86d3a8dba0158d635d13b9194fa33485b0c175a5a72a2fad3f2666da4f3bdbf"
+    },
+    "takasaki": {
+      "name": "Takasaki",
+      "city": "TAKASAKI",
+      "file": "extended/takasaki.json",
+      "count": 81,
+      "bytes": 10661,
+      "sha256": "8d985a3fdd37aaa25a85f53726e1e2e218ae41734b09d5aae3671ec278894de4"
+    },
+    "tokyo": {
+      "name": "Tokyo",
+      "city": "TOKYO",
+      "file": "extended/tokyo.json",
+      "count": 313,
+      "bytes": 44333,
+      "sha256": "8340057990ed73dc5bb9f6247f3119deaf125fd462c765649bd0f8b530fd6fdc"
+    },
+    "trenton": {
+      "name": "Trenton",
+      "city": "TRENTON",
+      "file": "extended/trenton.json",
+      "count": 193,
+      "bytes": 24942,
+      "sha256": "8aac93acfb0172377fbd2516c49dd1c1792313a2af30e4adf62ea6b7ea230cb2"
+    },
+    "vancouver": {
+      "name": "Vancouver",
+      "city": "VANCOUVER",
+      "file": "extended/vancouver.json",
+      "count": 250,
+      "bytes": 31470,
+      "sha256": "7497d082bf1b030f6989722004805cbad24c13cec2fbe836492c7b9e9c8c015f"
+    },
+    "washington": {
+      "name": "Washington",
+      "city": "WASHINGTON",
+      "file": "extended/washington.json",
+      "count": 290,
+      "bytes": 38172,
+      "sha256": "faf2cbb0dc3d7a97e3c4f4e48db7a68730b26c9d32a4ac7fa3f91a4aee4f9ac1"
+    }
   }
- },
- "notice": "Community data for the Smart Address Clipboard extension.",
- "balloons": {
-  "file": "balloons.json",
-  "bytes": 1241,
-  "sha256": "55429b115c3a4e429a29114f08e6a23df26113bd928b15d1fe7b006a3da7feae"
- },
- "announcement": {
-  "id": "2026-11-21-1",
-  "text": "Trove Toolbox 4.4.1 is out. Restart Chrome to update. The next Balloons cities will be available almost instantly."
- },
- "catalogVersion": 1,
- "extended": {
-  "amsterdam": {
-   "name": "Amsterdam",
-   "city": "AMSTERDAM",
-   "file": "extended/amsterdam.json",
-   "count": 262,
-   "bytes": 36044,
-   "sha256": "fbf953132fea34373ba456ee88617ba7f86fdc5c069845aa794c6ca6e818d82a"
-  },
-  "arlington": {
-   "name": "Arlington",
-   "city": "ARLINGTON",
-   "file": "extended/arlington.json",
-   "count": 305,
-   "bytes": 37598,
-   "sha256": "971360f16d90536de83499313c273d835b64196af8625fb2fa630c570714c7fd"
-  },
-  "bakersfield": {
-   "name": "Bakersfield",
-   "city": "BAKERSFIELD",
-   "file": "extended/bakersfield.json",
-   "count": 301,
-   "bytes": 38991,
-   "sha256": "b8441c5d56596ea3eb1b121d95994264f358c5623d2301e7179c38f7acec0658"
-  },
-  "berlin": {
-   "name": "Berlin",
-   "city": "BERLIN",
-   "file": "extended/berlin.json",
-   "count": 284,
-   "bytes": 36678,
-   "sha256": "89204c6d8e25e66b0f5cee1e287c7a366d71c7065663beb154b94df504f99888"
-  },
-  "bermuda": {
-   "name": "Bermuda",
-   "city": "BERMUDA",
-   "file": "extended/bermuda.json",
-   "count": 276,
-   "bytes": 39310,
-   "sha256": "5bf975198349798a5344384397faba4d440dc01723cf55f6a17b1613a797ab45"
-  },
-  "birmingham": {
-   "name": "Birmingham",
-   "city": "BIRMINGHAM",
-   "file": "extended/birmingham.json",
-   "count": 146,
-   "bytes": 19537,
-   "sha256": "387c66d9d7609e8d06c3a89c707e714bc1899fdbe96e93676f57f63097de4c73"
-  },
-  "bronx": {
-   "name": "Bronx",
-   "city": "BRONX",
-   "file": "extended/bronx.json",
-   "count": 302,
-   "bytes": 38022,
-   "sha256": "ebfe2910b5e6458769743f75b1c6b2523fbbcb1efd654f976c9f36bee97e85cc"
-  },
-  "brooklyn": {
-   "name": "Brooklyn",
-   "city": "BROOKLYN",
-   "file": "extended/brooklyn.json",
-   "count": 295,
-   "bytes": 37041,
-   "sha256": "11f8339572ad85337e741190bb603e11bfa1592cdde22dde5829c295ef1c99b9"
-  },
-  "buenos-aires": {
-   "name": "Buenos Aires",
-   "city": "BUENOS AIRES",
-   "file": "extended/buenos-aires.json",
-   "count": 308,
-   "bytes": 41316,
-   "sha256": "5fed4fe6456f8a29f45e38f13ba2f50a74d0c9f1002b9a852e5ae1fa5b975356"
-  },
-  "cape-town": {
-   "name": "Cape Town",
-   "city": "CAPE TOWN",
-   "file": "extended/cape-town.json",
-   "count": 280,
-   "bytes": 35605,
-   "sha256": "68d5c0e79500cfa3ec9ea29974fd4241816156ad768238f1f7aea42238c36035"
-  },
-  "chicago": {
-   "name": "Chicago",
-   "city": "CHICAGO",
-   "file": "extended/chicago.json",
-   "count": 304,
-   "bytes": 38835,
-   "sha256": "6b94847fa01f19902dfa21f0d7f6877ad27045c368d4793a497ffdcc64ca41ad"
-  },
-  "cleveland": {
-   "name": "Cleveland",
-   "city": "CLEVELAND",
-   "file": "extended/cleveland.json",
-   "count": 256,
-   "bytes": 34516,
-   "sha256": "66de556d8592b41436ea1fc489de20ce5de6715298c3ecbb63e5aea1e5929857"
-  },
-  "cortez": {
-   "name": "Cortez",
-   "city": "CORTEZ",
-   "file": "extended/cortez.json",
-   "count": 175,
-   "bytes": 20610,
-   "sha256": "49b5bb9ad96fa54a928605605e0ff00cf2db6dbbfddbd44ef36064bd15a4f9b2"
-  },
-  "dallas": {
-   "name": "Dallas",
-   "city": "DALLAS",
-   "file": "extended/dallas.json",
-   "count": 308,
-   "bytes": 40125,
-   "sha256": "3ba5596f7e3509e1a7079053c462e5bcdd2e5e051099e656273198984c22dc7b"
-  },
-  "detroit": {
-   "name": "Detroit",
-   "city": "DETROIT",
-   "file": "extended/detroit.json",
-   "count": 311,
-   "bytes": 40164,
-   "sha256": "1d9cf571d59066a5f6ec3ca7ecce808c493a9bce8a9cfc8b92a2386e4ed855c5"
-  },
-  "florence": {
-   "name": "Florence",
-   "city": "FLORENCE",
-   "file": "extended/florence.json",
-   "count": 214,
-   "bytes": 29607,
-   "sha256": "49c68f3f37803ed52e24c3f69ace89e930ddd49abe4d6718792982fe3d4cd540"
-  },
-  "frederick": {
-   "name": "Frederick",
-   "city": "FREDERICK",
-   "file": "extended/frederick.json",
-   "count": 250,
-   "bytes": 33822,
-   "sha256": "adef4a7f0ede316d77dd09373e71aa42fc4d375b11b064cd495ea5bdbd2ad69f"
-  },
-  "fresno": {
-   "name": "Fresno",
-   "city": "FRESNO",
-   "file": "extended/fresno.json",
-   "count": 303,
-   "bytes": 38309,
-   "sha256": "6ce61adeceede2d3dcacb8d6a221d6074f3c9520c3ec19a578383cda82d6b774"
-  },
-  "hong-kong": {
-   "name": "Hong Kong",
-   "city": "HONG KONG",
-   "file": "extended/hong-kong.json",
-   "count": 250,
-   "bytes": 34171,
-   "sha256": "6237db16db8ad8e9ce4cd2fdb0fd609169a39e768ffd640e57619da20e8cb475"
-  },
-  "istanbul": {
-   "name": "Istanbul",
-   "city": "ISTANBUL",
-   "file": "extended/istanbul.json",
-   "count": 123,
-   "bytes": 17536,
-   "sha256": "731bc98d2f33fcf2e7a1ea5e98dae619d0ff895e388ed7e46d2d4abe33fcfe35"
-  },
-  "kansas-city": {
-   "name": "Kansas City",
-   "city": "KANSAS CITY",
-   "file": "extended/kansas-city.json",
-   "count": 301,
-   "bytes": 39864,
-   "sha256": "3eb46fdff90ef0c088abbbedd34a2d2c4d4c6060c0bc5ad8eed0a6838a6b13c3"
-  },
-  "las-vegas": {
-   "name": "Las Vegas",
-   "city": "LAS VEGAS",
-   "file": "extended/las-vegas.json",
-   "count": 276,
-   "bytes": 35283,
-   "sha256": "70fa064ebce82982a7791c722e3955159963053dd044f18b6f9ac77920c84179"
-  },
-  "london": {
-   "name": "London",
-   "city": "LONDON",
-   "file": "extended/london.json",
-   "count": 300,
-   "bytes": 37577,
-   "sha256": "cdc865c54aaa4b4ce2926601748d67467b942ea5607196b33329b0b81e0ca68b"
-  },
-  "los-angeles": {
-   "name": "Los Angeles",
-   "city": "LOS ANGELES",
-   "file": "extended/los-angeles.json",
-   "count": 471,
-   "bytes": 60361,
-   "sha256": "80f512dcb3f0aa6cf9d8e787676cd3093982e5688520e1be6ebcf84a1888cf86"
-  },
-  "lusail": {
-   "name": "Lusail",
-   "city": "LUSAIL",
-   "file": "extended/lusail.json",
-   "count": 3,
-   "bytes": 427,
-   "sha256": "e7543238e05d9bb6a61a504d8e7018ad8a684da6382c43d2cea51e6751f8bf9e"
-  },
-  "madrid": {
-   "name": "Madrid",
-   "city": "MADRID",
-   "file": "extended/madrid.json",
-   "count": 250,
-   "bytes": 34987,
-   "sha256": "1c001b523f6e30ec5b61613095688b783fe2f77fb8383aaed25056210d1076d7"
-  },
-  "manhattan": {
-   "name": "Manhattan",
-   "city": "MANHATTAN",
-   "file": "extended/manhattan.json",
-   "count": 295,
-   "bytes": 37835,
-   "sha256": "32b90ef868048909e3e4b948f79b26f429984ff534ce2990e55ac26ceabc08eb"
-  },
-  "miami-beach": {
-   "name": "Miami Beach",
-   "city": "MIAMI BEACH",
-   "file": "extended/miami-beach.json",
-   "count": 303,
-   "bytes": 39790,
-   "sha256": "b629441e230dbbeda3d510e8fb09898627ab6746d4f226293fa5d830d9133420"
-  },
-  "miami": {
-   "name": "Miami",
-   "city": "MIAMI",
-   "file": "extended/miami.json",
-   "count": 298,
-   "bytes": 38118,
-   "sha256": "4c4952eadebf7b4b260eb30e786d73c105c5549f00ed544f8a4d5df504f43ded"
-  },
-  "nashville": {
-   "name": "Nashville",
-   "city": "NASHVILLE",
-   "file": "extended/nashville.json",
-   "count": 297,
-   "bytes": 37928,
-   "sha256": "e64785a8558a95e7eefe1ca8d9f6bb4ac36f9f19b3eae985dd9e0d832d4e427a"
-  },
-  "new-orleans": {
-   "name": "New Orleans",
-   "city": "NEW ORLEANS",
-   "file": "extended/new-orleans.json",
-   "count": 305,
-   "bytes": 40068,
-   "sha256": "cbb102cb9e6a663d912e83cef02f9bb75fbfa21f8005af9a8d9be01482e245e1"
-  },
-  "oakland": {
-   "name": "Oakland",
-   "city": "OAKLAND",
-   "file": "extended/oakland.json",
-   "count": 312,
-   "bytes": 40051,
-   "sha256": "4b64dbdf3f263a149792155ec95e5a9c2f3ee36b53114fbff9188b33bf69c2bc"
-  },
-  "omaha": {
-   "name": "Omaha",
-   "city": "OMAHA",
-   "file": "extended/omaha.json",
-   "count": 214,
-   "bytes": 26108,
-   "sha256": "5b05d6d8ce68d2eae32fba16e94de885d60e0c0db983b42f5932120b0d6a6ad6"
-  },
-  "paris": {
-   "name": "Paris",
-   "city": "PARIS",
-   "file": "extended/paris.json",
-   "count": 311,
-   "bytes": 40142,
-   "sha256": "f8ea33f683a8db4771f848f8a21ebb5856b6c2379373bfa931881e05e3c3f14b"
-  },
-  "park-city": {
-   "name": "Park City",
-   "city": "PARK CITY",
-   "file": "extended/park-city.json",
-   "count": 193,
-   "bytes": 25997,
-   "sha256": "1dc6ddca572ec0be3b6c7fe9616c0f4e71b6440c1c8bc5091fc2137116a3c433"
-  },
-  "porto": {
-   "name": "Porto",
-   "city": "PORTO",
-   "file": "extended/porto.json",
-   "count": 304,
-   "bytes": 40211,
-   "sha256": "426fb755ec318c3c24f9a81fae6ffde89fa7f98c8a2e4c6836f3b1e0d654bb92"
-  },
-  "queens": {
-   "name": "Queens",
-   "city": "QUEENS",
-   "file": "extended/queens.json",
-   "count": 294,
-   "bytes": 36643,
-   "sha256": "a2feebe7da7f7d76a1c2b3f4e0ae9217aeaa490cb36d8f67a42987342375ed8f"
-  },
-  "rio-de-janeiro": {
-   "name": "Rio de Janeiro",
-   "city": "RIO DE JANEIRO",
-   "file": "extended/rio-de-janeiro.json",
-   "count": 301,
-   "bytes": 43759,
-   "sha256": "e974114ee2c90d0ad0937040095d29ea9bc8003973b59fc9025b1838a49f2fd5"
-  },
-  "rome": {
-   "name": "Rome",
-   "city": "ROME",
-   "file": "extended/rome.json",
-   "count": 250,
-   "bytes": 30609,
-   "sha256": "50b30ab46a0e869e6f251b710fd98d7b8f67af9cef86660e400f7b8515b0c447"
-  },
-  "rutherford": {
-   "name": "Rutherford",
-   "city": "RUTHERFORD",
-   "file": "extended/rutherford.json",
-   "count": 66,
-   "bytes": 8841,
-   "sha256": "6620fd31a0034c6867171e10a8ddcf560dc0f4b22bb95e25f3a034823b48e81d"
-  },
-  "san-francisco": {
-   "name": "San Francisco",
-   "city": "SAN FRANCISCO",
-   "file": "extended/san-francisco.json",
-   "count": 309,
-   "bytes": 41182,
-   "sha256": "8597342384970af49d48fef41f1132cc0c35904d854b8cd15c0fecc61fe9a094"
-  },
-  "santa-clara": {
-   "name": "Santa Clara",
-   "city": "SANTA CLARA",
-   "file": "extended/santa-clara.json",
-   "count": 304,
-   "bytes": 40187,
-   "sha256": "4a1e7f0f1f558b55420e2ee818ef639078fb7e0aec053923595c2dc55ac5c848"
-  },
-  "seattle": {
-   "name": "Seattle",
-   "city": "SEATTLE",
-   "file": "extended/seattle.json",
-   "count": 250,
-   "bytes": 31131,
-   "sha256": "25500c32448af57f284f0e052ff00a6b7b50b9ec6175fe62a26e1cab837df7dd"
-  },
-  "singapore": {
-   "name": "Singapore",
-   "city": "SINGAPORE",
-   "file": "extended/singapore.json",
-   "count": 250,
-   "bytes": 31136,
-   "sha256": "a67a898770aee78e93f19d27063d177a9823ea786f5d2ae93270f0f8ef87f226"
-  },
-  "slough": {
-   "name": "Slough",
-   "city": "SLOUGH",
-   "file": "extended/slough.json",
-   "count": 104,
-   "bytes": 13577,
-   "sha256": "7051d6534dd2c5bf93e869329ee477423457b959ca5b0b63616221d6b9948fa2"
-  },
-  "south-lake-tahoe": {
-   "name": "South Lake Tahoe",
-   "city": "SOUTH LAKE TAHOE",
-   "file": "extended/south-lake-tahoe.json",
-   "count": 222,
-   "bytes": 31148,
-   "sha256": "781a74beebc38086db9c3f9b9fbc14217c28440e9252c594b8f2ddd55733a5f9"
-  },
-  "staten-island": {
-   "name": "Staten Island",
-   "city": "STATEN ISLAND",
-   "file": "extended/staten-island.json",
-   "count": 253,
-   "bytes": 34257,
-   "sha256": "12db2e8f2f6155a97ebf1bb26a4a00969dc8bb3182c0c1f0c7d9b8b839969b1e"
-  },
-  "stockton": {
-   "name": "Stockton",
-   "city": "STOCKTON",
-   "file": "extended/stockton.json",
-   "count": 302,
-   "bytes": 38228,
-   "sha256": "a248d938f45d589863176cd0436a54afc413314fc10c15e29b20b4d8994dccbf"
-  },
-  "sydney": {
-   "name": "Sydney",
-   "city": "SYDNEY",
-   "file": "extended/sydney.json",
-   "count": 305,
-   "bytes": 41115,
-   "sha256": "d86d3a8dba0158d635d13b9194fa33485b0c175a5a72a2fad3f2666da4f3bdbf"
-  },
-  "takasaki": {
-   "name": "Takasaki",
-   "city": "TAKASAKI",
-   "file": "extended/takasaki.json",
-   "count": 81,
-   "bytes": 10661,
-   "sha256": "8d985a3fdd37aaa25a85f53726e1e2e218ae41734b09d5aae3671ec278894de4"
-  },
-  "tokyo": {
-   "name": "Tokyo",
-   "city": "TOKYO",
-   "file": "extended/tokyo.json",
-   "count": 313,
-   "bytes": 44333,
-   "sha256": "8340057990ed73dc5bb9f6247f3119deaf125fd462c765649bd0f8b530fd6fdc"
-  },
-  "trenton": {
-   "name": "Trenton",
-   "city": "TRENTON",
-   "file": "extended/trenton.json",
-   "count": 193,
-   "bytes": 24942,
-   "sha256": "8aac93acfb0172377fbd2516c49dd1c1792313a2af30e4adf62ea6b7ea230cb2"
-  },
-  "vancouver": {
-   "name": "Vancouver",
-   "city": "VANCOUVER",
-   "file": "extended/vancouver.json",
-   "count": 250,
-   "bytes": 31470,
-   "sha256": "7497d082bf1b030f6989722004805cbad24c13cec2fbe836492c7b9e9c8c015f"
-  },
-  "washington": {
-   "name": "Washington",
-   "city": "WASHINGTON",
-   "file": "extended/washington.json",
-   "count": 290,
-   "bytes": 38172,
-   "sha256": "faf2cbb0dc3d7a97e3c4f4e48db7a68730b26c9d32a4ac7fa3f91a4aee4f9ac1"
-  }
- }
 }
