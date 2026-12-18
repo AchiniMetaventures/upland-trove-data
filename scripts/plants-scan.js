@@ -6,7 +6,7 @@
 //   node scripts/plants-scan.js --selftest
 //
 // Output, one file per city: plants-top/<city-slug>.json
-//   { schema: 1, city, scannedAt, zones, properties, species: { "Pine Tree": [[propId, plants, lat, lng], ...top N] } }
+//   { schema: 1, city, scannedAt, zones, properties, species: { "Pine Tree": [[propId, plants, lat, lng], ...top N] }, addr: { propId: "street address" } }
 // A property is counted once per plant model on it. Nothing about owners is read or written.
 "use strict";
 
@@ -113,7 +113,18 @@ async function scanCity(city, o) {
     for (const r of second.results) if (r) { seen += r.total; for (const p of r.list) props.set(p.id, p); }
     if (second.failure) return { failure: second.failure };
   }
-  return { file: { schema: 1, city: city.name, scannedAt: new Date().toISOString(), zones: zonesRead, properties: seen, species: topOf(props, o.top) } };
+  const species = topOf(props, o.top);
+  // second pass: the street address of each property of the lists (one public property read each, shared by every species)
+  const ids = [...new Set([].concat(...Object.values(species)).map((e) => e[0]))];
+  const addr = {};
+  const third = await pool(ids, o.parallel, async (id) => {
+    const data = await get("/api/properties/" + id);
+    const prop = data && (data.property || data);
+    const a = String((prop && prop.full_address) || "").replace(/[<>]/g, "").trim().slice(0, 120);
+    if (a) addr[id] = a;
+  });
+  const file = { schema: 1, city: city.name, scannedAt: new Date().toISOString(), zones: zonesRead, properties: seen, species, addr };
+  return third.failure ? { file, failure: third.failure } : { file };
 }
 
 function selftest() {
@@ -159,11 +170,12 @@ async function main() {
   for (const city of cities) {
     const t0 = Date.now();
     const r = await scanCity(city, o);
-    if (r.failure) { stopped = city.name + ": " + r.failure.message; lines.push("STOP " + stopped); break; }
+    if (r.failure && !r.file) { stopped = city.name + ": " + r.failure.message; lines.push("STOP " + stopped); break; }
     const file = path.join(o.out, slug(city.name) + ".json");
     fs.writeFileSync(file + ".tmp", JSON.stringify(r.file) + "\n"); fs.renameSync(file + ".tmp", file);
     lines.push(city.name + ": " + r.file.zones + " zones, " + r.file.properties + " properties, " + Object.keys(r.file.species).length + " species, " + Math.round((Date.now() - t0) / 1000) + " s");
     console.log(lines[lines.length - 1]);
+    if (r.failure) { stopped = city.name + " (addresses): " + r.failure.message; break; }
   }
   console.log(lines.join("\n"));
   if (stopped) { console.error("Stopped at the first refusal: " + stopped); process.exitCode = 2; }
