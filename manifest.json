@@ -40,522 +40,522 @@
     "albuquerque": {
       "name": "Albuquerque",
       "file": "plants-top/albuquerque.json",
-      "scannedAt": "2026-12-18T09:12:26.217Z",
+      "scannedAt": "2026-12-18T09:33:41.364Z",
       "properties": 2,
-      "bytes": 112,
-      "sha256": "b7d1e1cf50b8ed75477b320861435de9e55f3ee37dd1b1c8ac634fba70535325"
+      "bytes": 122,
+      "sha256": "5b5b910827a28c430d5e0ba7d19db60874ae259336efd24b132094f3ab0ee6b7"
     },
     "amarillo": {
       "name": "Amarillo",
       "file": "plants-top/amarillo.json",
-      "scannedAt": "2026-12-18T09:12:26.685Z",
+      "scannedAt": "2026-12-18T09:33:41.712Z",
       "properties": 2,
-      "bytes": 108,
-      "sha256": "925245d96d4d2d974a233b278f5b1107667f2b1511b67992915e2d1bef6ef737"
+      "bytes": 118,
+      "sha256": "0cd71f4529179f11b66429ad82634cdb26b73e0358749fb5c4ff0bdfef63bb4a"
     },
     "amsterdam": {
       "name": "Amsterdam",
       "file": "plants-top/amsterdam.json",
-      "scannedAt": "2026-12-18T09:12:29.382Z",
+      "scannedAt": "2026-12-18T09:34:22.950Z",
       "properties": 22120,
-      "bytes": 15075,
-      "sha256": "c47391d85f287db13ef07c1b1f883c337cc85296c2b2a31bde1fa5ea767058fd"
+      "bytes": 19961,
+      "sha256": "a7cdbaf7bb2fe27ccac9edda0a87c1e2885e1ad7ef4b2cf15b45eae43bae5707"
     },
     "arlington": {
       "name": "Arlington",
       "file": "plants-top/arlington.json",
-      "scannedAt": "2026-12-18T09:12:36.444Z",
+      "scannedAt": "2026-12-18T09:34:54.494Z",
       "properties": 22861,
-      "bytes": 10806,
-      "sha256": "cdaff355477da2e632af57200868bf9e7975693a50af2fe61fa7c6376f659566"
+      "bytes": 13855,
+      "sha256": "eed19b8170e3ee24d4dea9ce1d003394d67f14a569a9f58924a35b66f2af4b2a"
     },
     "bakersfield": {
       "name": "Bakersfield",
       "file": "plants-top/bakersfield.json",
-      "scannedAt": "2026-12-18T09:12:51.971Z",
+      "scannedAt": "2026-12-18T09:35:36.853Z",
       "properties": 127256,
-      "bytes": 16802,
-      "sha256": "3eb0c02a47bdad0b6b78a878d1b38e2ee146ca3d3fcf8b185f72fa888d73068c"
+      "bytes": 19881,
+      "sha256": "2bb6423c473a9f168e9ebf87b4f32aaadc9e239ccf1bbed9c30f32bd25c1a205"
     },
     "berlin": {
       "name": "Berlin",
       "file": "plants-top/berlin.json",
-      "scannedAt": "2026-12-18T09:12:57.675Z",
+      "scannedAt": "2026-12-18T09:36:12.988Z",
       "properties": 19966,
-      "bytes": 14381,
-      "sha256": "2a969b0c7cd349ac74a83d804570c3a1bf61f4f832d3d988ea95d29808992460"
+      "bytes": 18433,
+      "sha256": "5f1f4a524e5f989b5d3e6c9564813cd98953754fc83cedf9973303ce27ec6887"
     },
     "bermuda": {
       "name": "Bermuda",
       "file": "plants-top/bermuda.json",
-      "scannedAt": "2026-12-18T09:13:03.145Z",
+      "scannedAt": "2026-12-18T09:36:48.862Z",
       "properties": 17120,
-      "bytes": 7812,
-      "sha256": "61f96e8d1c75cfb593327d24eee58fed66713d57dd4a0edd53a7c4e93a48509c"
+      "bytes": 13087,
+      "sha256": "d611275e64f6146b4d2fc1e1fa34ae226930f03e3c6d64a419e6facb6e4140a9"
     },
     "birmingham": {
       "name": "Birmingham",
       "file": "plants-top/birmingham.json",
-      "scannedAt": "2026-12-18T09:13:05.559Z",
+      "scannedAt": "2026-12-18T09:37:05.250Z",
       "properties": 23110,
-      "bytes": 4471,
-      "sha256": "0d4c10be189f8afc0dd07bb6222c62b1eb9ba933a437434d9e99dcfc48a78f4b"
+      "bytes": 6119,
+      "sha256": "ac0b05115c7ee53348be55cf42906f08dae76dd7aad6835a45980c60213a20ac"
     },
     "bronx": {
       "name": "Bronx",
       "file": "plants-top/bronx.json",
-      "scannedAt": "2026-12-18T09:13:16.735Z",
+      "scannedAt": "2026-12-18T09:37:48.565Z",
       "properties": 90901,
-      "bytes": 12069,
-      "sha256": "d217738bf03e27a15506436ca7e3ea731209d2bf58d4e0e253de74851291cf86"
+      "bytes": 15922,
+      "sha256": "bf90d12f525ce4b2d9b8da0af00202861082627021c0bf723dcb2d5180b9b46d"
     },
     "brooklyn": {
       "name": "Brooklyn",
       "file": "plants-top/brooklyn.json",
-      "scannedAt": "2026-12-18T09:13:39.457Z",
+      "scannedAt": "2026-12-18T09:38:54.903Z",
       "properties": 329284,
-      "bytes": 15937,
-      "sha256": "00f9875c474a35c3161430574672cb7c64e96c68210a3b80c9cc7029117a37d9"
+      "bytes": 20815,
+      "sha256": "9ddb7fb36d3b62210a343d5790aad15e6b5effb0f767aa5243011f16fef33fc5"
     },
     "buenos-aires": {
       "name": "Buenos Aires",
       "file": "plants-top/buenos-aires.json",
-      "scannedAt": "2026-12-18T09:13:48.460Z",
+      "scannedAt": "2026-12-18T09:39:39.552Z",
       "properties": 49259,
-      "bytes": 9605,
-      "sha256": "b14daf7a494f02dbdcd860f618011863e8688151f41314475c96e538ca8ba672"
+      "bytes": 13704,
+      "sha256": "38f98fc1b449ae97388f00989ccb7cc20032092ab07a8bfc779c0bf6ce885fac"
     },
     "cape-town": {
       "name": "Cape Town",
       "file": "plants-top/cape-town.json",
-      "scannedAt": "2026-12-18T09:13:58.969Z",
+      "scannedAt": "2026-12-18T09:40:49.398Z",
       "properties": 22538,
-      "bytes": 10969,
-      "sha256": "884a2245240dd55b21a1ebf881553b395c1a3a2678527c104c5a8eef71d211de"
+      "bytes": 16294,
+      "sha256": "99cd4b2434bb428c842602ffa43701b840202120abe464d07042991ff336257f"
     },
     "chicago": {
       "name": "Chicago",
       "file": "plants-top/chicago.json",
-      "scannedAt": "2026-12-18T09:14:43.435Z",
+      "scannedAt": "2026-12-18T09:42:13.076Z",
       "properties": 571822,
-      "bytes": 17144,
-      "sha256": "7b1422e7f464d6c55f0458e5560672b8fa47c67415862128ceae9e2b726937a8"
+      "bytes": 22210,
+      "sha256": "77b9c834fd16811199b764ccd2076699a94804c2efe47770eb11373eea8d88fc"
     },
     "cleveland": {
       "name": "Cleveland",
       "file": "plants-top/cleveland.json",
-      "scannedAt": "2026-12-18T09:14:54.046Z",
+      "scannedAt": "2026-12-18T09:42:42.316Z",
       "properties": 145025,
-      "bytes": 7050,
-      "sha256": "94ace09cfdaeb4402b2f85550e355f14c1e3b2ab87d0ce1ac3a71318b671da85"
+      "bytes": 9357,
+      "sha256": "97b3b5e2f4c48bb17fcc0d402bc6dd2ae3ad3c46231cf322de1431b12ab60c0a"
     },
     "cortez": {
       "name": "Cortez",
       "file": "plants-top/cortez.json",
-      "scannedAt": "2026-12-18T09:14:54.265Z",
+      "scannedAt": "2026-12-18T09:42:42.357Z",
       "properties": 2,
-      "bytes": 106,
-      "sha256": "7303171f7c6271cf677df85fdf92dc3465769571b81d62e3157bbb762e70e97d"
+      "bytes": 116,
+      "sha256": "a2cdf07f6f607d8922329604c940d7e224f44884a4474b6c5593f15e7bf4170c"
     },
     "dallas": {
       "name": "Dallas",
       "file": "plants-top/dallas.json",
-      "scannedAt": "2026-12-18T09:15:11.925Z",
+      "scannedAt": "2026-12-18T09:43:24.765Z",
       "properties": 35187,
-      "bytes": 12327,
-      "sha256": "87285738d8100192ecc6d1a9593029ef56f95cdcb683d026af16f620f81bc68a"
+      "bytes": 15615,
+      "sha256": "97f0a6c86240eec2fc139a8e44631fee363605cea326dd513056697511f448a7"
     },
     "detroit": {
       "name": "Detroit",
       "file": "plants-top/detroit.json",
-      "scannedAt": "2026-12-18T09:15:52.167Z",
+      "scannedAt": "2026-12-18T09:44:51.735Z",
       "properties": 392863,
-      "bytes": 16511,
-      "sha256": "30349e76c91349ca242189ffc44340693e46ab25d74b296bf07fffa678465380"
+      "bytes": 22444,
+      "sha256": "ed5f81d6df3055d06c57997b1047905ec221b27da24b1145d4d4f7db572026e2"
     },
     "florence": {
       "name": "Florence",
       "file": "plants-top/florence.json",
-      "scannedAt": "2026-12-18T09:16:00.419Z",
+      "scannedAt": "2026-12-18T09:45:46.292Z",
       "properties": 7995,
-      "bytes": 10274,
-      "sha256": "ab6190bcad816d0e34b8020226af2c574a59bed0b6cef9ed944efd613549c181"
+      "bytes": 16694,
+      "sha256": "0cbf6ddef00aba5da0b234afab92c6b1e8142c475d31ce81b56f0157772abaf6"
     },
     "frederick": {
       "name": "Frederick",
       "file": "plants-top/frederick.json",
-      "scannedAt": "2026-12-18T09:16:06.758Z",
+      "scannedAt": "2026-12-18T09:46:16.713Z",
       "properties": 26552,
-      "bytes": 6741,
-      "sha256": "36190b5ade5e216a8676b432e7dc65a360f8a437e68704de42b5b7e30fb8a3ed"
+      "bytes": 9649,
+      "sha256": "041e7481b0fb31457df68e12c7bb4b86f87629764ab0109e9490f1460d8194ee"
     },
     "fresno": {
       "name": "Fresno",
       "file": "plants-top/fresno.json",
-      "scannedAt": "2026-12-18T09:16:31.383Z",
+      "scannedAt": "2026-12-18T09:47:05.930Z",
       "properties": 187209,
-      "bytes": 9352,
-      "sha256": "2595b7b78d612fa4715e0dd2828a6e8742113a2bc95a60b4d996f550582078b9"
+      "bytes": 12471,
+      "sha256": "91873d66b1b0e3a040757866d3e186250647d753f430d672248dec57cf839997"
     },
     "hayward": {
       "name": "Hayward",
       "file": "plants-top/hayward.json",
-      "scannedAt": "2026-12-18T09:16:31.428Z",
+      "scannedAt": "2026-12-18T09:47:05.975Z",
       "properties": 10,
-      "bytes": 108,
-      "sha256": "30dc33a0091ca029d56d97b443362e9443da153092f24008716b64ce4d2e0e21"
+      "bytes": 118,
+      "sha256": "174fbd0f3bf2b841a9deb635cd7620a5015bff85bedea037bfddec4497426923"
     },
     "hong-kong": {
       "name": "Hong Kong",
       "file": "plants-top/hong-kong.json",
-      "scannedAt": "2026-12-18T09:16:38.095Z",
+      "scannedAt": "2026-12-18T09:47:40.491Z",
       "properties": 19438,
-      "bytes": 7941,
-      "sha256": "018a81789f7841ea1970b8f22e7a698d2f142a4df47951a5e5f593cb0a039ca9"
+      "bytes": 12021,
+      "sha256": "eb73fe5862cea0aac313cf06193f27a1a93bf6c28a12e130a19abe785977c099"
     },
     "istanbul": {
       "name": "Istanbul",
       "file": "plants-top/istanbul.json",
-      "scannedAt": "2026-12-18T09:16:42.915Z",
+      "scannedAt": "2026-12-18T09:48:10.992Z",
       "properties": 20823,
-      "bytes": 15761,
-      "sha256": "a90c2f0d8082d42a10a41a3193c5da25c94ce65024ea73c0648e60ebd4e05dc9"
+      "bytes": 19271,
+      "sha256": "db24a5326c870f3ce9c966c9c7b13af4123277f740c561c23662f7e9dbb4cf44"
     },
     "kansas-city": {
       "name": "Kansas City",
       "file": "plants-top/kansas-city.json",
-      "scannedAt": "2026-12-18T09:17:23.184Z",
+      "scannedAt": "2026-12-18T09:49:16.812Z",
       "properties": 202808,
-      "bytes": 17151,
-      "sha256": "3ee39950147ee28f530c1610725e2c4326d86c317573bcc8e6354714e16562eb"
+      "bytes": 20293,
+      "sha256": "e5b36f9810d37ad71a622ced8fcd4cd91b4109fb1ff4e9a507dd3ec0c9b23209"
     },
     "las-vegas": {
       "name": "Las Vegas",
       "file": "plants-top/las-vegas.json",
-      "scannedAt": "2026-12-18T09:17:55.278Z",
+      "scannedAt": "2026-12-18T09:50:32.960Z",
       "properties": 104487,
-      "bytes": 18689,
-      "sha256": "8a75e0a6769ae80d60b05761a5c435a068cd9188f70cb2ecc607894566673743"
+      "bytes": 24556,
+      "sha256": "2aa75b722cdcb8ca88fc6f300a9ab25aa868efdc698ce0ff4560ce39dbd90e43"
     },
     "little-rock": {
       "name": "Little Rock",
       "file": "plants-top/little-rock.json",
-      "scannedAt": "2026-12-18T09:17:56.157Z",
+      "scannedAt": "2026-12-18T09:50:33.306Z",
       "properties": 2,
-      "bytes": 111,
-      "sha256": "84078a0be70987c82b82a03da283b3db88a95954933961647b8d2e5ac67f7395"
+      "bytes": 121,
+      "sha256": "e4992c47caa678e206e9972aa466aa51466fd35064f45d7d18366bfb7e109e59"
     },
     "london": {
       "name": "London",
       "file": "plants-top/london.json",
-      "scannedAt": "2026-12-18T09:18:05.905Z",
+      "scannedAt": "2026-12-18T09:51:19.689Z",
       "properties": 62715,
-      "bytes": 15748,
-      "sha256": "f6671c2794a0092f1740eb59be2056f86993082b97e3835499ee7618eadc1a89"
+      "bytes": 20325,
+      "sha256": "50eb24a3dd499bf02658f200802e97a9fef3be3004f345ec74f342362c847ee1"
     },
     "los-angeles": {
       "name": "Los Angeles",
       "file": "plants-top/los-angeles.json",
-      "scannedAt": "2026-12-18T09:32:30.444Z",
+      "scannedAt": "2026-12-18T09:53:26.636Z",
       "properties": 668869,
       "bytes": 26909,
-      "sha256": "8e333a12707bf9710b92cd4f523c0467f80bf14fdad5634a697034a79ddc9199"
+      "sha256": "89dc771bd823aa833715066989ebc1409b839f13771a013c05818ce406973315"
     },
     "lusail": {
       "name": "Lusail",
       "file": "plants-top/lusail.json",
-      "scannedAt": "2026-12-18T09:19:30.146Z",
+      "scannedAt": "2026-12-18T09:53:38.473Z",
       "properties": 147,
-      "bytes": 271,
-      "sha256": "c83b71efe86470551e65824443330593007c5e489b0e818c909e6770d523ce4d"
+      "bytes": 312,
+      "sha256": "0bb845c638eb273a467ce7efc7b57af429b0fef6e6f06049f8c5f5d69c9a1a49"
     },
     "madrid": {
       "name": "Madrid",
       "file": "plants-top/madrid.json",
-      "scannedAt": "2026-12-18T09:19:34.250Z",
+      "scannedAt": "2026-12-18T09:54:09.119Z",
       "properties": 25143,
-      "bytes": 9734,
-      "sha256": "3e45c3ffafdedd2661b94dc3a921ac63aaac8a737baa2706170f989228a8c342"
+      "bytes": 14703,
+      "sha256": "3d5f905bb2ffb91250a6be79b0703b2cf7dcf8d321f2f916d1ddab053a433daa"
     },
     "manhattan": {
       "name": "Manhattan",
       "file": "plants-top/manhattan.json",
-      "scannedAt": "2026-12-18T09:19:40.773Z",
+      "scannedAt": "2026-12-18T09:54:49.815Z",
       "properties": 81635,
-      "bytes": 16774,
-      "sha256": "69583e8b07c372e4859550c772f3e4ce5a94622752e2d7a2a635c49e70aa59ba"
+      "bytes": 20713,
+      "sha256": "162d52c74c8aba2a7c863076b7f787a5e4d66131598d92cd3b4c522dceb7f83a"
     },
     "memphis": {
       "name": "Memphis",
       "file": "plants-top/memphis.json",
-      "scannedAt": "2026-12-18T09:19:48.334Z",
+      "scannedAt": "2026-12-18T09:54:57.376Z",
       "properties": 2,
-      "bytes": 108,
-      "sha256": "ac39709fe481c65989c130418f73b8ebe68d1003e25c49f1a8733dacdf4e6609"
+      "bytes": 118,
+      "sha256": "17afb00ff49ad93ce65fd0bc7b0af80cbf73c0da5a7f38ed3a7af58ee2488e22"
     },
     "miami-beach": {
       "name": "Miami Beach",
       "file": "plants-top/miami-beach.json",
-      "scannedAt": "2026-12-18T09:20:00.536Z",
+      "scannedAt": "2026-12-18T09:56:25.557Z",
       "properties": 8987,
-      "bytes": 15756,
-      "sha256": "9a7cf69d1e53fcea3766dda1ddc432577507b3c32325ba599065d35cf8ff7fb0"
+      "bytes": 19510,
+      "sha256": "fdcef5ee3b59e84825544949db49b12fa353655c715a6457eacb304c651a25a7"
     },
     "miami": {
       "name": "Miami",
       "file": "plants-top/miami.json",
-      "scannedAt": "2026-12-18T09:19:57.660Z",
+      "scannedAt": "2026-12-18T09:55:50.692Z",
       "properties": 55775,
-      "bytes": 16522,
-      "sha256": "34f60f1af8d32ded5dc28b3ff18909eac98672e983d3310a42b30241b24a1e57"
+      "bytes": 21797,
+      "sha256": "19ae1466a2fa46cadd7d3f9031b5068f82f70e361b111b17097c0f261013c216"
     },
     "monroe": {
       "name": "Monroe",
       "file": "plants-top/monroe.json",
-      "scannedAt": "2026-12-18T09:20:00.877Z",
+      "scannedAt": "2026-12-18T09:56:25.897Z",
       "properties": 2,
-      "bytes": 106,
-      "sha256": "06964bfccfc7655330cbd13edea7fca9282c719164ea9795723b69d577605f20"
+      "bytes": 116,
+      "sha256": "ad45b377373ea309a41b32cea013551cd09ae750a1646f3df90b008ebdbb2a9c"
     },
     "nashville": {
       "name": "Nashville",
       "file": "plants-top/nashville.json",
-      "scannedAt": "2026-12-18T09:20:49.219Z",
+      "scannedAt": "2026-12-18T09:57:53.901Z",
       "properties": 237435,
-      "bytes": 17289,
-      "sha256": "6a627b45908199bc21c489ff38ef067ca563f10ddccddd20dc14f04b1aa35e76"
+      "bytes": 22159,
+      "sha256": "e4ff87acee09320b1b594ceca6a8e9e64eab888bece67d1e4099d88d3d484f6e"
     },
     "new-orleans": {
       "name": "New Orleans",
       "file": "plants-top/new-orleans.json",
-      "scannedAt": "2026-12-18T09:21:44.870Z",
+      "scannedAt": "2026-12-18T09:59:26.850Z",
       "properties": 150820,
-      "bytes": 16632,
-      "sha256": "bcbe02d9eddc1f9d06ad7eadc10c782383e4a913b7fd6a4d6ba77f24c5c570bd"
+      "bytes": 21191,
+      "sha256": "154f03a277993c41b5c575be1bd486077bd480496499cc1d792048c4f9de12b7"
     },
     "oakland": {
       "name": "Oakland",
       "file": "plants-top/oakland.json",
-      "scannedAt": "2026-12-18T09:22:00.034Z",
+      "scannedAt": "2026-12-18T10:00:04.716Z",
       "properties": 141587,
-      "bytes": 7856,
-      "sha256": "d38bc9a5fdaa067eeaaa025ac4456bbd7835b9e125f23cd5c543f8f99adcf789"
+      "bytes": 10646,
+      "sha256": "202fcf93dc3702017e33343c6727020ed70dc571203aefd19dfe6b2b2e29b5c8"
     },
     "oklahoma": {
       "name": "Oklahoma",
       "file": "plants-top/oklahoma.json",
-      "scannedAt": "2026-12-18T09:22:03.095Z",
+      "scannedAt": "2026-12-18T10:00:08.042Z",
       "properties": 2,
-      "bytes": 109,
-      "sha256": "47ab770365ff588c08802913a8e0cdf1e45a7a69affcad718ff75a19b77a2bdf"
+      "bytes": 119,
+      "sha256": "ef95c7839975623ba1b2dc5fe04046dfe9c5c40fa3a73a97249a7fe4cea269a2"
     },
     "oliveira-do-douro": {
       "name": "Oliveira Do Douro",
       "file": "plants-top/oliveira-do-douro.json",
-      "scannedAt": "2026-12-18T09:22:03.160Z",
+      "scannedAt": "2026-12-18T10:00:08.119Z",
       "properties": 10,
-      "bytes": 118,
-      "sha256": "81000124385a1278a1b8ae4a99c0d3a93c7a0d10d433b7d0ccfedd00e8ca482f"
+      "bytes": 128,
+      "sha256": "e282fbc32d86d92f0661313212970a6287f1d6a7ffeb856dc91546e7aaf784dd"
     },
     "omaha": {
       "name": "Omaha",
       "file": "plants-top/omaha.json",
-      "scannedAt": "2026-12-18T09:22:11.615Z",
+      "scannedAt": "2026-12-18T10:00:58.011Z",
       "properties": 10183,
-      "bytes": 15926,
-      "sha256": "7fdf44b7ba3830449c23ae3e9f650b934de3a23c58e68dbeae8df60ba7553548"
+      "bytes": 20723,
+      "sha256": "2321b1705f353a4ba14dbadd4311b5b23d7e38cb833dbeca840f05e1cd05fb2a"
     },
     "paris": {
       "name": "Paris",
       "file": "plants-top/paris.json",
-      "scannedAt": "2026-12-18T09:22:22.659Z",
+      "scannedAt": "2026-12-18T10:01:46.377Z",
       "properties": 49993,
-      "bytes": 12594,
-      "sha256": "ff8e007426b69b3430415049d81611e961d41866cd93001f33a632da107d268d"
+      "bytes": 17632,
+      "sha256": "3b2c861bd9ae2f444cf3d0c9af5c18addb2457c370f9929c63297d937ac50d01"
     },
     "park-city": {
       "name": "Park City",
       "file": "plants-top/park-city.json",
-      "scannedAt": "2026-12-18T09:22:27.011Z",
+      "scannedAt": "2026-12-18T10:02:08.934Z",
       "properties": 4964,
-      "bytes": 8757,
-      "sha256": "37ffe5543f978e1fcf1be7a3b99398ca736489a89e9bd86bde0d6bd2d3f4c66f"
+      "bytes": 11005,
+      "sha256": "056fef5fd90b97919a5f665f362f93f910ec7a93344debe3b968eda0b925375b"
     },
     "porto": {
       "name": "Porto",
       "file": "plants-top/porto.json",
-      "scannedAt": "2026-12-18T09:22:33.308Z",
+      "scannedAt": "2026-12-18T10:02:40.730Z",
       "properties": 62777,
-      "bytes": 6866,
-      "sha256": "b768c06a64457c86d5d2729ef1f1bfadcbaea74f8e070491e3756e85d9d97afd"
+      "bytes": 10546,
+      "sha256": "9de004576bf94625ddb3b3e4b3c4e427f1fbfef51289c42f4cc5c1c42318fb0c"
     },
     "queens": {
       "name": "Queens",
       "file": "plants-top/queens.json",
-      "scannedAt": "2026-12-18T09:23:09.324Z",
+      "scannedAt": "2026-12-18T10:03:55.159Z",
       "properties": 373306,
-      "bytes": 19391,
-      "sha256": "ba72ca4af227e9c05a5ca89f2f7fd6107b1b70df10f40a5d8063e18063fa3e25"
+      "bytes": 24637,
+      "sha256": "ad5ce487a81b63b492b4391635595fead66e6894dd230158eb67c94f25db3230"
     },
     "rio-de-janeiro": {
       "name": "Rio de Janeiro",
       "file": "plants-top/rio-de-janeiro.json",
-      "scannedAt": "2026-12-18T09:23:29.295Z",
+      "scannedAt": "2026-12-18T10:05:00.769Z",
       "properties": 132706,
-      "bytes": 12581,
-      "sha256": "c58843353d11b444fffa25d3b3e53bc0555b8113b53aaca105c13f7af835b37d"
+      "bytes": 18944,
+      "sha256": "dc572941a9588c75c9b97ddb257f42195f64b2251092ffa0a8682efa9ea52d1a"
     },
     "rome": {
       "name": "Rome",
       "file": "plants-top/rome.json",
-      "scannedAt": "2026-12-18T09:23:33.962Z",
+      "scannedAt": "2026-12-18T10:05:47.952Z",
       "properties": 26251,
-      "bytes": 17266,
-      "sha256": "e9e19b75cd498fefcb15cd19c80ef2dc213113eaa1b9e0f3852d19ee9a284d67"
+      "bytes": 23025,
+      "sha256": "38574b3bd09597c4daad5f3711e52d043fb9d26123c044f661a06bcd27138a60"
     },
     "rutherford": {
       "name": "Rutherford",
       "file": "plants-top/rutherford.json",
-      "scannedAt": "2026-12-18T09:23:36.009Z",
+      "scannedAt": "2026-12-18T10:05:58.249Z",
       "properties": 6876,
-      "bytes": 3359,
-      "sha256": "70f740240225cec8f27b01ee42d8b619ad8a791a8067f7e6756da094776eb80e"
+      "bytes": 4272,
+      "sha256": "c1eb02249a05e17fb0d32961c299d9c566409ed5ee632b0b6b8bde38caf5ab55"
     },
     "saint-denis": {
       "name": "Saint-Denis",
       "file": "plants-top/saint-denis.json",
-      "scannedAt": "2026-12-18T09:23:39.178Z",
+      "scannedAt": "2026-12-18T10:06:25.125Z",
       "properties": 18137,
-      "bytes": 10558,
-      "sha256": "8f29a521fb5e1d172f7149de07f9e7378ae22dd14bf20b2d8df915093dca17e3"
+      "bytes": 13803,
+      "sha256": "2dbc0ced84b7387ab5276cae4b2ec315a88530faf886f17352d1f741a9a3334c"
     },
     "sakura": {
       "name": "Sakura",
       "file": "plants-top/sakura.json",
-      "scannedAt": "2026-12-18T09:23:39.223Z",
+      "scannedAt": "2026-12-18T10:06:25.170Z",
       "properties": 1,
-      "bytes": 106,
-      "sha256": "718ee413696b491d9994d14b72f708136f93971b318c790d47bc554fb9594e1e"
+      "bytes": 116,
+      "sha256": "fcb647107ff106fffdb42d83d0af4eeffa77c0301028c5885fb5e5818501f30c"
     },
     "san-francisco": {
       "name": "San Francisco",
       "file": "plants-top/san-francisco.json",
-      "scannedAt": "2026-12-18T09:23:54.693Z",
+      "scannedAt": "2026-12-18T10:07:24.618Z",
       "properties": 154157,
-      "bytes": 16886,
-      "sha256": "4bb38473e7c27c8d06b728dda7c6a9a6f851a87a9fbe0622afe4f6c486664d4c"
+      "bytes": 21606,
+      "sha256": "b0f665be66b2bce02f65ea6f516ba318204d233c3df159ef74e5aab6d6ab7629"
     },
     "santa-clara": {
       "name": "Santa Clara",
       "file": "plants-top/santa-clara.json",
-      "scannedAt": "2026-12-18T09:24:00.395Z",
+      "scannedAt": "2026-12-18T10:07:57.172Z",
       "properties": 25875,
-      "bytes": 9297,
-      "sha256": "20583f9c2ee19f4606d432d3a15b377a91e0479f3898dc0d0088a000e4616d0e"
+      "bytes": 12547,
+      "sha256": "0530533a9148c649edb869679ec8e6927b57bab023071a978570549e0f6a10a6"
     },
     "sao-paulo": {
       "name": "São Paulo",
       "file": "plants-top/sao-paulo.json",
-      "scannedAt": "2026-12-18T09:24:10.653Z",
+      "scannedAt": "2026-12-18T10:08:48.230Z",
       "properties": 82986,
-      "bytes": 14972,
-      "sha256": "d0c91a73dfcb26620ab955b604b55be1a16f45e6f5d5275e0ace673eeb696eec"
+      "bytes": 20880,
+      "sha256": "5829e37b779de937d52396ff8188b22bea285fcd98ff27212e8a4a078d372995"
     },
     "seattle": {
       "name": "Seattle",
       "file": "plants-top/seattle.json",
-      "scannedAt": "2026-12-18T09:24:13.776Z",
+      "scannedAt": "2026-12-18T10:09:16.879Z",
       "properties": 16641,
-      "bytes": 12700,
-      "sha256": "2fd4760b57f6801a1bb2ff82f19adb3b2ab20e1f66895d9948d8ee2ff78b8329"
+      "bytes": 15703,
+      "sha256": "ce54358bc98e48ffd451b518d4655855d95a2b985d735077c8d6179acb2c4b4d"
     },
     "singapore": {
       "name": "Singapore",
       "file": "plants-top/singapore.json",
-      "scannedAt": "2026-12-18T09:24:19.522Z",
+      "scannedAt": "2026-12-18T10:09:47.874Z",
       "properties": 20842,
-      "bytes": 11698,
-      "sha256": "10b2296e9abfffaedc05ed119c5e9ad351c8b6ec44e3d53f92163c0f3af8a4ca"
+      "bytes": 14632,
+      "sha256": "6ae634ae5e8271f2f3da3324865aa39dae9e85e12ba4b001207bf4ac8d67df93"
     },
     "slough": {
       "name": "Slough",
       "file": "plants-top/slough.json",
-      "scannedAt": "2026-12-18T09:24:21.726Z",
+      "scannedAt": "2026-12-18T10:10:00.434Z",
       "properties": 18669,
-      "bytes": 2533,
-      "sha256": "bb505fa1d0e15568d4f60b397b433ae0e42f69225ea26af8a14ae48cc35a8244"
+      "bytes": 3732,
+      "sha256": "3524aaa3213976da355fce59df653213f1ec53242ba20179491e767c7ab76814"
     },
     "south-lake-tahoe": {
       "name": "South Lake Tahoe",
       "file": "plants-top/south-lake-tahoe.json",
-      "scannedAt": "2026-12-18T09:24:24.712Z",
+      "scannedAt": "2026-12-18T10:10:28.090Z",
       "properties": 13352,
-      "bytes": 6476,
-      "sha256": "4b7b42c8005ab34f6056d421895d929097a372983f1bf47d354b5190c3c89702"
+      "bytes": 9335,
+      "sha256": "7c7045b5f331de5f4fed3423bfdab5332fe0fd47618f15d37b44107121ed2330"
     },
     "staten-island": {
       "name": "Staten Island",
       "file": "plants-top/staten-island.json",
-      "scannedAt": "2026-12-18T09:24:36.353Z",
+      "scannedAt": "2026-12-18T10:10:58.449Z",
       "properties": 115252,
-      "bytes": 5608,
-      "sha256": "a9cfee48532356bd7d2b41edd07f49df5fe34217205f85175a7c808d8c2306f6"
+      "bytes": 7780,
+      "sha256": "f564a565a78aa22a1c70a12cdfbb4a063f3452c8f8299a3f9cdaa6cb04159136"
     },
     "stockton": {
       "name": "Stockton",
       "file": "plants-top/stockton.json",
-      "scannedAt": "2026-12-18T09:24:49.621Z",
+      "scannedAt": "2026-12-18T10:11:37.925Z",
       "properties": 47728,
-      "bytes": 14245,
-      "sha256": "2e135428f2ec8edd53300a06111df2f636e2f33223ab2bad569b4c260fbe1a78"
+      "bytes": 17528,
+      "sha256": "6556037b0d37a42e86b4e668aed4632ddc2dca6e693f84fc33d9266af2f68edd"
     },
     "sydney": {
       "name": "Sydney",
       "file": "plants-top/sydney.json",
-      "scannedAt": "2026-12-18T09:24:53.056Z",
+      "scannedAt": "2026-12-18T10:12:12.533Z",
       "properties": 19802,
-      "bytes": 9953,
-      "sha256": "f4a5842b51fcea633743d7be6f0338dd698c540f18075f0e31f63f3a9cad0422"
+      "bytes": 14698,
+      "sha256": "8d3beacc24b6139ee98b71dc14784a7a9091034b6fdfcc2d856c0ae4cf4d6df4"
     },
     "takasaki": {
       "name": "Takasaki",
       "file": "plants-top/takasaki.json",
-      "scannedAt": "2026-12-18T09:24:58.211Z",
+      "scannedAt": "2026-12-18T10:12:54.658Z",
       "properties": 10014,
-      "bytes": 7532,
-      "sha256": "dffae8f2cf048d64b820bf32ff17c2cb2c81f134277dc809a13506e40495ade3"
+      "bytes": 12255,
+      "sha256": "126ca27b1ac4261e994bc727efa1cf9f64b482dfbe83301117bb0ef1ed798b22"
     },
     "tokyo": {
       "name": "Tokyo",
       "file": "plants-top/tokyo.json",
-      "scannedAt": "2026-12-18T09:25:05.594Z",
+      "scannedAt": "2026-12-18T10:13:37.179Z",
       "properties": 38324,
-      "bytes": 11624,
-      "sha256": "4b47fddae20c47a9bc4835124c201b22d16f7b0b61c9f0940660f432000c9ff6"
+      "bytes": 17955,
+      "sha256": "9dc81940c2151dcb6691a6a9408aa7b12bb2b717dccece2b787c056e479cb849"
     },
     "trenton": {
       "name": "Trenton",
       "file": "plants-top/trenton.json",
-      "scannedAt": "2026-12-18T09:25:11.150Z",
+      "scannedAt": "2026-12-18T10:13:59.074Z",
       "properties": 20528,
-      "bytes": 6474,
-      "sha256": "c54d7f8c7a93b5e2ce1067a948e79f0dcf8cff494b12709758200d34dba07dca"
+      "bytes": 8389,
+      "sha256": "e01303cd4cd3a8280460b95b423a1d44fab75bb67419c9b29661128ce6c4f09f"
     },
     "vancouver": {
       "name": "Vancouver",
       "file": "plants-top/vancouver.json",
-      "scannedAt": "2026-12-18T09:25:13.875Z",
+      "scannedAt": "2026-12-18T10:14:27.822Z",
       "properties": 20468,
-      "bytes": 14659,
-      "sha256": "d989284a096ead4316a6cfabda86738569c4ed2922907f438f49aea8405a0f6c"
+      "bytes": 17719,
+      "sha256": "b83b37451f10f529da108c35dea9c30b0712cea8255e4fafce2fab80e4b17e8c"
     },
     "washington": {
       "name": "Washington",
       "file": "plants-top/washington.json",
-      "scannedAt": "2026-12-18T09:25:18.732Z",
+      "scannedAt": "2026-12-18T10:15:07.487Z",
       "properties": 28424,
-      "bytes": 16647,
-      "sha256": "956a3b7945a2dbbab409101b4a14a1c8d232a171b300ae44895404009577386e"
+      "bytes": 20949,
+      "sha256": "2938c2b1e69de8381542e6b9178b60ca4f52cba09f118ecd5e3ad51e029670df"
     }
   },
   "announcement": {
