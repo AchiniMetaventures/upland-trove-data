@@ -1,0 +1,54 @@
+name: Plants scan
+
+# Finds, for each city, the properties with the most plants of each species (top 10 per species) and publishes plants-top/<city>.json.
+# - Nothing starts by itself. Run it by hand: Actions > Plants scan > Run workflow, or let Achini Upland Lab send the signal.
+# - Reads only the public map, at most 10 requests at a time, and stops at the first refusal (what was already read is kept).
+on:
+  workflow_dispatch:
+    inputs:
+      cities:
+        description: "City names, comma separated, or all. A big city (Los Angeles) is better alone."
+        required: true
+        default: "Slough"
+      top:
+        description: "Properties kept per species"
+        required: false
+        default: "10"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: plants-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Self test
+        run: node scripts/plants-scan.js --selftest
+
+      - name: Read the plants
+        env:
+          CITIES: ${{ inputs.cities }}
+          TOP: ${{ inputs.top }}
+        run: |
+          node scripts/plants-scan.js --cities "$CITIES" --top "${TOP:-10}" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish the lists
+        if: always()
+        run: |
+          if [ -z "$(git status --porcelain plants-top)" ]; then echo "nothing to publish"; exit 0; fi
+          git config user.name "Achini Metaventures"
+          git config user.email "noreply@users.noreply.github.com"
+          git add plants-top
+          git commit --quiet -m "Plants top lists"
+          git pull --rebase --quiet origin main
+          node scripts/plants-manifest.js plants-top
+          git add manifest.json
+          git commit --quiet -m "Manifest: plants top lists" || true
+          git push origin HEAD:main
