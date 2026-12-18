@@ -369,6 +369,7 @@
    "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Sugar & Spell Candy Shop",
    "Swiggly Soda Shop",
    "The Atomic Oven Bakery",
@@ -911,6 +912,7 @@
    "East Coast Modular Apartments: Bakery Edition",
    "Fresh Pick Fruit Stand",
    "Gingerbread Bakery",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Sugar & Spell Candy Shop",
    "The Atomic Oven Bakery",
    "The Harvest Oven"
@@ -927,6 +929,7 @@
    "East Coast Modular Apartments: Bakery Edition",
    "Fresh Pick Fruit Stand",
    "Gingerbread Bakery",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Sugar & Spell Candy Shop",
    "The Atomic Oven Bakery",
    "The Harvest Oven"
@@ -1024,6 +1027,7 @@
    "Bakery",
    "East Coast Modular Apartments: Bakery Edition",
    "Gingerbread Bakery",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Sugar & Spell Candy Shop",
    "The Atomic Oven Bakery",
    "The Harvest Oven"
@@ -1189,6 +1193,8 @@
   "name": "Brass Token",
   "category": "valuables",
   "foundInStructures": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Antique Store",
@@ -1295,6 +1301,8 @@
   "category": "valuables",
   "foundInStructures": [
    "African Crafts Market",
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Antique Store",
@@ -1663,6 +1671,8 @@
   "category": "valuables",
   "foundInStructures": [
    "African Crafts Market",
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Antique Store",
@@ -2054,6 +2064,7 @@
    "Fire Station",
    "Fire Station Headquarters",
    "Gingerbread Bakery",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Oil Change center",
    "Sugar & Spell Candy Shop",
    "Tandoor House",
@@ -2116,6 +2127,8 @@
   "name": "Coil Spring",
   "category": "utility",
   "foundInStructures": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Arcade",
@@ -2355,6 +2368,8 @@
    "compass-2"
   ],
   "craftBonusAt": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
@@ -2476,6 +2491,7 @@
    "Live Jams Stage",
    "Live Theater",
    "Madame Moon's Fortune Telling",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Mainstreet Modular Apartments: Arcade Edition",
    "Movie Theatre",
    "Neon Glide Roller Rink",
@@ -2520,6 +2536,7 @@
    "Glazed & Confused Donuts",
    "Hospital",
    "Ice cream Parlor",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "Regional Hospital",
    "Skyline Medical Center",
@@ -2769,6 +2786,8 @@
    "crown-jewel-2"
   ],
   "craftBonusAt": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Antique Store",
@@ -3019,6 +3038,8 @@
   "name": "Dollar Bill",
   "category": "valuables",
   "foundInStructures": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Auto Carwash",
@@ -3514,6 +3535,7 @@
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
    "Large Sports Bar",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Mainstreet Modular Apartments: Arcade Edition",
    "Neon Glide Roller Rink",
    "Pet Shop",
@@ -3593,6 +3615,7 @@
    "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Sugar & Spell Candy Shop",
    "Swiggly Soda Shop",
    "The Atomic Oven Bakery",
@@ -3719,6 +3742,7 @@
    "Kiosk - Hamburger",
    "Kiosk - Hot Dog",
    "Main Squeeze Lemonade",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "Mile’s Popcorn",
    "Moonbeam Diner",
@@ -4430,6 +4454,8 @@
   "category": "valuables",
   "foundInStructures": [
    "African Crafts Market",
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Art Gallery",
@@ -4678,6 +4704,8 @@
    "gold-ring-2"
   ],
   "craftBonusAt": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Barbershop",
@@ -4805,6 +4833,8 @@
   "category": "social",
   "foundInStructures": [
    "African Crafts Market",
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Antique Store",
@@ -4871,6 +4901,7 @@
    "Luxury Fashion Boutique",
    "Luxury Restaurant",
    "Main Squeeze Lemonade",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Main Street Modular Apartments: Fashion Boutique Store Edition",
    "Main Street Modular Apartments: Pizzeria Edition",
    "Main Street Modular Apartments: Shoe Store Edition",
@@ -5202,6 +5233,7 @@
    "Luxury Fashion Boutique",
    "Luxury Restaurant",
    "Madame Moon's Fortune Telling",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Main Street Modular Apartments: Fashion Boutique Store Edition",
    "Main Street Modular Apartments: Pier Pressure Fish Market",
    "Main Street Modular Apartments: Pizzeria Edition",
@@ -5516,6 +5548,8 @@
   ],
   "recipeIds": [],
   "craftBonusAt": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Antique Store",
@@ -5865,6 +5899,7 @@
    "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Sugar & Spell Candy Shop",
    "Swiggly Soda Shop",
    "The Atomic Oven Bakery",
@@ -6099,6 +6134,7 @@
    "Live Theater",
    "Local Brewery",
    "Madame Moon's Fortune Telling",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Mainstreet Modular Apartments: Pub Edition building",
    "Martial Arts Dojo",
    "Mini Golf",
@@ -6213,6 +6249,8 @@
   ],
   "craftBonusAt": [
    "African Crafts Market",
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Beach Feet Sandals",
@@ -6295,6 +6333,7 @@
    "Grimwood Apothecary",
    "Hospital",
    "Ice cream Parlor",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "Newspaper Stand",
    "Old Asylum",
@@ -6417,6 +6456,8 @@
   "name": "Incense Stick",
   "category": "care",
   "foundInStructures": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
@@ -6635,6 +6676,7 @@
    "Bakery",
    "East Coast Modular Apartments: Bakery Edition",
    "Gingerbread Bakery",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Sugar & Spell Candy Shop",
    "The Atomic Oven Bakery",
    "The Harvest Oven"
@@ -6903,6 +6945,8 @@
   ],
   "craftBonusAt": [
    "African Crafts Market",
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Asian Modular Apartments: Rattan Shop Edition",
@@ -7063,6 +7107,8 @@
   ],
   "craftBonusAt": [
    "African Crafts Market",
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Asian Modular Apartments: Rattan Shop Edition",
@@ -7486,6 +7532,8 @@
   "foundInPlants": [],
   "recipeIds": [],
   "craftBonusAt": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Bank",
@@ -7556,6 +7604,8 @@
    "lullaby-2"
   ],
   "craftBonusAt": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Asian Modular Apartments: Rattan Shop Edition",
@@ -8010,6 +8060,7 @@
    "Kiosk - Hot Dog",
    "Kiosk - Pizza",
    "Main Squeeze Lemonade",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "Mile’s Popcorn",
    "Moonbeam Diner",
@@ -8249,6 +8300,8 @@
    "multitool-2"
   ],
   "craftBonusAt": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Asian Modular Apartments: Hawker Centre Edition",
@@ -9209,6 +9262,7 @@
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
    "Large Office",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Mainstreet Modular Apartments: Arcade Edition",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "Massage Parlor",
@@ -10030,6 +10084,7 @@
    "East Coast Modular Apartments: Bakery Edition",
    "Fresh Pick Fruit Stand",
    "Gingerbread Bakery",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Sugar & Spell Candy Shop",
    "The Atomic Oven Bakery",
    "The Harvest Oven"
@@ -10372,6 +10427,7 @@
    "Kiosk - Hot Dog",
    "Kiosk - Sushi",
    "Main Squeeze Lemonade",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Main Street Modular Apartments: Pier Pressure Fish Market",
    "Massage Parlor",
    "Mile’s Popcorn",
@@ -10804,6 +10860,7 @@
    "Gingerbread Bakery",
    "Glazed & Confused Donuts",
    "Ice cream Parlor",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Mainstreet Modular Apartments: Arcade Edition",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "Neon Glide Roller Rink",
@@ -11015,6 +11072,8 @@
   "name": "Silver Coin",
   "category": "valuables",
   "foundInStructures": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Antique Store",
@@ -11810,6 +11869,8 @@
   "name": "Sunlight",
   "category": "care",
   "foundInStructures": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Asian Modular Apartments: Hawker Centre Edition",
@@ -12297,6 +12358,8 @@
   "category": "utility",
   "foundInStructures": [
    "African Crafts Market",
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Art Gallery",
@@ -12394,6 +12457,8 @@
   "category": "social",
   "foundInStructures": [
    "African Crafts Market",
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Antique Store",
@@ -12650,6 +12715,8 @@
   ],
   "craftBonusAt": [
    "African Crafts Market",
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Asian Modular Apartments: Rattan Shop Edition",
@@ -12847,6 +12914,8 @@
   "name": "Twine",
   "category": "utility",
   "foundInStructures": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Asian Modular Apartments: Rattan Shop Edition",
@@ -12879,6 +12948,7 @@
    "Library",
    "Logistics center: Nexus Point",
    "Logistics center: Zenith Terminal",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Main Street Modular Apartments: Texas Mercantile General Store",
    "Main Street Modular Apartments: Uppany & Co. Edition",
    "Mainstreet Modular Apartments: Bookstore Edition",
@@ -13291,6 +13361,7 @@
    "Kiosk - Pizza",
    "Local Brewery",
    "Main Squeeze Lemonade",
+   "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Main Street Modular Apartments: Pizzeria Edition",
    "Mainstreet Modular Apartments: Cafe Edition building",
    "Mainstreet Modular Apartments: Farmer Supply Editions",
@@ -13403,6 +13474,8 @@
   "name": "Wink",
   "category": "social",
   "foundInStructures": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Asian Modular Apartments: Hawker Centre Edition",
@@ -13509,6 +13582,8 @@
   "category": "resources",
   "foundInStructures": [
    "African Crafts Market",
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
    "Animal Shelter",
