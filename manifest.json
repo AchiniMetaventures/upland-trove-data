@@ -37,6 +37,14 @@
     "sha256": "55429b115c3a4e429a29114f08e6a23df26113bd928b15d1fe7b006a3da7feae"
   },
   "plantsTop": {
+    "los-angeles": {
+      "name": "Los Angeles",
+      "file": "plants-top/los-angeles.json",
+      "scannedAt": "2026-12-18T09:11:42.789Z",
+      "properties": 668869,
+      "bytes": 20203,
+      "sha256": "34281b99193f45a4a582fae1f1d8ae58b149c04c11f2f31aed2b4734d7d1989e"
+    },
     "slough": {
       "name": "Slough",
       "file": "plants-top/slough.json",
