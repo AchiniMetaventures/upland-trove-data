@@ -16,7 +16,7 @@
 
 const fs = require("fs");
 const path = require("path");
-const { spawnSync, execSync } = require("child_process");
+const { spawn, execSync } = require("child_process");
 
 const API = process.env.UPLAND_API || "https://api.prod.upland.me";
 const num = (name, def) => { const v = Number(process.env[name]); return Number.isFinite(v) && v > 0 ? v : def; };
@@ -30,6 +30,7 @@ const PROBE_GAP_MS = num("BALLOON_PROBE_GAP_MS", 400);         // between two lo
 const AFTER_ROTATION_MS = num("BALLOON_AFTER_ROTATION_MS", 30000);
 const RETRY_MS = num("BALLOON_RETRY_MS", 2 * MIN);
 const MEASURE_GIVE_UP_MS = num("BALLOON_MEASURE_GIVE_UP_MS", 75 * MIN); // no rotation seen this long: read the city again
+const PROGRESS_EVERY_MS = num("BALLOON_PROGRESS_EVERY_MS", 20000);   // progress of a full read published at most this often
 const RELAY_AFTER_MS = num("BALLOON_RELAY_AFTER_MS", 330 * MIN);
 const RELAY_MIN_WAIT_MS = num("BALLOON_RELAY_MIN_WAIT_MS", 3 * MIN); // hand over only before a wait at least this long
 const EMPTY_STOP = 2;
@@ -85,18 +86,41 @@ function stop(reason) {
 function liveList() { return readJson(file("balloons-live.json"), null); }
 function countOf(list) { return list && Array.isArray(list.cities) ? list.cities.reduce((n, c) => n + (Array.isArray(c.balloons) ? c.balloons.length : 0), 0) : 0; }
 
-/** One full read of the cities, published by balloons-scan.js. Returns { ok, count } (ok false: Upland refused or paused it). */
+/** One full read of the cities, published by balloons-scan.js. Returns { ok, count } (ok false: Upland refused or paused it).
+ * While it reads, its progress (zones, then property sheets) is kept in S.scan and published every PROGRESS_EVERY_MS,
+ * so the Lab can show "zone 32 of 57". */
 function fullRead(why) {
   const before = liveList();
   const minute = S.rotation ? Math.floor(S.rotation.sec / 60) : 11;
   const args = ["scripts/balloons-scan.js", "--data", o.data, "--boxes", "balloons.json", "--now", "--cities", S.cities.join(","), "--parallel", String(S.parallel || 10), "--minute", String(minute || 11),
     "--info", JSON.stringify({ why: String(why).slice(0, 60) })];
   if (S.ids && S.ids.length) args.push("--ids", S.ids.join(","));
-  const r = spawnSync(process.execPath, args, { stdio: "inherit", env: process.env });
-  const after = liveList();
-  const fresh = after && after.scannedAt && (!before || after.scannedAt !== before.scannedAt);
-  if (r.status !== 0 || !fresh) return { ok: false, count: 0 };
-  return { ok: true, count: countOf(after), complete: after.complete !== false };
+  S.scan = { why: String(why).slice(0, 60), startedAt: iso(), part: "zones", done: 0, total: 0, found: 0 };
+  saveStatus(true);
+  let lastPub = Date.now(), buf = "";
+  return new Promise((resolve) => {
+    const child = spawn(process.execPath, args, { stdio: ["ignore", "pipe", "inherit"], env: Object.assign({}, process.env, { BALLOON_PROGRESS: "1" }) });
+    child.stdout.on("data", (chunk) => {
+      buf += chunk.toString();
+      let i;
+      while ((i = buf.indexOf("\n")) >= 0) {
+        const line = buf.slice(0, i); buf = buf.slice(i + 1);
+        const m = /^progress (zones|sheets) (\d+)\/(\d+) (\d+)/.exec(line);
+        if (!m) { if (line.trim()) console.log(line); continue; }
+        Object.assign(S.scan, { part: m[1], done: +m[2], total: +m[3], found: +m[4] });
+        if (Date.now() - lastPub >= PROGRESS_EVERY_MS) { lastPub = Date.now(); saveStatus(true); }
+      }
+    });
+    child.on("close", (code) => {
+      if (buf.trim()) console.log(buf.trim());
+      S.scan = null;
+      const after = liveList();
+      const fresh = after && after.scannedAt && (!before || after.scannedAt !== before.scannedAt);
+      if (code !== 0 || !fresh) resolve({ ok: false, count: 0 });
+      else resolve({ ok: true, count: countOf(after), complete: after.complete !== false });
+    });
+    child.on("error", () => { S.scan = null; resolve({ ok: false, count: 0 }); });
+  });
 }
 /** Time until which Upland asked us to wait (balloons-scan.js wrote it after a refusal). */
 function pausedUntil() { const st = readJson(file("state.json"), {}); return Number(st.backoffUntil) || 0; }
@@ -150,7 +174,7 @@ async function relay() {
 }
 
 /* ---------- phases ---------- */
-function setNext(t, what) { S.nextAt = t ? iso(t) : null; S.nextWhat = what || ""; }
+function setNext(t, what) { S.nextAt = t ? iso(t) : null; S.nextWhat = what || ""; S.nextFrom = t ? iso() : null; }   // nextFrom: start of the wait, for the bar of the Lab
 const tooLate = () => Date.now() >= Date.parse(S.endAt);
 
 async function afterRefusal() {
@@ -171,7 +195,7 @@ async function phaseSearch() {
     saveStatus(true);
     if (!(await waitUntil(due))) return;
     S.scans = (S.scans || 0) + 1;
-    const r = fullRead("search");
+    const r = await fullRead("search");
     if (!r.ok) { if (!(await afterRefusal())) return; continue; }
     S.lastScanAt = iso(); S.lastCount = r.count;
     if (r.count > 0) {
@@ -187,7 +211,7 @@ async function phaseSearch() {
 async function phaseMeasure() {
   let watch = watchList();
   if (!watch.length) {   // no position known (should not happen): read the city again
-    const r = fullRead("no position to watch"); if (!r.ok) { await afterRefusal(); return; }
+    const r = await fullRead("no position to watch"); if (!r.ok) { await afterRefusal(); return; }
     S.lastScanAt = iso(); S.lastCount = r.count; watch = watchList();
     if (!watch.length) { S.phase = "search"; log("The balloons are gone before they could be watched: searching again"); saveStatus(true); return; }
   }
@@ -201,7 +225,7 @@ async function phaseMeasure() {
     if (tooLate()) { stop("50 hours reached"); return; }
     if (Date.now() - Date.parse(S.measureSince) > MEASURE_GIVE_UP_MS) {
       log("No rotation seen for a long time: reading the city again");
-      const r = fullRead("no rotation seen"); if (!r.ok) { if (!(await afterRefusal())) return; continue; }
+      const r = await fullRead("no rotation seen"); if (!r.ok) { if (!(await afterRefusal())) return; continue; }
       S.lastScanAt = iso(); S.lastCount = r.count; S.measureSince = iso(); watch = watchList(); k = 0;
       if (!watch.length) { S.phase = "search"; saveStatus(true); return; }
       saveStatus(true);
@@ -233,7 +257,7 @@ async function phaseMeasure() {
     log("Rotation seen (all " + gone + " balloons gone): the balloons move every hour at minute " + mm + " (:" + mm + ":" + ss + ")");
     saveStatus(true);
     await sleep(Math.max(0, missAt + AFTER_ROTATION_MS - Date.now()));
-    const r = fullRead("rotation measured");
+    const r = await fullRead("rotation measured");
     if (r.ok) { S.lastScanAt = iso(); S.lastCount = r.count; log("New list published: " + r.count + " balloons"); }
     saveStatus(true);
     return;
@@ -250,13 +274,13 @@ async function phaseHourly() {
     setNext(at, "Full scan after the rotation");
     saveStatus(true);
     if (!(await waitUntil(at))) return;
-    let r = fullRead("hourly");
-    if (!r.ok) { if (!(await afterRefusal())) return; r = fullRead("hourly, after a pause"); }
+    let r = await fullRead("hourly");
+    if (!r.ok) { if (!(await afterRefusal())) return; r = await fullRead("hourly, after a pause"); }
     if (r.ok && r.count === 0) {
       log("No balloon right after the rotation: second try in " + Math.round(RETRY_MS / 60000) + " min");
       setNext(Date.now() + RETRY_MS, "Second scan"); saveStatus(true);
       if (!(await waitUntil(Date.now() + RETRY_MS))) return;
-      r = fullRead("hourly, second try");
+      r = await fullRead("hourly, second try");
     }
     S.rotations = (S.rotations || 0) + 1;
     if (r.ok) { S.lastScanAt = iso(); S.lastCount = r.count; }
@@ -289,6 +313,8 @@ async function main() {
   } else if (!S || S.phase === "stopped" || !S.running) { console.log("nothing running: nothing to do"); return; }
   else { log("New GitHub run takes over (" + S.phase + ")"); saveStatus(true); }
 
+  // what the Lab needs to draw its bars
+  Object.assign(S, { measureMaxMin: Math.round(MEASURE_GIVE_UP_MS / MIN), probeEverySec: Math.round(PROBE_EVERY_MS / 1000), scan: null });
   while (!handedOver && S.running && S.phase !== "stopped") {
     if (S.phase === "search") await phaseSearch();
     else if (S.phase === "measure") await phaseMeasure();

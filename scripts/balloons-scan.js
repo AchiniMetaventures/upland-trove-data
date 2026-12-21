@@ -92,6 +92,8 @@ async function get(urlPath) {
 }
 
 /** Rolling pool: `limit` at a time, GAP_MS between two starts. After the first failure nothing new starts, started ones finish and are kept. */
+// BALLOON_PROGRESS=1 (set by balloons-event.js): one "progress zones|sheets done/total balloons" line per zone and per sheet
+const SHOW_PROGRESS = process.env.BALLOON_PROGRESS === "1";
 async function pool(items, limit, worker) {
   const results = new Array(items.length);
   let next = 0, failure = null, lastStart = 0;
@@ -230,6 +232,7 @@ async function main() {
   /** Reads every zone, then the sheet of each new balloon, and writes the public list. */
   async function fullRead() {
     const found = new Map(); // propId -> { model, zone }
+    let zonesDone = 0, sheetsDone = 0;
     const zoneBalloons = {}, zoneBytes = {};
     const { failure } = await pool(zones, PARALLEL, async (z) => {
       let { data, bytes } = await get(mapPath(z.box));
@@ -249,6 +252,7 @@ async function main() {
       }
       zoneBytes[z.key] = bytes;
       zoneBalloons[z.key] = list.map((b) => b.propId);
+      if (SHOW_PROGRESS) console.log("progress zones " + (++zonesDone) + "/" + zones.length + " " + found.size);
       for (const b of list) if (!found.has(b.propId)) found.set(b.propId, { model: b.model, zone: z.key, boxCity: z.city, lat: b.lat, lng: b.lng });
     });
     if (failure) throw failure;
@@ -265,6 +269,7 @@ async function main() {
       const cid = data && data.city && typeof data.city === "object" ? String(data.city.id || "") : "";
       const sheet = { a: String((data && data.full_address) || "").trim(), c: typeof c === "string" ? c.trim() : "", i: /^\d{1,6}$/.test(cid) ? cid : "" };
       if (sheet.c) state.sheets[id] = sheet; else sheetsNoCity[id] = sheet; // no city: asked again at the next full read
+      if (SHOW_PROGRESS) console.log("progress sheets " + (++sheetsDone) + "/" + limited.length + " " + found.size);
     });
     const sheetFailure = sheetRun.failure;
 
