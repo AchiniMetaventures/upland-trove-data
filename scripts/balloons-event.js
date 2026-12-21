@@ -155,7 +155,7 @@ const tooLate = () => Date.now() >= Date.parse(S.endAt);
 
 async function afterRefusal() {
   const until = Math.max(pausedUntil(), Date.now() + 3 * MIN);
-  log("Upland refused or did not answer: waiting until " + iso(until).slice(11, 16) + " UTC");
+  log("Upland refused or did not answer: waiting " + Math.max(1, Math.round((until - Date.now()) / MIN)) + " min");
   setNext(until, "Paused after a refusal of Upland");
   saveStatus(true);
   return waitUntil(until);
@@ -230,7 +230,7 @@ async function phaseMeasure() {
     S.rotation = { sec: secOfHour(missAt), measuredAt: iso(missAt), gone };
     S.rotations = 1; S.emptyInRow = 0; S.phase = "hourly"; S.watching = null;
     const mm = String(Math.floor(S.rotation.sec / 60)).padStart(2, "0"), ss = String(S.rotation.sec % 60).padStart(2, "0");
-    log("Rotation seen at " + iso(missAt).slice(11, 19) + " UTC (all " + gone + " balloons gone): every hour at :" + mm + ":" + ss);
+    log("Rotation seen (all " + gone + " balloons gone): the balloons move every hour at minute " + mm + " (:" + mm + ":" + ss + ")");
     saveStatus(true);
     await sleep(Math.max(0, missAt + AFTER_ROTATION_MS - Date.now()));
     const r = fullRead("rotation measured");
