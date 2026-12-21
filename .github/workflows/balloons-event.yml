@@ -1,0 +1,65 @@
+name: Balloon event
+
+# One balloon event, switched on and off from Achini Upland Lab (Mac or iPad).
+# - start: scans the chosen cities every 10 min until the first balloons appear (3 hours at most),
+#   then finds the minute of the hour when they move, then reads the cities right after every move
+#   and publishes the list (branch "live", files balloons-live.json and balloons-event.json).
+# - It stops by itself after two moves in a row without any balloon, or after 50 hours.
+# - A run lives 6 hours at most: before that, it starts the next run itself (action "continue").
+# - stop: switches the event off.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "start, stop, or continue (continue is sent by the robot itself)"
+        type: choice
+        options: ["start", "stop", "continue"]
+        default: "start"
+      cities:
+        description: "City names, comma separated (start)"
+        required: false
+        default: ""
+      city_ids:
+        description: "Upland city codes, comma separated, same order as the names (start)"
+        required: false
+        default: ""
+      parallel:
+        description: "Requests at the same time during a full scan (1 to 10)"
+        required: false
+        default: "10"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: balloon-event
+  cancel-in-progress: true   # a new start, a stop or the next run replaces the running one
+
+jobs:
+  event:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      BALLOON_PUBLISH: bash scripts/publish-live.sh
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get the data branch
+        run: |
+          if git ls-remote --exit-code --heads origin live >/dev/null 2>&1; then
+            git clone --quiet --depth 1 --branch live "https://github.com/${GITHUB_REPOSITORY}.git" live-data
+          else
+            mkdir live-data
+            git -C live-data init --quiet -b live
+          fi
+
+      - name: Run the event
+        env:
+          ACTION: ${{ inputs.action }}
+          CITIES: ${{ inputs.cities }}
+          CITY_IDS: ${{ inputs.city_ids }}
+          PARALLEL: ${{ inputs.parallel }}
+        run: |
+          node scripts/balloons-event.js --data live-data --action "${ACTION:-start}" --cities "$CITIES" --ids "$CITY_IDS" --parallel "${PARALLEL:-10}" | tee -a "$GITHUB_STEP_SUMMARY"
