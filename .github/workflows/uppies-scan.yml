@@ -1,6 +1,7 @@
 name: Uppies scan
 
-# Finds, for each city, the properties whose assigned Uppie is level 9 or more and publishes uppies/<city>.json.
+# Finds, for each city, the properties whose assigned Uppie is level 7 or more and publishes uppies/<city>.json.
+# - The cities of the daily run are listed in uppies-cities.txt (one per line): add a city there to scan it every night.
 # - Starts by itself once a day (about 4:00 in Paris), or by hand: Actions > Uppies scan > Run workflow.
 # - Reads only the public map, at most 10 requests at a time, and stops at the first refusal (the previous list is kept).
 on:
@@ -9,13 +10,13 @@ on:
   workflow_dispatch:
     inputs:
       cities:
-        description: "City names, comma separated"
+        description: "City names, comma separated, or all. Empty = the cities listed in uppies-cities.txt"
         required: false
-        default: "Los Angeles"
+        default: ""
       min_level:
         description: "Lowest Uppie level kept"
         required: false
-        default: "9"
+        default: "7"
 
 permissions:
   contents: write
@@ -39,7 +40,8 @@ jobs:
           CITIES: ${{ inputs.cities }}
           MIN_LEVEL: ${{ inputs.min_level }}
         run: |
-          node scripts/uppies-scan.js --cities "${CITIES:-Los Angeles}" --min-level "${MIN_LEVEL:-9}" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ -z "$CITIES" ]; then CITIES="$(paste -sd, uppies-cities.txt)"; fi
+          node scripts/uppies-scan.js --cities "$CITIES" --min-level "${MIN_LEVEL:-7}" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Publish the lists
         if: success()

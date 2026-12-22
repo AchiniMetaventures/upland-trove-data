@@ -2,7 +2,8 @@
 // Reads only public data (the map and the address of each property found), no login. At most 10 requests at a time,
 // 0.3 s between two starts, stops at the first refusal. Nothing about owners or players is read or written.
 //
-//   node scripts/uppies-scan.js --cities "Los Angeles" [--min-level 9] [--zones-file zones.json] [--out uppies] [--parallel 10]
+//   node scripts/uppies-scan.js --cities "Los Angeles" [--min-level 7] [--zones-file zones.json] [--out uppies] [--parallel 10]
+//   node scripts/uppies-scan.js --cities all
 //   node scripts/uppies-scan.js --selftest
 //
 // Output, one file per city: uppies/<city-slug>.json
@@ -110,13 +111,14 @@ function selftest() {
   const answer = [
     { prop_id: 1, centerlat: 1.23456789, centerlng: 2.5, assigned_uppie: { uppieLevel: 10, displayName: "x" } },
     { prop_id: 2, assigned_uppie: { uppieLevel: 8 } },
+    { prop_id: 6, assigned_uppie: { uppieLevel: 6 } },
     { prop_id: 3, assigned_uppie: null },
     { prop_id: 4, assigned_uppie: { uppieLevel: "11" }, centerlat: 3, centerlng: 4 },
     { prop_id: 5 }
   ];
-  const { list, total } = uppiesOf(answer, 9);
-  assert.strictEqual(total, 5);
-  assert.deepStrictEqual(list.map((p) => [p.id, p.level]), [["1", 10], ["4", 11]]);
+  const { list, total } = uppiesOf(answer, 7);
+  assert.strictEqual(total, 6);
+  assert.deepStrictEqual(list.map((p) => [p.id, p.level]), [["1", 10], ["2", 8], ["4", 11]]);
   assert.strictEqual(list[0].lat, 1.23457);
   assert.strictEqual(quarters([0, 0.04, 0, 0.04]).length, 4);
   console.log("selftest ok");
@@ -124,20 +126,20 @@ function selftest() {
 
 async function main() {
   const a = process.argv.slice(2);
-  const o = { cities: "", zonesFile: "zones.json", out: "uppies", minLevel: 9, parallel: 10 };
+  const o = { cities: "", zonesFile: "zones.json", out: "uppies", minLevel: 7, parallel: 10 };
   for (let i = 0; i < a.length; i++) {
     if (a[i] === "--selftest") return selftest();
     else if (a[i] === "--cities") o.cities = a[++i];
     else if (a[i] === "--zones-file") o.zonesFile = a[++i];
     else if (a[i] === "--out") o.out = a[++i];
-    else if (a[i] === "--min-level") o.minLevel = Math.max(1, Math.min(20, Number(a[++i]) || 9));
+    else if (a[i] === "--min-level") o.minLevel = Math.max(1, Math.min(20, Number(a[++i]) || 7));
     else if (a[i] === "--parallel") o.parallel = Math.max(1, Math.min(10, Number(a[++i]) || 10));
   }
   const zf = JSON.parse(fs.readFileSync(o.zonesFile, "utf8"));
   const okBox = (b) => Array.isArray(b) && b.length === 4 && b.every(Number.isFinite) && b[0] < b[1] && b[2] < b[3] && b[1] - b[0] <= MAX_SPAN && b[3] - b[2] <= MAX_SPAN;
   const table = zf.cities.filter((c) => c && Array.isArray(c.boxes)).map((c) => ({ name: String(c.name), boxes: c.boxes.filter(okBox) }));
-  const wanted = o.cities.split(",").map((s) => s.trim()).filter(Boolean);
-  if (!wanted.length) throw new Error("no city asked (use --cities \"A,B\")");
+  const wanted = o.cities.trim().toLowerCase() === "all" ? table.map((c) => c.name) : o.cities.split(",").map((s) => s.trim()).filter(Boolean);
+  if (!wanted.length) throw new Error("no city asked (use --cities \"A,B\" or all)");
   const cities = wanted.map((n) => table.find((c) => c.name.toLowerCase() === n.toLowerCase()) || (() => { throw new Error("unknown city: " + n); })());
   fs.mkdirSync(o.out, { recursive: true });
   let stopped = null;
