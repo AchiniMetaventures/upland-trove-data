@@ -1,0 +1,56 @@
+name: Uppies scan
+
+# Finds, for each city, the properties whose assigned Uppie is level 9 or more and publishes uppies/<city>.json.
+# - Starts by itself once a day (about 4:00 in Paris), or by hand: Actions > Uppies scan > Run workflow.
+# - Reads only the public map, at most 10 requests at a time, and stops at the first refusal (the previous list is kept).
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+    inputs:
+      cities:
+        description: "City names, comma separated"
+        required: false
+        default: "Los Angeles"
+      min_level:
+        description: "Lowest Uppie level kept"
+        required: false
+        default: "9"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: uppies-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Self test
+        run: node scripts/uppies-scan.js --selftest
+
+      - name: Read the Uppies
+        env:
+          CITIES: ${{ inputs.cities }}
+          MIN_LEVEL: ${{ inputs.min_level }}
+        run: |
+          node scripts/uppies-scan.js --cities "${CITIES:-Los Angeles}" --min-level "${MIN_LEVEL:-9}" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish the lists
+        if: success()
+        run: |
+          if [ -z "$(git status --porcelain uppies)" ]; then echo "nothing to publish"; exit 0; fi
+          git config user.name "Achini Metaventures"
+          git config user.email "noreply@users.noreply.github.com"
+          git add uppies
+          git commit --quiet -m "Uppies list"
+          git pull --rebase --quiet origin main
+          node scripts/uppies-manifest.js uppies
+          git add manifest.json
+          git commit --quiet -m "Manifest: uppies lists" || true
+          git push origin HEAD:main
