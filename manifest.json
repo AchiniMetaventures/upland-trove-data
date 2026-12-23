@@ -247,11 +247,11 @@
     "los-angeles": {
       "name": "Los Angeles",
       "file": "uppies/los-angeles.json",
-      "scannedAt": "2026-12-23T09:43:32.152Z",
+      "scannedAt": "2026-12-23T11:12:55.224Z",
       "count": 84,
       "minLevel": 7,
-      "bytes": 16748,
-      "sha256": "32189aed06b429dfb3a4844d4d6eee8ef834a07c521bbf689c7ad0df78b8edb1"
+      "bytes": 16746,
+      "sha256": "67255e2e83dbfd88b8cab5f12e9b81fc7cf6d0e8f9778ae8208f6f0860a85ea0"
     },
     "madrid": {
       "name": "Madrid",
