@@ -41,6 +41,7 @@ jobs:
         env:
           CITIES: ${{ inputs.cities }}
           TOP: ${{ inputs.top }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           node scripts/plants-scan.js --cities "$CITIES" --top "${TOP:-10}" | tee -a "$GITHUB_STEP_SUMMARY"
 

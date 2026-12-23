@@ -12,6 +12,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const progress = require("./publish-progress");
 
 const API = process.env.UPLAND_API || "https://api.prod.upland.me";
 const GAP_MS = Number(process.env.PLANTS_GAP_MS) || 300;
@@ -97,6 +98,7 @@ async function scanCity(city, o) {
   const readZone = async (box) => {
     const answer = await get(mapPath(box));
     zonesRead++;
+    if (o.onZone) o.onZone();
     const { list, total } = plantsOf(answer);
     // an empty answer may be a zone that is too wide for the server: ask again in 4 quarters (once)
     return { list, total, box };
@@ -167,17 +169,25 @@ async function main() {
   fs.mkdirSync(o.out, { recursive: true });
   const lines = [];
   let stopped = null;
+  const shown = progress("plants");
+  shown.set({ total: cities.length }, true);
+  let citiesDone = 0;
   for (const city of cities) {
     const t0 = Date.now();
+    let zones = 0;
+    shown.set({ done: citiesDone, city: city.name, zonesDone: 0, zonesTotal: city.boxes.length });
+    o.onZone = () => shown.set({ zonesDone: Math.min(++zones, city.boxes.length) });
     const r = await scanCity(city, o);
     if (r.failure && !r.file) { stopped = city.name + ": " + r.failure.message; lines.push("STOP " + stopped); break; }
     const file = path.join(o.out, slug(city.name) + ".json");
     fs.writeFileSync(file + ".tmp", JSON.stringify(r.file) + "\n"); fs.renameSync(file + ".tmp", file);
+    shown.set({ done: ++citiesDone });
     lines.push(city.name + ": " + r.file.zones + " zones, " + r.file.properties + " properties, " + Object.keys(r.file.species).length + " species, " + Math.round((Date.now() - t0) / 1000) + " s");
     console.log(lines[lines.length - 1]);
     if (r.failure) { stopped = city.name + " (addresses): " + r.failure.message; break; }
   }
   console.log(lines.join("\n"));
+  await shown.end();
   if (stopped) { console.error("Stopped at the first refusal: " + stopped); process.exitCode = 2; }
 }
 

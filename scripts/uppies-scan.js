@@ -13,6 +13,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const progress = require("./publish-progress");
 
 const API = process.env.UPLAND_API || "https://api.prod.upland.me";
 const GAP_MS = Number(process.env.UPPIES_GAP_MS) || 300;
@@ -79,6 +80,7 @@ async function scanCity(city, o) {
   const readZone = async (box) => {
     const answer = await get(mapPath(box));
     zonesRead++;
+    if (o.onZone) o.onZone();
     const { list, total } = uppiesOf(answer, o.minLevel);
     return { list, total, box };
   };
@@ -152,15 +154,23 @@ async function main() {
   const cities = wanted.map((n) => table.find((c) => c.name.toLowerCase() === n.toLowerCase()) || (() => { throw new Error("unknown city: " + n); })());
   fs.mkdirSync(o.out, { recursive: true });
   let stopped = null;
+  const shown = progress("uppies");
+  shown.set({ total: cities.length }, true);
+  let citiesDone = 0;
   for (const city of cities) {
     const t0 = Date.now();
+    let zones = 0;
+    shown.set({ done: citiesDone, city: city.name, zonesDone: 0, zonesTotal: city.boxes.length });
+    o.onZone = () => shown.set({ zonesDone: Math.min(++zones, city.boxes.length) });
     const r = await scanCity(city, o);
     if (r.failure && !r.file) { stopped = city.name + ": " + r.failure.message; console.error("STOP " + stopped); break; }
     const file = path.join(o.out, slug(city.name) + ".json");
     fs.writeFileSync(file + ".tmp", JSON.stringify(r.file) + "\n"); fs.renameSync(file + ".tmp", file);
+    shown.set({ done: ++citiesDone });
     console.log(city.name + ": " + r.file.zones + " zones, " + r.file.properties + " properties, " + r.file.items.length + " Uppies at level " + o.minLevel + " or more, " + Math.round((Date.now() - t0) / 1000) + " s");
     if (r.failure) { stopped = city.name + " (addresses): " + r.failure.message; break; }
   }
+  await shown.end();
   if (stopped) { console.error("Stopped at the first refusal: " + stopped); process.exitCode = 2; }
 }
 

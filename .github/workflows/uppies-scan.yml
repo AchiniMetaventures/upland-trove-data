@@ -44,6 +44,7 @@ jobs:
         env:
           CITIES: ${{ inputs.cities }}
           MIN_LEVEL: ${{ inputs.min_level }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ -z "$CITIES" ]; then CITIES="$(paste -sd, uppies-cities.txt)"; fi
           node scripts/uppies-scan.js --cities "$CITIES" --min-level "${MIN_LEVEL:-7}" | tee -a "$GITHUB_STEP_SUMMARY"
