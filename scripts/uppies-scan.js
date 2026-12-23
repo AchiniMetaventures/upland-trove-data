@@ -1,0 +1,158 @@
+// Uppie reader: finds, for a city, the properties whose assigned Uppie is at or above a level, and writes a small public list.
+// Reads only public data (the map and the address of each property found), no login. At most 10 requests at a time,
+// 0.3 s between two starts, stops at the first refusal. Nothing about owners or players is read or written.
+//
+//   node scripts/uppies-scan.js --cities "Los Angeles" [--min-level 7] [--zones-file zones.json] [--out uppies] [--parallel 10]
+//   node scripts/uppies-scan.js --cities all
+//   node scripts/uppies-scan.js --selftest
+//
+// Output, one file per city: uppies/<city-slug>.json
+//   { schema: 1, city, scannedAt, zones, properties, minLevel, items: [[propId, level, lat, lng], ...], addr: { propId: "street address" } }
+"use strict";
+
+const fs = require("fs");
+const path = require("path");
+
+const API = process.env.UPLAND_API || "https://api.prod.upland.me";
+const GAP_MS = Number(process.env.UPPIES_GAP_MS) || 300;
+const MAX_SPAN = 0.0701;
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const slug = (name) => String(name).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+class Refusal extends Error {
+  constructor(message, status) { super(message); this.refusal = true; this.status = status || 0; }
+}
+
+async function get(urlPath) {
+  let response;
+  try { response = await fetch(API + urlPath, { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(60000) }); }
+  catch (e) { throw new Refusal("could not reach Upland (" + ((e && e.cause && (e.cause.code || e.cause.message)) || (e && (e.name || e.message)) || "error") + ")", 0); }
+  if (response.status !== 200) throw new Refusal("HTTP " + response.status, response.status);
+  let text;
+  try { text = await response.text(); } catch (e) { throw new Refusal("answer cut off", 0); }
+  try { return JSON.parse(text); } catch (e) { throw new Refusal("answer is not JSON", 200); }
+}
+
+const mapPath = (b) => "/api/map?north=" + b[1] + "&south=" + b[0] + "&east=" + b[3] + "&west=" + b[2] + "&marker=true";
+const quarters = (b) => { const mLat = (b[0] + b[1]) / 2, mLng = (b[2] + b[3]) / 2; return [[b[0], mLat, b[2], mLng], [b[0], mLat, mLng, b[3]], [mLat, b[1], b[2], mLng], [mLat, b[1], mLng, b[3]]].map((q) => q.map((v) => Math.round(v * 1e6) / 1e6)); };
+
+/** One map answer -> { list: [{ id, level, lat, lng }] of the properties whose Uppie is at minLevel or more, total }. */
+function uppiesOf(answer, minLevel) {
+  const props = Array.isArray(answer) ? answer : (answer && Array.isArray(answer.properties) ? answer.properties : null);
+  if (!props) throw new Refusal("map answer is not a property list", 200);
+  const list = [];
+  for (const prop of props) {
+    const u = prop && prop.assigned_uppie;
+    const level = u ? Number(u.uppieLevel) : NaN;
+    if (!Number.isFinite(level) || level < minLevel) continue;
+    const lat = Number(prop.centerlat), lng = Number(prop.centerlng);
+    list.push({ id: String(prop.prop_id), level, lat: Number.isFinite(lat) ? Math.round(lat * 1e5) / 1e5 : null, lng: Number.isFinite(lng) ? Math.round(lng * 1e5) / 1e5 : null });
+  }
+  return { list, total: props.length };
+}
+
+/** Rolling pool: `limit` at a time, GAP_MS between two starts; after the first failure nothing new starts. */
+async function pool(items, limit, worker) {
+  const results = new Array(items.length);
+  let next = 0, failure = null, lastStart = 0;
+  async function lane() {
+    while (!failure) {
+      const index = next++;
+      if (index >= items.length) return;
+      const wait = lastStart + GAP_MS - Date.now();
+      lastStart = Math.max(Date.now(), lastStart + GAP_MS);
+      if (wait > 0) await sleep(wait);
+      if (failure) return;
+      try { results[index] = await worker(items[index], index); } catch (e) { if (!failure) failure = e; }
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, lane));
+  return { results, failure };
+}
+
+async function scanCity(city, o) {
+  const found = new Map();
+  let zonesRead = 0, seen = 0;
+  const readZone = async (box) => {
+    const answer = await get(mapPath(box));
+    zonesRead++;
+    const { list, total } = uppiesOf(answer, o.minLevel);
+    return { list, total, box };
+  };
+  const first = await pool(city.boxes, o.parallel, (box) => readZone(box));
+  const retry = [];
+  for (const r of first.results) {
+    if (!r) continue;
+    if (r.total === 0 && r.box[1] - r.box[0] > 0.01) retry.push(...quarters(r.box)); else { seen += r.total; for (const p of r.list) found.set(p.id, p); }
+  }
+  if (first.failure) return { failure: first.failure };
+  if (retry.length) {
+    const second = await pool(retry, o.parallel, (box) => readZone(box));
+    for (const r of second.results) if (r) { seen += r.total; for (const p of r.list) found.set(p.id, p); }
+    if (second.failure) return { failure: second.failure };
+  }
+  const items = [...found.values()].sort((a, b) => b.level - a.level || (a.id < b.id ? -1 : 1)).map((p) => [p.id, p.level, p.lat, p.lng]);
+  // second pass: the street address of each property found (one public property read each)
+  const addr = {};
+  const third = await pool(items.map((e) => e[0]), o.parallel, async (id) => {
+    const data = await get("/api/properties/" + id);
+    const prop = data && (data.property || data);
+    const a = String((prop && prop.full_address) || "").replace(/[<>]/g, "").trim().slice(0, 120);
+    if (a) addr[id] = a;
+  });
+  const file = { schema: 1, city: city.name, scannedAt: new Date().toISOString(), zones: zonesRead, properties: seen, minLevel: o.minLevel, items, addr };
+  return third.failure ? { file, failure: third.failure } : { file };
+}
+
+function selftest() {
+  const assert = require("assert");
+  assert.strictEqual(slug("São Paulo"), "sao-paulo");
+  const answer = [
+    { prop_id: 1, centerlat: 1.23456789, centerlng: 2.5, assigned_uppie: { uppieLevel: 10, displayName: "x" } },
+    { prop_id: 2, assigned_uppie: { uppieLevel: 8 } },
+    { prop_id: 6, assigned_uppie: { uppieLevel: 6 } },
+    { prop_id: 3, assigned_uppie: null },
+    { prop_id: 4, assigned_uppie: { uppieLevel: "11" }, centerlat: 3, centerlng: 4 },
+    { prop_id: 5 }
+  ];
+  const { list, total } = uppiesOf(answer, 7);
+  assert.strictEqual(total, 6);
+  assert.deepStrictEqual(list.map((p) => [p.id, p.level]), [["1", 10], ["2", 8], ["4", 11]]);
+  assert.strictEqual(list[0].lat, 1.23457);
+  assert.strictEqual(quarters([0, 0.04, 0, 0.04]).length, 4);
+  console.log("selftest ok");
+}
+
+async function main() {
+  const a = process.argv.slice(2);
+  const o = { cities: "", zonesFile: "zones.json", out: "uppies", minLevel: 7, parallel: 10 };
+  for (let i = 0; i < a.length; i++) {
+    if (a[i] === "--selftest") return selftest();
+    else if (a[i] === "--cities") o.cities = a[++i];
+    else if (a[i] === "--zones-file") o.zonesFile = a[++i];
+    else if (a[i] === "--out") o.out = a[++i];
+    else if (a[i] === "--min-level") o.minLevel = Math.max(1, Math.min(20, Number(a[++i]) || 7));
+    else if (a[i] === "--parallel") o.parallel = Math.max(1, Math.min(10, Number(a[++i]) || 10));
+  }
+  const zf = JSON.parse(fs.readFileSync(o.zonesFile, "utf8"));
+  const okBox = (b) => Array.isArray(b) && b.length === 4 && b.every(Number.isFinite) && b[0] < b[1] && b[2] < b[3] && b[1] - b[0] <= MAX_SPAN && b[3] - b[2] <= MAX_SPAN;
+  const table = zf.cities.filter((c) => c && Array.isArray(c.boxes)).map((c) => ({ name: String(c.name), boxes: c.boxes.filter(okBox) }));
+  const wanted = o.cities.trim().toLowerCase() === "all" ? table.map((c) => c.name) : o.cities.split(",").map((s) => s.trim()).filter(Boolean);
+  if (!wanted.length) throw new Error("no city asked (use --cities \"A,B\" or all)");
+  const cities = wanted.map((n) => table.find((c) => c.name.toLowerCase() === n.toLowerCase()) || (() => { throw new Error("unknown city: " + n); })());
+  fs.mkdirSync(o.out, { recursive: true });
+  let stopped = null;
+  for (const city of cities) {
+    const t0 = Date.now();
+    const r = await scanCity(city, o);
+    if (r.failure && !r.file) { stopped = city.name + ": " + r.failure.message; console.error("STOP " + stopped); break; }
+    const file = path.join(o.out, slug(city.name) + ".json");
+    fs.writeFileSync(file + ".tmp", JSON.stringify(r.file) + "\n"); fs.renameSync(file + ".tmp", file);
+    console.log(city.name + ": " + r.file.zones + " zones, " + r.file.properties + " properties, " + r.file.items.length + " Uppies at level " + o.minLevel + " or more, " + Math.round((Date.now() - t0) / 1000) + " s");
+    if (r.failure) { stopped = city.name + " (addresses): " + r.failure.message; break; }
+  }
+  if (stopped) { console.error("Stopped at the first refusal: " + stopped); process.exitCode = 2; }
+}
+
+main().catch((e) => { console.error(e && e.message || e); process.exit(1); });
