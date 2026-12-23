@@ -3,11 +3,12 @@ run-name: "Uppies scan${{ inputs.source == 'lab' && ' · Lab' || '' }}"
 
 # Finds, for each city, the properties whose assigned Uppie is level 7 or more and publishes uppies/<city>.json.
 # - The cities of the daily run are listed in uppies-cities.txt (one per line): add a city there to scan it every night.
-# - Starts by itself twice a day (about 4:58 and 16:58 in Paris, winter time), or by hand: Actions > Uppies scan > Run workflow.
+# - Starts by itself twice a day (about 4:58 and 16:40 in Paris, winter time), or by hand: Actions > Uppies scan > Run workflow.
 # - Reads only the public map, at most 10 requests at a time, and stops at the first refusal (the previous list is kept).
 on:
   schedule:
-    - cron: "58 3,15 * * *"
+    - cron: "58 3 * * *"
+    - cron: "40 15 * * *"
   workflow_dispatch:
     inputs:
       cities:
