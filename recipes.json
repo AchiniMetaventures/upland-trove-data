@@ -298,6 +298,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Antique Store",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -458,6 +459,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Antique Store",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -817,6 +819,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -1481,6 +1484,7 @@
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
    "European Cocoa Kiosk",
+   "European Roasted Nuts Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -2183,6 +2187,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -2264,6 +2269,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Beyond the Bath",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -2366,6 +2372,7 @@
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
    "European Cocoa Kiosk",
+   "European Roasted Nuts Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -3138,6 +3145,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -4327,6 +4335,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -4439,6 +4448,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Asian Modular Apartments: Rattan Shop Edition",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -5356,6 +5366,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -5417,6 +5428,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -5484,6 +5496,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Asian Modular Apartments: Rattan Shop Edition",
    "Beyond the Bath",
    "Black Cat Curiosities Shop",
@@ -5653,11 +5666,39 @@
    "Live Theater",
    "Performing Arts Center",
    "Santa Sleigh House",
-   "Santas Alpine House",
    "The Starline Theater",
    "Theater"
   ],
   "id": "elf-hat-1"
+ },
+ {
+  "product": "Elf Hat",
+  "ingredients": [
+   {
+    "name": "Wool",
+    "qty": 5
+   },
+   {
+    "name": "Thread",
+    "qty": 3
+   },
+   {
+    "name": "Sewing Kit",
+    "qty": 1
+   }
+  ],
+  "craftedAt": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
+   "Gingerbread Bakery",
+   "Royal Nutcracker Shop",
+   "Santas Alpine House",
+   "Wonderland Cocoa House"
+  ],
+  "id": "elf-hat-2"
  },
  {
   "product": "Embrace",
@@ -6138,6 +6179,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Bike Shop",
    "Black Cat Curiosities Shop",
    "Camp World",
@@ -6236,6 +6278,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -6294,6 +6337,7 @@
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
    "European Cocoa Kiosk",
+   "European Roasted Nuts Kiosk",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
    "Kiosk - Fried Chicken",
@@ -7088,13 +7132,45 @@
   "craftedAt": [
    "Bakery",
    "East Coast Modular Apartments: Bakery Edition",
-   "Gingerbread Bakery",
    "Main Street Modular Apartments: Ever After Wedding Cakes",
    "Sugar & Spell Candy Shop",
    "The Atomic Oven Bakery",
    "The Harvest Oven"
   ],
   "id": "gingerbread-uppie-1"
+ },
+ {
+  "product": "Gingerbread Uppie",
+  "ingredients": [
+   {
+    "name": "Flour",
+    "qty": 3
+   },
+   {
+    "name": "Ginger",
+    "qty": 2
+   },
+   {
+    "name": "Honey",
+    "qty": 3
+   },
+   {
+    "name": "Sugar Cane",
+    "qty": 1
+   }
+  ],
+  "craftedAt": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
+   "Gingerbread Bakery",
+   "Royal Nutcracker Shop",
+   "Santas Alpine House",
+   "Wonderland Cocoa House"
+  ],
+  "id": "gingerbread-uppie-2"
  },
  {
   "product": "Ginseng Root",
@@ -7505,6 +7581,7 @@
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
    "European Cocoa Kiosk",
+   "European Roasted Nuts Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -7645,6 +7722,7 @@
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
    "European Cocoa Kiosk",
+   "European Roasted Nuts Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -8218,6 +8296,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -10430,6 +10509,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Antique Store",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -10572,6 +10652,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Beyond the Bath",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -11740,6 +11821,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Beyond the Bath",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -11860,6 +11942,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Antique Store",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -12743,6 +12826,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -13027,6 +13111,7 @@
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
    "European Cocoa Kiosk",
+   "European Roasted Nuts Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -13373,6 +13458,7 @@
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
    "European Cocoa Kiosk",
+   "European Roasted Nuts Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -13426,6 +13512,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Black Cat Curiosities Shop",
    "Camp World",
    "Cobweb & Co Antiques",
@@ -14169,6 +14256,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Beach Feet Sandals",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -14453,6 +14541,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Antique Store",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -14941,6 +15030,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -14989,10 +15079,6 @@
    }
   ],
   "craftedAt": [
-   "Alpine Jingle Bell Foundry",
-   "Alpine Little Elf Toy Shop",
-   "Alpine Snowflake Glassworks",
-   "Alpine Winter Sports Shop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -15010,7 +15096,6 @@
    "Mainstreet Modular: The Wandering Magic Shop",
    "Mall of Upland",
    "Olde Wonder Toys",
-   "Royal Nutcracker Shop",
    "Stitch & Spell Tailors",
    "The Black Iron Forge",
    "The Curious Cauldron",
@@ -15021,6 +15106,35 @@
    "The Witching Wardrobe"
   ],
   "id": "santa-hat-1"
+ },
+ {
+  "product": "Santa Hat",
+  "ingredients": [
+   {
+    "name": "Wool",
+    "qty": 5
+   },
+   {
+    "name": "Cotton Boll",
+    "qty": 2
+   },
+   {
+    "name": "Sewing Kit",
+    "qty": 1
+   }
+  ],
+  "craftedAt": [
+   "Alpine Jingle Bell Foundry",
+   "Alpine Little Elf Toy Shop",
+   "Alpine Snowflake Glassworks",
+   "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
+   "Gingerbread Bakery",
+   "Royal Nutcracker Shop",
+   "Santas Alpine House",
+   "Wonderland Cocoa House"
+  ],
+  "id": "santa-hat-2"
  },
  {
   "product": "Sapphire",
@@ -15673,6 +15787,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -17277,6 +17392,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -18202,6 +18318,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
    "Crooked Coffin Workshop",
@@ -18900,6 +19017,7 @@
    "Empanada Stand",
    "Euro Hot Dog Kiosk",
    "European Cocoa Kiosk",
+   "European Roasted Nuts Kiosk",
    "Fish Ball Stand",
    "Kentucky Fried Kiosk",
    "Kiosk - Donuts",
@@ -19401,6 +19519,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Asian Modular Apartments: Rattan Shop Edition",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",
@@ -19760,6 +19879,7 @@
    "Alpine Little Elf Toy Shop",
    "Alpine Snowflake Glassworks",
    "Alpine Winter Sports Shop",
+   "Alpine Wreath Workshop",
    "Antique Store",
    "Black Cat Curiosities Shop",
    "Cobweb & Co Antiques",

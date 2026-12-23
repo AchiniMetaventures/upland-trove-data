@@ -126,6 +126,25 @@
   "source": "catalog"
  },
  {
+  "species": "Black-Eyed Susan",
+  "troves": [
+   "Air Kiss",
+   "Bouquet",
+   "Deep Breath",
+   "Friendly Wave",
+   "Geode",
+   "Glee",
+   "Grin",
+   "Heart",
+   "Honey",
+   "Kind Word",
+   "Shy Giggle",
+   "Soft Heart",
+   "Sunlight"
+  ],
+  "source": "catalog"
+ },
+ {
   "species": "Blueberry",
   "troves": [
    "Blueberry",
