@@ -1,4 +1,5 @@
 name: Balloon event
+run-name: "Balloon event · ${{ inputs.action }}${{ inputs.source == 'lab' && ' · Lab' || '' }}"
 
 # One balloon event, switched on and off from Achini Upland Lab (Mac or iPad).
 # - start: scans the chosen cities every 10 min until the first balloons appear (3 hours at most),
@@ -27,6 +28,10 @@ on:
         description: "Requests at the same time during a full scan (1 to 10)"
         required: false
         default: "10"
+      source:
+        description: "Leave empty by hand. The Lab writes lab here, so the run shows who started it"
+        required: false
+        default: ""
 
 permissions:
   contents: write
