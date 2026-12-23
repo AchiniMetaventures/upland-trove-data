@@ -1,1 +1,55 @@
+Albuquerque
+Amsterdam
+Arlington
+Bakersfield
+Berlin
+Bermuda
+Birmingham
+Bronx
+Brooklyn
+Buenos Aires
+Cape Town
+Chicago
+Cleveland
+Dallas
+Detroit
+Florence
+Frederick
+Fresno
+Hong Kong
+Istanbul
+Kansas City
+Las Vegas
+London
 Los Angeles
+Madrid
+Manhattan
+Miami
+Miami Beach
+Nashville
+New Orleans
+Oakland
+Omaha
+Paris
+Park City
+Porto
+Queens
+Rio de Janeiro
+Rome
+Rutherford
+Saint-Denis
+San Francisco
+Santa Clara
+São Paulo
+Seattle
+Singapore
+Slough
+South Lake Tahoe
+Staten Island
+Stockton
+Sydney
+Takasaki
+Tokyo
+Trenton
+Vancouver
+Washington
