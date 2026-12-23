@@ -7,7 +7,8 @@
 //   node scripts/uppies-scan.js --selftest
 //
 // Output, one file per city: uppies/<city-slug>.json
-//   { schema: 1, city, scannedAt, zones, properties, minLevel, items: [[propId, level, lat, lng], ...], addr: { propId: "street address" } }
+//   { schema: 2, city, scannedAt, zones, properties, minLevel, items: [[propId, level, lat, lng], ...],
+//     addr: { propId: "street address" }, price: { propId: visit price in UPX }, img: { propId: "https://... Uppie portrait" } }
 "use strict";
 
 const fs = require("fs");
@@ -37,7 +38,7 @@ async function get(urlPath) {
 const mapPath = (b) => "/api/map?north=" + b[1] + "&south=" + b[0] + "&east=" + b[3] + "&west=" + b[2] + "&marker=true";
 const quarters = (b) => { const mLat = (b[0] + b[1]) / 2, mLng = (b[2] + b[3]) / 2; return [[b[0], mLat, b[2], mLng], [b[0], mLat, mLng, b[3]], [mLat, b[1], b[2], mLng], [mLat, b[1], mLng, b[3]]].map((q) => q.map((v) => Math.round(v * 1e6) / 1e6)); };
 
-/** One map answer -> { list: [{ id, level, lat, lng }] of the properties whose Uppie is at minLevel or more, total }. */
+/** One map answer -> { list: [{ id, level, lat, lng, img }] of the properties whose Uppie is at minLevel or more, total }. */
 function uppiesOf(answer, minLevel) {
   const props = Array.isArray(answer) ? answer : (answer && Array.isArray(answer.properties) ? answer.properties : null);
   if (!props) throw new Refusal("map answer is not a property list", 200);
@@ -47,7 +48,8 @@ function uppiesOf(answer, minLevel) {
     const level = u ? Number(u.uppieLevel) : NaN;
     if (!Number.isFinite(level) || level < minLevel) continue;
     const lat = Number(prop.centerlat), lng = Number(prop.centerlng);
-    list.push({ id: String(prop.prop_id), level, lat: Number.isFinite(lat) ? Math.round(lat * 1e5) / 1e5 : null, lng: Number.isFinite(lng) ? Math.round(lng * 1e5) / 1e5 : null });
+    const img = typeof u.image === "string" && /^https:\/\//.test(u.image) ? u.image.slice(0, 300) : "";
+    list.push({ id: String(prop.prop_id), level, img, lat: Number.isFinite(lat) ? Math.round(lat * 1e5) / 1e5 : null, lng: Number.isFinite(lng) ? Math.round(lng * 1e5) / 1e5 : null });
   }
   return { list, total: props.length };
 }
@@ -92,16 +94,21 @@ async function scanCity(city, o) {
     for (const r of second.results) if (r) { seen += r.total; for (const p of r.list) found.set(p.id, p); }
     if (second.failure) return { failure: second.failure };
   }
-  const items = [...found.values()].sort((a, b) => b.level - a.level || (a.id < b.id ? -1 : 1)).map((p) => [p.id, p.level, p.lat, p.lng]);
-  // second pass: the street address of each property found (one public property read each)
-  const addr = {};
+  const sorted = [...found.values()].sort((a, b) => b.level - a.level || (a.id < b.id ? -1 : 1));
+  const items = sorted.map((p) => [p.id, p.level, p.lat, p.lng]);
+  const img = {};
+  for (const p of sorted) if (p.img) img[p.id] = p.img;
+  // second pass: the street address and the visit price of each property found (one public property read each)
+  const addr = {}, price = {};
   const third = await pool(items.map((e) => e[0]), o.parallel, async (id) => {
     const data = await get("/api/properties/" + id);
     const prop = data && (data.property || data);
     const a = String((prop && prop.full_address) || "").replace(/[<>]/g, "").trim().slice(0, 120);
     if (a) addr[id] = a;
+    const tp = prop && prop.teleport_price;
+    if (tp !== null && tp !== undefined && tp !== "" && Number.isFinite(Number(tp)) && Number(tp) >= 0) price[id] = Math.round(Number(tp) * 100) / 100;
   });
-  const file = { schema: 1, city: city.name, scannedAt: new Date().toISOString(), zones: zonesRead, properties: seen, minLevel: o.minLevel, items, addr };
+  const file = { schema: 2, city: city.name, scannedAt: new Date().toISOString(), zones: zonesRead, properties: seen, minLevel: o.minLevel, items, addr, price, img };
   return third.failure ? { file, failure: third.failure } : { file };
 }
 
@@ -109,7 +116,7 @@ function selftest() {
   const assert = require("assert");
   assert.strictEqual(slug("São Paulo"), "sao-paulo");
   const answer = [
-    { prop_id: 1, centerlat: 1.23456789, centerlng: 2.5, assigned_uppie: { uppieLevel: 10, displayName: "x" } },
+    { prop_id: 1, centerlat: 1.23456789, centerlng: 2.5, assigned_uppie: { uppieLevel: 10, displayName: "x", image: "https://example.test/u.png" } },
     { prop_id: 2, assigned_uppie: { uppieLevel: 8 } },
     { prop_id: 6, assigned_uppie: { uppieLevel: 6 } },
     { prop_id: 3, assigned_uppie: null },
@@ -120,6 +127,8 @@ function selftest() {
   assert.strictEqual(total, 6);
   assert.deepStrictEqual(list.map((p) => [p.id, p.level]), [["1", 10], ["2", 8], ["4", 11]]);
   assert.strictEqual(list[0].lat, 1.23457);
+  assert.strictEqual(list[0].img, "https://example.test/u.png");
+  assert.strictEqual(list[1].img, "");
   assert.strictEqual(quarters([0, 0.04, 0, 0.04]).length, 4);
   console.log("selftest ok");
 }
