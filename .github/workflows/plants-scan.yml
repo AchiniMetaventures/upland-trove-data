@@ -1,4 +1,5 @@
 name: Plants scan
+run-name: "Plants scan${{ inputs.source == 'lab' && ' · Lab' || '' }}"
 
 # Finds, for each city, the properties with the most plants of each species (top 10 per species) and publishes plants-top/<city>.json.
 # - Nothing starts by itself. Run it by hand: Actions > Plants scan > Run workflow, or let Achini Upland Lab send the signal.
@@ -14,6 +15,10 @@ on:
         description: "Properties kept per species"
         required: false
         default: "10"
+      source:
+        description: "Leave empty by hand. The Lab writes lab here, so the run shows who started it"
+        required: false
+        default: ""
 
 permissions:
   contents: write

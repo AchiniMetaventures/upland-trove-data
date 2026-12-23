@@ -1,4 +1,5 @@
 name: Uppies scan
+run-name: "Uppies scan${{ inputs.source == 'lab' && ' · Lab' || '' }}"
 
 # Finds, for each city, the properties whose assigned Uppie is level 7 or more and publishes uppies/<city>.json.
 # - The cities of the daily run are listed in uppies-cities.txt (one per line): add a city there to scan it every night.
@@ -17,6 +18,10 @@ on:
         description: "Lowest Uppie level kept"
         required: false
         default: "7"
+      source:
+        description: "Leave empty by hand. The Lab writes lab here, so the run shows who started it"
+        required: false
+        default: ""
 
 permissions:
   contents: write

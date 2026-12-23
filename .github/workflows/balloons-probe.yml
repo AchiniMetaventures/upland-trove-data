@@ -1,8 +1,14 @@
 name: Balloons probe
+run-name: "Balloons probe${{ inputs.source == 'lab' && ' · Lab' || '' }}"
 
 # Manual run only: checks that Upland's public map can be read from GitHub's servers (two requests, nothing is written).
 on:
   workflow_dispatch:
+    inputs:
+      source:
+        description: "Leave empty by hand. The Lab writes lab here, so the run shows who started it"
+        required: false
+        default: ""
 
 permissions:
   contents: read
