@@ -534,8 +534,9 @@
     }
   },
   "announcement": {
-    "id": "2026-12-24-1",
-    "text": "Trove Toolbox 5.1.2 is out! Open the Quests & Uppies tab to find Uppies level 7 and above in your city and follow your quests. Restart Chrome to update."
+    "id": "2026-12-24-2",
+    "text": "Santa is in town! See his sleighs in Find > Balloons: tick San Francisco, Manhattan or London. Updated every 10 minutes until Dec 28. Merry Christmas!",
+    "until": "2026-12-28T17:00:00Z"
   },
   "catalogVersion": 1,
   "extended": {
