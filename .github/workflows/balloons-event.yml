@@ -24,6 +24,10 @@ on:
         description: "Upland city codes, comma separated, same order as the names (start)"
         required: false
         default: ""
+      until:
+        description: "Optional (start): end time such as 2026-12-28T17:00:00Z. The cities are then read every 10 min until then (Santa's sleigh)"
+        required: false
+        default: ""
       parallel:
         description: "Requests at the same time during a full scan (1 to 10)"
         required: false
@@ -66,5 +70,6 @@ jobs:
           CITIES: ${{ inputs.cities }}
           CITY_IDS: ${{ inputs.city_ids }}
           PARALLEL: ${{ inputs.parallel }}
+          UNTIL: ${{ inputs.until }}
         run: |
-          node scripts/balloons-event.js --data live-data --action "${ACTION:-start}" --cities "$CITIES" --ids "$CITY_IDS" --parallel "${PARALLEL:-10}" | tee -a "$GITHUB_STEP_SUMMARY"
+          node scripts/balloons-event.js --data live-data --action "${ACTION:-start}" --cities "$CITIES" --ids "$CITY_IDS" --parallel "${PARALLEL:-10}" --until "$UNTIL" | tee -a "$GITHUB_STEP_SUMMARY"

@@ -43,7 +43,10 @@ const PROBE_SLOW_MS = Number(process.env.BALLOON_PROBE_SLOW_MS) || 30000; // the
 const PROBE_FAST_MIN = Number(process.env.BALLOON_PROBE_FAST_MIN) || 4;   // minutes after the change minute that stay fast
 const PROBE_DEG = 0.0008;        // half side of the tiny rectangle around the watched balloon (about 90 m)
 const DEFAULT_MINUTE = Number(process.env.BALLOON_CHANGE_MINUTE) || 11;
-const IS_BALLOON = /balloon|blimp|airship|zeppelin/i;
+// floating objects kept: hot air balloons, and Santa's sleigh (Christmas 2026 event)
+const IS_BALLOON = /balloon|blimp|airship|zeppelin|sleigh|santa/i;
+// The sleigh is published under this name so that Trove Toolbox, without any update, shows "Santa sleigh"
+const publicModel = (m) => (/sleigh|santa/i.test(m) ? "3d-models/floating/santa_sleigh/sleigh.gltf" : m);
 
 function parseArgs(argv) {
   const o = { data: "live-data", boxes: "balloons.json", zonesFile: "zones.json", out: "balloons-live.json", state: "state.json", forceFull: false, cycle: false, now: false, cities: "", ids: "", zones: "", info: "", parallel: 0, minute: 0, testType: "", maxZones: 0, maxSheets: 0 };
@@ -202,7 +205,8 @@ async function main() {
   const minute = o.minute >= 1 && o.minute < 60 ? o.minute : (o.cycle && Number.isFinite(Number(control.minute)) && control.minute >= 0 && control.minute < 60 ? Number(control.minute) : DEFAULT_MINUTE);
   const slots = (t) => { const d = new Date(t); d.setUTCMinutes(minute, 0, 0); const s = d.getTime(); const last = s <= t ? s : s - 3600000; return { last, next: last + 3600000 }; };
   const publish = () => { const cmd = process.env.BALLOON_PUBLISH; if (!cmd) return; try { execSync(cmd, { stdio: "inherit" }); } catch (e) { console.error("publish failed: " + e.message); } };
-  const freshUntil = (size) => new Date(o.cycle || o.now ? slots(Date.now()).next : Date.now() + (size ? FRESH_KNOWN_MIN : FRESH_EMPTY_MIN) * 60000).toISOString();
+  const freshMin = Number(process.env.BALLOON_FRESH_MIN) || 0;   // the caller reads again after this many minutes
+  const freshUntil = (size) => new Date(freshMin ? Date.now() + freshMin * 60000 : o.cycle || o.now ? slots(Date.now()).next : Date.now() + (size ? FRESH_KNOWN_MIN : FRESH_EMPTY_MIN) * 60000).toISOString();
 
   // a signal from the watcher goes ahead of a pause caused only by a missing answer, never of a refusal by Upland
   if (state.backoffUntil > Date.now() && !(o.now && state.backoffNetwork)) { console.log("paused until " + new Date(state.backoffUntil).toISOString() + ": nothing asked"); return; }
@@ -283,7 +287,7 @@ async function main() {
       const sheet = state.sheets[id] || sheetsNoCity[id];
       const city = canonicalCity((sheet && sheet.c) || f.boxCity, cityNames.concat(active));
       if (!byCity.has(city)) byCity.set(city, []);
-      byCity.get(city).push({ propId: id, model: f.model, address: (sheet && sheet.a) || "" });
+      byCity.get(city).push({ propId: id, model: publicModel(f.model), address: (sheet && sheet.a) || "" });
       if (sheet && sheet.i && !cityIds.has(city)) cityIds.set(city, sheet.i);
     }
     const out = { schemaVersion: 1, scannedAt: iso(), checkedAt: iso(), freshUntil: freshUntil(found.size), complete: !sheetFailure, zones: zones.map((z) => z.box.map((v) => Math.round(v * 1e5) / 1e5)), cities: [...byCity].map(([name, balloons]) => ({ id: cityIds.get(name) || null, name, balloons: balloons.sort((a, z) => a.model.localeCompare(z.model) || a.propId.localeCompare(z.propId)) })) };

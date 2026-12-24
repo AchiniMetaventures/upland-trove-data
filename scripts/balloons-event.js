@@ -10,6 +10,8 @@
 //            later when none is found).
 //   stopped  after two rotations in a row without any balloon, after 50 hours, or when the Lab switches it off.
 // Full reads are done by balloons-scan.js (signal mode): same zones, same 10 requests at a time, same stop at the first refusal.
+// Steady mode (start with --until "2026-12-28T17:00:00Z"): for objects that do not all move at the same minute (Santa's sleigh).
+//   the cities are read every 10 minutes until that time (5 days at most), with no rotation measure and no stop on an empty list.
 // A GitHub job lives 6 hours at most: after about 5 h 30 the robot starts its own next run (action "continue") and ends;
 // the new run takes over from balloons-event.json. A new start or a stop cancels the running robot (concurrency group).
 "use strict";
@@ -36,17 +38,18 @@ const RELAY_MIN_WAIT_MS = num("BALLOON_RELAY_MIN_WAIT_MS", 3 * MIN); // hand ove
 const EMPTY_STOP = 2;
 const PROBE_DEG = 0.0008;
 const LOG_KEEP = 80;
-const IS_BALLOON = /balloon|blimp|airship|zeppelin/i;
+const IS_BALLOON = /balloon|blimp|airship|zeppelin|sleigh|santa/i;
 const STATUS = "balloons-event.json";
 
 function parseArgs(argv) {
-  const o = { data: "live-data", action: "continue", cities: "", ids: "", parallel: 10 };
+  const o = { data: "live-data", action: "continue", cities: "", ids: "", parallel: 10, until: "" };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--data") o.data = argv[++i];
     else if (a === "--action") o.action = argv[++i];
     else if (a === "--cities") o.cities = argv[++i];
     else if (a === "--ids") o.ids = argv[++i];
+    else if (a === "--until") o.until = argv[++i];
     else if (a === "--parallel") o.parallel = Number(argv[++i]) || 10;
   }
   return o;
@@ -99,7 +102,7 @@ function fullRead(why) {
   saveStatus(true);
   let lastPub = Date.now(), buf = "";
   return new Promise((resolve) => {
-    const child = spawn(process.execPath, args, { stdio: ["ignore", "pipe", "inherit"], env: Object.assign({}, process.env, { BALLOON_PROGRESS: "1" }) });
+    const child = spawn(process.execPath, args, { stdio: ["ignore", "pipe", "inherit"], env: Object.assign({}, process.env, { BALLOON_PROGRESS: "1" }, S.steady ? { BALLOON_FRESH_MIN: String(Math.ceil(SEARCH_EVERY_MS / MIN) + 2) } : {}) });
     child.stdout.on("data", (chunk) => {
       buf += chunk.toString();
       let i;
@@ -187,10 +190,15 @@ async function afterRefusal() {
 
 async function phaseSearch() {
   for (;;) {
-    if (tooLate()) { stop("50 hours reached"); return; }
+    if (tooLate()) { stop(S.steady ? "end of the event" : "50 hours reached"); return; }
     const last = Date.parse(S.lastScanAt || 0) || 0;
     const due = last ? last + SEARCH_EVERY_MS : Date.now();
-    if (Date.parse(S.searchUntil) < due) { stop("no balloon found in 3 hours"); return; }
+    if (Date.parse(S.searchUntil) < due) {
+      if (!S.steady) { stop("no balloon found in 3 hours"); return; }
+      setNext(Date.parse(S.endAt), "End of the event"); saveStatus(true);
+      if (await waitUntil(Date.parse(S.endAt))) stop("end of the event");
+      return;
+    }
     setNext(due, "Full scan of the city");
     saveStatus(true);
     if (!(await waitUntil(due))) return;
@@ -198,6 +206,12 @@ async function phaseSearch() {
     const r = await fullRead("search");
     if (!r.ok) { if (!(await afterRefusal())) return; continue; }
     S.lastScanAt = iso(); S.lastCount = r.count;
+    if (S.steady) {
+      if (r.count > 0 && !S.firstFoundAt) S.firstFoundAt = iso();
+      log("Scan " + S.scans + ": " + r.count + " found, list published");
+      saveStatus(true);
+      continue;
+    }
     if (r.count > 0) {
       S.firstFoundAt = iso(); S.phase = "measure"; S.measureSince = iso();
       log(r.count + " balloons found (scan " + S.scans + "), list published for Trove Toolbox");
@@ -308,7 +322,9 @@ async function main() {
     S = { schemaVersion: 1, phase: "search", running: true, cities, ids: ids.length === cities.length ? ids : [], parallel: Math.max(1, Math.min(10, o.parallel || 10)),
       startedAt: iso(now), searchUntil: iso(now + SEARCH_MAX_MS), endAt: iso(now + EVENT_MAX_MS), firstFoundAt: null, rotation: null, rotations: 0, emptyInRow: 0,
       scans: 0, lastScanAt: null, lastCount: 0, nextAt: null, nextWhat: "", nextRotationAt: null, stoppedAt: null, stopReason: "", log: [] };
-    log("Switched on for " + cities.join(" + "));
+    const until = Math.min(Date.parse(o.until) || 0, now + 120 * 60 * MIN);
+    if (until > now) Object.assign(S, { steady: true, searchUntil: iso(until), endAt: iso(until) });
+    log("Switched on for " + cities.join(" + ") + (S.steady ? ", every " + Math.round(SEARCH_EVERY_MS / MIN) + " min until " + S.endAt : ""));
     saveStatus(true);
   } else if (!S || S.phase === "stopped" || !S.running) { console.log("nothing running: nothing to do"); return; }
   else { log("New GitHub run takes over (" + S.phase + ")"); saveStatus(true); }
