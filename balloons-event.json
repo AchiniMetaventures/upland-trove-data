@@ -21,7 +21,7 @@
  "rotations": 0,
  "emptyInRow": 0,
  "scans": 2,
- "lastScanAt": "2026-12-26T11:08:45.123Z",
+ "lastScanAt": "2026-12-26T14:01:22.690Z",
  "lastCount": 15,
  "nextAt": "2026-12-26T14:01:00.000Z",
  "nextWhat": "Full scan, 1 min after the move",
@@ -36,19 +36,16 @@
   {
    "t": "2026-12-26T11:08:45.123Z",
    "m": "Scan 1: 15 found, list published"
+  },
+  {
+   "t": "2026-12-26T14:01:22.690Z",
+   "m": "Scan 2: 15 found, list published"
   }
  ],
  "steady": true,
- "updatedAt": "2026-12-26T14:01:21.483Z",
+ "updatedAt": "2026-12-26T14:01:22.690Z",
  "measureMaxMin": 75,
  "probeEverySec": 20,
- "scan": {
-  "why": "after the move",
-  "startedAt": "2026-12-26T14:01:00.005Z",
-  "part": "sheets",
-  "done": 12,
-  "total": 15,
-  "found": 15
- },
+ "scan": null,
  "nextFrom": "2026-12-26T11:08:46.386Z"
 }

@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "scannedAt": "2026-12-26T11:08:44.768Z",
- "checkedAt": "2026-12-26T11:08:44.768Z",
- "freshUntil": "2026-12-26T14:00:00.000Z",
+ "scannedAt": "2026-12-26T14:01:22.372Z",
+ "checkedAt": "2026-12-26T14:01:22.372Z",
+ "freshUntil": "2026-12-26T17:00:00.000Z",
  "complete": true,
  "zones": [
   [
@@ -300,29 +300,29 @@
    "name": "San Francisco",
    "balloons": [
     {
-     "propId": "79520666861216",
+     "propId": "79520784302518",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "2974 26TH AVE"
+     "address": "1 BRENTWOOD AVE"
     },
     {
-     "propId": "79529760112804",
+     "propId": "79520968851222",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "57 SANTA RITA AVE"
+     "address": "2960 22ND AVE"
     },
     {
-     "propId": "79538635261602",
+     "propId": "79521069515951",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "2900 18TH ST"
+     "address": "218 BOSWORTH ST"
     },
     {
-     "propId": "79545010603892",
+     "propId": "79537293082183",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "850 BRANNAN ST"
+     "address": "2220 KIRKHAM ST"
     },
     {
-     "propId": "79562777674799",
+     "propId": "79540346537082",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "115 MAGNOLIA ST"
+     "address": "295 SANCHEZ ST"
     }
    ]
   },
@@ -331,29 +331,29 @@
    "name": "Manhattan",
    "balloons": [
     {
-     "propId": "81375422939738",
+     "propId": "81414698400099",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "233 BROADWAY"
+     "address": "160 W END AVE"
     },
     {
-     "propId": "81378828712103",
+     "propId": "81417835740443",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "294 GRAND ST"
+     "address": "221 E 89TH ST"
     },
     {
-     "propId": "81411510729071",
+     "propId": "81427264532270",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "155 W 60TH ST"
+     "address": "739 WEST END AVENUE"
     },
     {
-     "propId": "81436810768484",
+     "propId": "81433052672929",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "3041 BROADWAY"
+     "address": "230 E 128TH ST"
     },
     {
-     "propId": "81445434257875",
+     "propId": "81435183378651",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "520 W 144TH ST"
+     "address": "90 MORNINGSIDE DR"
     }
    ]
   },
@@ -362,29 +362,29 @@
    "name": "London",
    "balloons": [
     {
-     "propId": "88089296858569",
+     "propId": "88097349917289",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "23 ARTILLERY ROW"
+     "address": "1 JERMYN ST"
     },
     {
-     "propId": "88097316362422",
+     "propId": "88098222333528",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "47 MOUNT ST"
+     "address": "25A DOWGATE HILL"
     },
     {
-     "propId": "88097651907227",
+     "propId": "88098876644467",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "39 COVENTRY ST"
+     "address": "3D MIDDLE TEMPLE LN"
     },
     {
-     "propId": "88098608206547",
+     "propId": "88104245350943",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "2 BRAMLEY RD"
+     "address": "1A NURSERY LN"
     },
     {
-     "propId": "88100353039936",
+     "propId": "88105386202323",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "27 OLD JEWRY"
+     "address": "4 ADMIRAL WALK"
     }
    ]
   }
