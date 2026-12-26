@@ -1,0 +1,372 @@
+{
+ "schemaVersion": 1,
+ "scannedAt": "2026-11-30T23:36:29.053Z",
+ "checkedAt": "2026-11-30T23:36:29.058Z",
+ "freshUntil": "2026-12-01T01:06:29.058Z",
+ "complete": true,
+ "cities": [
+  {
+   "name": "Istanbul",
+   "balloons": [
+    {
+     "propId": "81558750447907",
+     "model": "cars/1/443/531/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81558532344070",
+     "model": "cars/1/444/532/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81556703626644",
+     "model": "cars/1/462/556/lods/0/model.gltf",
+     "address": "YENIKAPI KUMSALI SOKAK 64A"
+    },
+    {
+     "propId": "81557911586350",
+     "model": "cars/1/463/557/lods/0/model.gltf",
+     "address": "GAZI MUSTAFA KEMAL PASA CADDE 5A"
+    },
+    {
+     "propId": "81559555752855",
+     "model": "cars/1/463/557/lods/0/model.gltf",
+     "address": "VANI DERGAHI SOKAK 10"
+    },
+    {
+     "propId": "81567843698179",
+     "model": "cars/1/463/557/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81567994693116",
+     "model": "cars/1/465/559/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81559119546052",
+     "model": "cars/1/466/560/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81568078579211",
+     "model": "cars/1/486/590/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81559538976737",
+     "model": "cars/1/486/590/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81561686459523",
+     "model": "cars/1/488/592/lods/1/model.gltf",
+     "address": "VELET CELEBI SOKAK 15"
+    },
+    {
+     "propId": "81559387981851",
+     "model": "cars/1/489/593/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81562944750932",
+     "model": "cars/1/489/593/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81560981817416",
+     "model": "cars/110/537/641/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81560344282787",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81560998594657",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81561954894814",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81562424657847",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81562709869914",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81563078969338",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81563112523131",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81563179632648",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81563498399737",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81564387590807",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81564639250046",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81564991571686",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81567390713359",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81567994692935",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81572054779528",
+     "model": "cars/119/581/685/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81560109400610",
+     "model": "cars/119/581/685/lods/1/model.gltf",
+     "address": "YENI CIFTLIK YOLU SOKAK 10"
+    },
+    {
+     "propId": "81560981817431",
+     "model": "cars/119/581/685/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81560981817434",
+     "model": "cars/119/581/685/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81562072335885",
+     "model": "cars/119/581/685/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81563246741521",
+     "model": "cars/119/581/685/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81563414513665",
+     "model": "cars/119/581/685/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81563498399731",
+     "model": "cars/119/581/685/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81563817166136",
+     "model": "cars/119/581/685/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81564337259808",
+     "model": "cars/119/581/685/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81564588917717",
+     "model": "cars/119/581/685/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81564756690552",
+     "model": "cars/119/581/685/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81565293561401",
+     "model": "cars/119/581/685/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81560361060038",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81560361060041",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81560981817421",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81561015371304",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81561820677095",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81562961528826",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81563179632634",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81563297073145",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81563330627578",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81564840576635",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81565377447473",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81565427779221",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81567273272879",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81567592039971",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81567709480449",
+     "model": "cars/119/581/685/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81563078969632",
+     "model": "cars/129/631/737/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81559253763674",
+     "model": "cars/14/66/116/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81558247131499",
+     "model": "cars/3/96/147/lods/0/model.gltf",
+     "address": "ISHAK PASA CADDE 22"
+    },
+    {
+     "propId": "81563515176979",
+     "model": "cars/38/140/214/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81564236596636",
+     "model": "cars/38/412/495/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81561082480654",
+     "model": "cars/58/187/270/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81563850721271",
+     "model": "cars/68/275/358/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81562592430228",
+     "model": "cars/68/275/358/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81567675925795",
+     "model": "cars/72/281/364/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81560864376424",
+     "model": "cars/75/428/511/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81562944751571",
+     "model": "cars/75/428/511/lods/0/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81558482011918",
+     "model": "cars/75/454/543/lods/1/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81566484743861",
+     "model": "cars/83/375/458/lods/2/model.gltf",
+     "address": ""
+    },
+    {
+     "propId": "81564656026269",
+     "model": "cars/93/437/522/lods/1/model.gltf",
+     "address": ""
+    }
+   ]
+  },
+  {
+   "name": "Miami",
+   "balloons": []
+  },
+  {
+   "name": "Miami Beach",
+   "balloons": []
+  }
+ ]
+}

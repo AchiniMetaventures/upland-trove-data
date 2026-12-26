@@ -1,0 +1,39 @@
+{
+ "schemaVersion": 1,
+ "phase": "search",
+ "running": true,
+ "cities": [
+  "San Francisco",
+  "Manhattan",
+  "London"
+ ],
+ "ids": [
+  "1",
+  "3",
+  "59"
+ ],
+ "parallel": 10,
+ "startedAt": "2026-12-26T11:08:24.545Z",
+ "searchUntil": "2026-12-28T17:00:00.000Z",
+ "endAt": "2026-12-28T17:00:00.000Z",
+ "firstFoundAt": null,
+ "rotation": null,
+ "rotations": 0,
+ "emptyInRow": 0,
+ "scans": 0,
+ "lastScanAt": null,
+ "lastCount": 0,
+ "nextAt": null,
+ "nextWhat": "",
+ "nextRotationAt": null,
+ "stoppedAt": null,
+ "stopReason": "",
+ "log": [
+  {
+   "t": "2026-12-26T11:08:24.617Z",
+   "m": "Switched on for San Francisco + Manhattan + London, 1 min after every move until 2026-12-28T17:00:00.000Z"
+  }
+ ],
+ "steady": true,
+ "updatedAt": "2026-12-26T11:08:24.618Z"
+}
