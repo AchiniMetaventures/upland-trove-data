@@ -40,236 +40,236 @@
     "albuquerque": {
       "name": "Albuquerque",
       "file": "uppies/albuquerque.json",
-      "scannedAt": "2026-12-25T17:23:46.552Z",
+      "scannedAt": "2026-12-26T02:39:24.416Z",
       "count": 0,
       "minLevel": 7,
       "bytes": 153,
-      "sha256": "4816182f0e01e353101c4e9df87b406aeae43f9c08416daf0fed2c9be78d7697"
+      "sha256": "9cc117e023b08f92975da6ced0807a169a8da1429a3b1e5ed50fb3fd44b13e72"
     },
     "amsterdam": {
       "name": "Amsterdam",
       "file": "uppies/amsterdam.json",
-      "scannedAt": "2026-12-25T17:23:49.542Z",
+      "scannedAt": "2026-12-26T02:39:27.032Z",
       "count": 1,
       "minLevel": 7,
       "bytes": 345,
-      "sha256": "585aef68a7f262fcb3f1d08bf8fa0bae451d76d921b304e3eebfe7918d982e8b"
+      "sha256": "c9b890833fee0771306e73e71f40da3d4876d056019a15660f816f019424e014"
     },
     "arlington": {
       "name": "Arlington",
       "file": "uppies/arlington.json",
-      "scannedAt": "2026-12-25T17:23:56.937Z",
+      "scannedAt": "2026-12-26T02:39:35.135Z",
       "count": 2,
       "minLevel": 7,
       "bytes": 539,
-      "sha256": "da91912ad6a7f991b3c76c49942cd45ca8bb4e4a0445796d1115a42182d0b601"
+      "sha256": "10a5256a3c91954d2772324701cf624c2cd90a56b03413b19b356759bb9a9dbd"
     },
     "bakersfield": {
       "name": "Bakersfield",
       "file": "uppies/bakersfield.json",
-      "scannedAt": "2026-12-25T17:24:18.801Z",
+      "scannedAt": "2026-12-26T02:39:58.249Z",
       "count": 21,
       "minLevel": 7,
       "bytes": 4255,
-      "sha256": "586d3f77cb1a584f32524727596953835c42f70b41f9c97e62725c7a91193a5a"
+      "sha256": "1027fd12a8dbf308e51e12c1bccb07949d2a4f93d875d45c9675ce669706eb3e"
     },
     "berlin": {
       "name": "Berlin",
       "file": "uppies/berlin.json",
-      "scannedAt": "2026-12-25T17:24:25.319Z",
+      "scannedAt": "2026-12-26T02:40:04.385Z",
       "count": 6,
       "minLevel": 7,
       "bytes": 1330,
-      "sha256": "9863d4bb4cf759f0e97a4e97fb1eac1605dc58b08799b17b485ec0c4d50e0ab3"
+      "sha256": "88014d0d36570f7fad2698093158cfdb6ce576f9762f3fde8e61d4b9137ee2d4"
     },
     "bermuda": {
       "name": "Bermuda",
       "file": "uppies/bermuda.json",
-      "scannedAt": "2026-12-25T17:24:30.849Z",
+      "scannedAt": "2026-12-26T02:40:10.636Z",
       "count": 1,
       "minLevel": 7,
       "bytes": 355,
-      "sha256": "a315f28f4fd70d4c80e898e479f1b33497f6a2f68b8a07b393a04c799048399f"
+      "sha256": "4b40f00dbcacb511e84073a1ac527d9ac61bc638200f875531cbb40f82bf4dd8"
     },
     "birmingham": {
       "name": "Birmingham",
       "file": "uppies/birmingham.json",
-      "scannedAt": "2026-12-25T17:24:34.351Z",
+      "scannedAt": "2026-12-26T02:40:13.379Z",
       "count": 1,
       "minLevel": 7,
       "bytes": 343,
-      "sha256": "74cbf1a22355f36401a933f34fca7cf67c99a824982567e9bb86747cd00eb7e8"
+      "sha256": "477e16e763d797105db8b8469077818e08359af1ea0501b1f86994b8be6a0553"
     },
     "bronx": {
       "name": "Bronx",
       "file": "uppies/bronx.json",
-      "scannedAt": "2026-12-25T17:24:44.831Z",
-      "count": 5,
+      "scannedAt": "2026-12-26T02:40:24.013Z",
+      "count": 4,
       "minLevel": 7,
-      "bytes": 1116,
-      "sha256": "a8d5a38cddb90496c519b8cd1c2eadc7020387203f28eee9eb663df1ae2ef698"
+      "bytes": 917,
+      "sha256": "d13665d822b465ad38733f86ac4415127878269245c676faff0b88cfd48f19be"
     },
     "brooklyn": {
       "name": "Brooklyn",
       "file": "uppies/brooklyn.json",
-      "scannedAt": "2026-12-25T17:25:04.134Z",
+      "scannedAt": "2026-12-26T02:40:43.030Z",
       "count": 12,
       "minLevel": 7,
       "bytes": 2477,
-      "sha256": "d3e4c108810b863d7c8011f8316e839a3edbba06596d75818e523191608608c7"
+      "sha256": "6f79de44aa36c08ce6d5be7ea06313088f0c733236e8ee839b9b76b11cbf5da1"
     },
     "buenos-aires": {
       "name": "Buenos Aires",
       "file": "uppies/buenos-aires.json",
-      "scannedAt": "2026-12-25T17:25:13.980Z",
+      "scannedAt": "2026-12-26T02:40:52.044Z",
       "count": 1,
       "minLevel": 7,
       "bytes": 360,
-      "sha256": "28a7b16d10287fc3429eb8cd9253215b20d1a5c9cb17ea312c5bb9014d19c507"
+      "sha256": "8d159b8d5e7e39c51cb98eb182c13816e7020a46a3f1069831972a346e7ef1d4"
     },
     "cape-town": {
       "name": "Cape Town",
       "file": "uppies/cape-town.json",
-      "scannedAt": "2026-12-25T17:25:25.102Z",
-      "count": 2,
+      "scannedAt": "2026-12-26T02:41:02.928Z",
+      "count": 1,
       "minLevel": 7,
-      "bytes": 536,
-      "sha256": "d12816827b95072c73baf3fcfb57ea9b2dd15c52c3cff6424cb074f0d023b5a9"
+      "bytes": 344,
+      "sha256": "d39e928f94d148ad2ba7c6758c7a5472317289fc942bd0a9b954fbb61b99e4e5"
     },
     "chicago": {
       "name": "Chicago",
       "file": "uppies/chicago.json",
-      "scannedAt": "2026-12-25T17:26:05.667Z",
+      "scannedAt": "2026-12-26T02:41:44.539Z",
       "count": 11,
       "minLevel": 7,
       "bytes": 2314,
-      "sha256": "b1df8df0b2df26f6f0f411ad1b42cf8f6a41ff7535e36889e4a5a0ec8103c9f6"
+      "sha256": "94e1a7111297aa1efa9e12c7d7e6936a121dfc0e367f71adab8c21239b798627"
     },
     "cleveland": {
       "name": "Cleveland",
       "file": "uppies/cleveland.json",
-      "scannedAt": "2026-12-25T17:26:18.991Z",
+      "scannedAt": "2026-12-26T02:41:56.314Z",
       "count": 2,
       "minLevel": 7,
       "bytes": 546,
-      "sha256": "15bfb3dc07917182227bad72ca24d7a79f628462615af71e80496a71cd588309"
+      "sha256": "68b4b8a28260a62c292925d090ee4f5567699739d0497de84868530309108e15"
     },
     "dallas": {
       "name": "Dallas",
       "file": "uppies/dallas.json",
-      "scannedAt": "2026-12-25T17:26:40.764Z",
+      "scannedAt": "2026-12-26T02:42:16.309Z",
       "count": 5,
       "minLevel": 7,
       "bytes": 1129,
-      "sha256": "205bd51f88dee2de9e699a33f1620f8f9676881cf994258262d832dbce7383b6"
+      "sha256": "e38b0ce39d32ff76c035426473f91344f4c429e6572a533917523add1393818b"
     },
     "detroit": {
       "name": "Detroit",
       "file": "uppies/detroit.json",
-      "scannedAt": "2026-12-25T17:27:26.616Z",
+      "scannedAt": "2026-12-26T02:43:03.059Z",
       "count": 7,
       "minLevel": 7,
       "bytes": 1525,
-      "sha256": "ca74029ce4bb9ef3f96ad071a132f4ff7df5558c8dd1844b8900d301a48dc1dd"
+      "sha256": "7d5f2ef8ab37abc6df8dfdbad6a56637316adcb0d924df55589c2a1dbe063757"
     },
     "florence": {
       "name": "Florence",
       "file": "uppies/florence.json",
-      "scannedAt": "2026-12-25T17:27:35.431Z",
+      "scannedAt": "2026-12-26T02:43:16.193Z",
       "count": 1,
       "minLevel": 7,
       "bytes": 345,
-      "sha256": "e5911977051fbaa3ea8915e6beb90db6baba05e5245db94d4ddd62fec8343c1c"
+      "sha256": "3e2353b14638643f3c79551db4847153d97144a464c325fb2edb15dfd7913efc"
     },
     "frederick": {
       "name": "Frederick",
       "file": "uppies/frederick.json",
-      "scannedAt": "2026-12-25T17:27:42.046Z",
+      "scannedAt": "2026-12-26T02:43:27.394Z",
       "count": 0,
       "minLevel": 7,
       "bytes": 155,
-      "sha256": "4929e564e61c9574a965a81f31e5a16a2d808d988f31f3585f8a81998027ce8e"
+      "sha256": "e9978b280c29ecc40dfef8af668fbe2e8d97dc1d31e3ee4ab0dab08aefb75258"
     },
     "fresno": {
       "name": "Fresno",
       "file": "uppies/fresno.json",
-      "scannedAt": "2026-12-25T17:28:08.047Z",
+      "scannedAt": "2026-12-26T02:43:53.532Z",
       "count": 1,
       "minLevel": 7,
       "bytes": 348,
-      "sha256": "2f0b7d60fa053746f62e8c12d5b76f97646b373722c2483338329ff8b9186a81"
+      "sha256": "321a500c1005de802dba57b4c2930a72f9c43695cf312a299f19c15896a4ff1c"
     },
     "hong-kong": {
       "name": "Hong Kong",
       "file": "uppies/hong-kong.json",
-      "scannedAt": "2026-12-25T17:28:14.935Z",
+      "scannedAt": "2026-12-26T02:44:01.277Z",
       "count": 1,
       "minLevel": 7,
       "bytes": 357,
-      "sha256": "15170f60105e1e9e35bbb9707b90999ad18d8397547299687096464d8e8af84c"
+      "sha256": "66d60b9149f3f9ecd370e9fd3e8793c938df9e2d06777c9c4b226d445357de54"
     },
     "istanbul": {
       "name": "Istanbul",
       "file": "uppies/istanbul.json",
-      "scannedAt": "2026-12-25T17:28:20.934Z",
+      "scannedAt": "2026-12-26T02:44:06.777Z",
       "count": 0,
       "minLevel": 7,
       "bytes": 153,
-      "sha256": "caa3836917d8a8848a37d7cac69c5da6cb3dec753ed1d1d79c88f034f3f03358"
+      "sha256": "4bb9736838f663755953c67ae731eae5c6b4456512f7001a381eee6591d33656"
     },
     "kansas-city": {
       "name": "Kansas City",
       "file": "uppies/kansas-city.json",
-      "scannedAt": "2026-12-25T17:29:02.736Z",
-      "count": 5,
+      "scannedAt": "2026-12-26T02:44:48.388Z",
+      "count": 4,
       "minLevel": 7,
-      "bytes": 1135,
-      "sha256": "314f0409aabf89b82df87839560da9ce212838f1dc136931a177516409e901a6"
+      "bytes": 941,
+      "sha256": "3bc0a0dfac16958cd155dc160aa43289ecd7a5dfac6a6377b0ea2de53ea2771c"
     },
     "las-vegas": {
       "name": "Las Vegas",
       "file": "uppies/las-vegas.json",
-      "scannedAt": "2026-12-25T17:29:40.493Z",
+      "scannedAt": "2026-12-26T02:45:32.190Z",
       "count": 25,
       "minLevel": 7,
       "bytes": 5076,
-      "sha256": "59886f695a34acbc2408e4a9b1abbdacad0735ed68813c7ca294a31aec7fc883"
+      "sha256": "29651ef7a06b96e67146225d98504762c599b72e6cd76ce4d307d22353879cdf"
     },
     "london": {
       "name": "London",
       "file": "uppies/london.json",
-      "scannedAt": "2026-12-25T17:29:50.044Z",
+      "scannedAt": "2026-12-26T02:45:41.183Z",
       "count": 9,
       "minLevel": 7,
       "bytes": 1872,
-      "sha256": "e41c33d65700ff488e5ea0ae9125bfa1467aa00689c9fae6bc9e1affe7d57435"
+      "sha256": "c9f1e52e38e169adb8d05cb0b86343fe3c19a8fab542a063feb138fc3f460074"
     },
     "los-angeles": {
       "name": "Los Angeles",
       "file": "uppies/los-angeles.json",
-      "scannedAt": "2026-12-25T17:31:31.204Z",
-      "count": 85,
+      "scannedAt": "2026-12-26T02:47:30.539Z",
+      "count": 86,
       "minLevel": 7,
-      "bytes": 16938,
-      "sha256": "cac2a9e39a2dd27bce49c8a8770c704b9c429bcf0f1c63da268a6753c8af676d"
+      "bytes": 17134,
+      "sha256": "309992e1fed981e26a1770e44454fd9533091e5a5f0ebca08349d4bb8d338ea3"
     },
     "madrid": {
       "name": "Madrid",
       "file": "uppies/madrid.json",
-      "scannedAt": "2026-12-25T17:31:35.572Z",
+      "scannedAt": "2026-12-26T02:47:35.022Z",
       "count": 2,
       "minLevel": 7,
       "bytes": 560,
-      "sha256": "388f6be05f16041c2ef4bdf6e9de4aafbc86cb9ac32a935ed863e585a9389fe4"
+      "sha256": "4a6c8611a44b7e4a70844b330bfb1cb7a193724fc0c579659101f567662baa68"
     },
     "manhattan": {
       "name": "Manhattan",
       "file": "uppies/manhattan.json",
-      "scannedAt": "2026-12-25T17:31:44.352Z",
+      "scannedAt": "2026-12-26T02:47:42.916Z",
       "count": 9,
       "minLevel": 7,
       "bytes": 1878,
-      "sha256": "d3bbd8385474555738e422468abdb4244e55e092c0f41d6a7ec74be887f091e6"
+      "sha256": "964319621499ae4bbe96fb6c06db21c5c6d302c900cb9b4f0aac2560db961512"
     },
     "miami-beach": {
       "name": "Miami Beach",
@@ -283,11 +283,11 @@
     "miami": {
       "name": "Miami",
       "file": "uppies/miami.json",
-      "scannedAt": "2026-12-25T17:31:55.659Z",
+      "scannedAt": "2026-12-26T02:47:56.191Z",
       "count": 10,
       "minLevel": 7,
       "bytes": 2096,
-      "sha256": "58aaadbd5df0fe3d9147dff34ac01a7cce72fe2bd4b4985b772f618738790767"
+      "sha256": "50c4fadf224cfccf3143d72476749aaf870964f4a62a1b791f831a1279a95ad5"
     },
     "nashville": {
       "name": "Nashville",
