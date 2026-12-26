@@ -23,8 +23,8 @@
  "scans": 0,
  "lastScanAt": null,
  "lastCount": 0,
- "nextAt": null,
- "nextWhat": "",
+ "nextAt": "2026-12-26T11:08:25.774Z",
+ "nextWhat": "Full scan, 1 min after the move",
  "nextRotationAt": null,
  "stoppedAt": null,
  "stopReason": "",
@@ -35,5 +35,9 @@
   }
  ],
  "steady": true,
- "updatedAt": "2026-12-26T11:08:24.618Z"
+ "updatedAt": "2026-12-26T11:08:25.774Z",
+ "measureMaxMin": 75,
+ "probeEverySec": 20,
+ "scan": null,
+ "nextFrom": "2026-12-26T11:08:25.774Z"
 }
