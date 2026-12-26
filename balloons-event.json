@@ -16,13 +16,13 @@
  "startedAt": "2026-12-26T11:08:24.545Z",
  "searchUntil": "2026-12-28T17:00:00.000Z",
  "endAt": "2026-12-28T17:00:00.000Z",
- "firstFoundAt": null,
+ "firstFoundAt": "2026-12-26T11:08:45.123Z",
  "rotation": null,
  "rotations": 0,
  "emptyInRow": 0,
  "scans": 1,
- "lastScanAt": null,
- "lastCount": 0,
+ "lastScanAt": "2026-12-26T11:08:45.123Z",
+ "lastCount": 15,
  "nextAt": "2026-12-26T11:08:25.774Z",
  "nextWhat": "Full scan, 1 min after the move",
  "nextRotationAt": null,
@@ -32,19 +32,16 @@
   {
    "t": "2026-12-26T11:08:24.617Z",
    "m": "Switched on for San Francisco + Manhattan + London, 1 min after every move until 2026-12-28T17:00:00.000Z"
+  },
+  {
+   "t": "2026-12-26T11:08:45.123Z",
+   "m": "Scan 1: 15 found, list published"
   }
  ],
  "steady": true,
- "updatedAt": "2026-12-26T11:08:26.867Z",
+ "updatedAt": "2026-12-26T11:08:45.123Z",
  "measureMaxMin": 75,
  "probeEverySec": 20,
- "scan": {
-  "why": "after the move",
-  "startedAt": "2026-12-26T11:08:26.867Z",
-  "part": "zones",
-  "done": 0,
-  "total": 0,
-  "found": 0
- },
+ "scan": null,
  "nextFrom": "2026-12-26T11:08:25.774Z"
 }
