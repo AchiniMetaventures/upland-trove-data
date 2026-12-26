@@ -206,7 +206,8 @@ async function main() {
   const slots = (t) => { const d = new Date(t); d.setUTCMinutes(minute, 0, 0); const s = d.getTime(); const last = s <= t ? s : s - 3600000; return { last, next: last + 3600000 }; };
   const publish = () => { const cmd = process.env.BALLOON_PUBLISH; if (!cmd) return; try { execSync(cmd, { stdio: "inherit" }); } catch (e) { console.error("publish failed: " + e.message); } };
   const freshMin = Number(process.env.BALLOON_FRESH_MIN) || 0;   // the caller reads again after this many minutes
-  const freshUntil = (size) => new Date(freshMin ? Date.now() + freshMin * 60000 : o.cycle || o.now ? slots(Date.now()).next : Date.now() + (size ? FRESH_KNOWN_MIN : FRESH_EMPTY_MIN) * 60000).toISOString();
+  const freshAt = Date.parse(process.env.BALLOON_FRESH_UNTIL || "") || 0;   // the caller knows when the balloons move next
+  const freshUntil = (size) => new Date(freshAt > Date.now() ? freshAt : freshMin ? Date.now() + freshMin * 60000 : o.cycle || o.now ? slots(Date.now()).next : Date.now() + (size ? FRESH_KNOWN_MIN : FRESH_EMPTY_MIN) * 60000).toISOString();
 
   // a signal from the watcher goes ahead of a pause caused only by a missing answer, never of a refusal by Upland
   if (state.backoffUntil > Date.now() && !(o.now && state.backoffNetwork)) { console.log("paused until " + new Date(state.backoffUntil).toISOString() + ": nothing asked"); return; }

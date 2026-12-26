@@ -25,7 +25,7 @@ on:
         required: false
         default: ""
       until:
-        description: "Optional (start): end time such as 2026-12-28T17:00:00Z. The cities are then read every 10 min until then (Santa's sleigh)"
+        description: "Optional (start): end time such as 2026-12-28T17:00:00Z. The cities are then read 1 min after every move, every 3 hours, until then (Santa's sleighs)"
         required: false
         default: ""
       parallel:

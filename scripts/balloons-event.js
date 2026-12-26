@@ -11,7 +11,10 @@
 //   stopped  after two rotations in a row without any balloon, after 50 hours, or when the Lab switches it off.
 // Full reads are done by balloons-scan.js (signal mode): same zones, same 10 requests at a time, same stop at the first refusal.
 // Steady mode (start with --until "2026-12-28T17:00:00Z"): for objects that do not all move at the same minute (Santa's sleigh).
-//   the cities are read every 10 minutes until that time (5 days at most), with no rotation measure and no stop on an empty list.
+//   the cities are read until that time (5 days at most), with no rotation measure and no stop on an empty list.
+//   Santa's sleighs all move every 3 hours (02:00, 05:00... UTC): one full read 1 minute after every move. While the list has not
+//   changed yet, the old one stays published and the cities are read again (2, then 10 minutes later, 40 minutes at most).
+//   BALLOON_TURN_MIN=0 goes back to a read every 10 minutes.
 // A GitHub job lives 6 hours at most: after about 5 h 30 the robot starts its own next run (action "continue") and ends;
 // the new run takes over from balloons-event.json. A new start or a stop cancels the running robot (concurrency group).
 "use strict";
@@ -35,6 +38,9 @@ const MEASURE_GIVE_UP_MS = num("BALLOON_MEASURE_GIVE_UP_MS", 75 * MIN); // no ro
 const PROGRESS_EVERY_MS = num("BALLOON_PROGRESS_EVERY_MS", 20000);   // progress of a full read published at most this often
 const RELAY_AFTER_MS = num("BALLOON_RELAY_AFTER_MS", 330 * MIN);
 const RELAY_MIN_WAIT_MS = num("BALLOON_RELAY_MIN_WAIT_MS", 3 * MIN); // hand over only before a wait at least this long
+const TURN_MS = process.env.BALLOON_TURN_MIN === "0" ? 0 : num("BALLOON_TURN_MS", 180 * MIN);   // steady mode: time between two moves
+const TURN_OFFSET_MS = num("BALLOON_TURN_OFFSET_MS", 120 * MIN);  // a move at 02:00 UTC
+const AFTER_TURN_MS = num("BALLOON_AFTER_TURN_MS", MIN);          // the read comes this long after the move
 const EMPTY_STOP = 2;
 const PROBE_DEG = 0.0008;
 const LOG_KEEP = 80;
@@ -92,7 +98,7 @@ function countOf(list) { return list && Array.isArray(list.cities) ? list.cities
 /** One full read of the cities, published by balloons-scan.js. Returns { ok, count } (ok false: Upland refused or paused it).
  * While it reads, its progress (zones, then property sheets) is kept in S.scan and published every PROGRESS_EVERY_MS,
  * so the Lab can show "zone 32 of 57". */
-function fullRead(why) {
+function fullRead(why, freshUntil) {
   const before = liveList();
   const minute = S.rotation ? Math.floor(S.rotation.sec / 60) : 11;
   const args = ["scripts/balloons-scan.js", "--data", o.data, "--boxes", "balloons.json", "--now", "--cities", S.cities.join(","), "--parallel", String(S.parallel || 10), "--minute", String(minute || 11),
@@ -102,7 +108,7 @@ function fullRead(why) {
   saveStatus(true);
   let lastPub = Date.now(), buf = "";
   return new Promise((resolve) => {
-    const child = spawn(process.execPath, args, { stdio: ["ignore", "pipe", "inherit"], env: Object.assign({}, process.env, { BALLOON_PROGRESS: "1" }, S.steady ? { BALLOON_FRESH_MIN: String(Math.ceil(SEARCH_EVERY_MS / MIN) + 2) } : {}) });
+    const child = spawn(process.execPath, args, { stdio: ["ignore", "pipe", "inherit"], env: Object.assign({}, process.env, { BALLOON_PROGRESS: "1" }, freshUntil ? { BALLOON_FRESH_UNTIL: iso(freshUntil), BALLOON_PUBLISH: "" } : S.steady ? { BALLOON_FRESH_MIN: String(Math.ceil(SEARCH_EVERY_MS / MIN) + 2) } : {}) });
     child.stdout.on("data", (chunk) => {
       buf += chunk.toString();
       let i;
@@ -188,7 +194,43 @@ async function afterRefusal() {
   return waitUntil(until);
 }
 
+/* steady mode with a known rhythm: one read 1 minute after every move */
+const lastTurn = (t) => Math.floor((t - TURN_OFFSET_MS) / TURN_MS) * TURN_MS + TURN_OFFSET_MS;
+const idsOf = (list) => (list && list.cities || []).flatMap((c) => (c.balloons || []).map((b) => String(b.propId))).sort().join();
+async function phaseTurns() {
+  let tries = 0, again = 0;
+  for (;;) {
+    if (tooLate()) { stop("end of the event"); return; }
+    const last = Date.parse(S.lastScanAt || 0) || 0, turn = lastTurn(Date.now());
+    let due = again || (last < turn + AFTER_TURN_MS ? Math.max(Date.now(), turn + AFTER_TURN_MS) : turn + TURN_MS + AFTER_TURN_MS);
+    const end = Date.parse(S.endAt);
+    if (due >= end) { setNext(end, "End of the event"); saveStatus(true); if (await waitUntil(end)) stop("end of the event"); return; }
+    setNext(due, again ? "Next try: the sleighs had not moved yet" : "Full scan, 1 min after the move");
+    saveStatus(true);
+    if (!(await waitUntil(due))) return;
+    const before = liveList(), move = lastTurn(Date.now());
+    S.scans = (S.scans || 0) + 1;
+    const r = await fullRead("after the move", move + TURN_MS);
+    if (!r.ok) { if (!(await afterRefusal())) return; again = Date.now(); continue; }
+    const waited = Date.now() - move;
+    const same = !r.count || (before && Date.parse(before.scannedAt) < move && idsOf(before) === idsOf(liveList()));
+    if (same && waited < 40 * TURN_MS / 180) {   // not moved yet: the old list keeps its old time, so players see that a new one is due
+      if (before) writeJson(file("balloons-live.json"), before);
+      again = Date.now() + (++tries < 5 ? 2 : 10) * TURN_MS / 180;
+      log("Scan " + S.scans + ": " + (r.count ? "the sleighs have not moved yet" : "no sleigh") + ", trying again");
+      saveStatus(true);
+      continue;
+    }
+    tries = 0; again = 0;
+    S.lastScanAt = iso(); S.lastCount = r.count;
+    if (r.count > 0 && !S.firstFoundAt) S.firstFoundAt = iso();
+    log("Scan " + S.scans + ": " + r.count + " found, " + (same ? "same places as before" : "list published"));
+    saveStatus(true);
+  }
+}
+
 async function phaseSearch() {
+  if (S.steady && TURN_MS) return phaseTurns();
   for (;;) {
     if (tooLate()) { stop(S.steady ? "end of the event" : "50 hours reached"); return; }
     const last = Date.parse(S.lastScanAt || 0) || 0;
@@ -324,7 +366,7 @@ async function main() {
       scans: 0, lastScanAt: null, lastCount: 0, nextAt: null, nextWhat: "", nextRotationAt: null, stoppedAt: null, stopReason: "", log: [] };
     const until = Math.min(Date.parse(o.until) || 0, now + 120 * 60 * MIN);
     if (until > now) Object.assign(S, { steady: true, searchUntil: iso(until), endAt: iso(until) });
-    log("Switched on for " + cities.join(" + ") + (S.steady ? ", every " + Math.round(SEARCH_EVERY_MS / MIN) + " min until " + S.endAt : ""));
+    log("Switched on for " + cities.join(" + ") + (S.steady ? (TURN_MS ? ", 1 min after every move until " : ", every " + Math.round(SEARCH_EVERY_MS / MIN) + " min until ") + S.endAt : ""));
     saveStatus(true);
   } else if (!S || S.phase === "stopped" || !S.running) { console.log("nothing running: nothing to do"); return; }
   else { log("New GitHub run takes over (" + S.phase + ")"); saveStatus(true); }
