@@ -39,16 +39,16 @@
   }
  ],
  "steady": true,
- "updatedAt": "2026-12-26T14:01:00.005Z",
+ "updatedAt": "2026-12-26T14:01:21.483Z",
  "measureMaxMin": 75,
  "probeEverySec": 20,
  "scan": {
   "why": "after the move",
   "startedAt": "2026-12-26T14:01:00.005Z",
-  "part": "zones",
-  "done": 0,
-  "total": 0,
-  "found": 0
+  "part": "sheets",
+  "done": 12,
+  "total": 15,
+  "found": 15
  },
  "nextFrom": "2026-12-26T11:08:46.386Z"
 }
