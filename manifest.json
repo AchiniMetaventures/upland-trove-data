@@ -1056,9 +1056,17 @@
     }
   },
   "announcement": {
-    "id": "2026-12-24-2",
-    "text": "Santa is in town! See his sleighs in Find > Balloons: tick San Francisco, Manhattan or London. Updated every 10 minutes until Dec 28. Merry Christmas!",
-    "until": "2026-12-28T17:00:00Z"
+    "id": "2026-12-29-1",
+    "title": "Thank you for hunting Santa's sleighs with us!",
+    "text": "The event is over and Santa is back home. If you enjoyed finding his sleighs with Trove Toolbox, a short review on the Chrome Web Store would help a lot. Thank you all, and happy collecting!",
+    "until": "2027-01-05T17:00:00Z",
+    "buttons": [
+      {
+        "text": "Leave a review",
+        "style": "primary",
+        "url": "https://chromewebstore.google.com/detail/smart-address-clipboard-f/phncmkafgohmddffojpipndcflfclogm/reviews"
+      }
+    ]
   },
   "catalogVersion": 1,
   "extended": {
