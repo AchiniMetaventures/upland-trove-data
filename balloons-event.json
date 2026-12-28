@@ -23,8 +23,8 @@
  "scans": 21,
  "lastScanAt": "2026-12-28T14:01:24.621Z",
  "lastCount": 15,
- "nextAt": "2026-12-28T14:01:00.000Z",
- "nextWhat": "Full scan, 1 min after the move",
+ "nextAt": "2026-12-28T17:00:00.000Z",
+ "nextWhat": "End of the event",
  "nextRotationAt": null,
  "stoppedAt": null,
  "stopReason": "",
@@ -191,9 +191,9 @@
   }
  ],
  "steady": true,
- "updatedAt": "2026-12-28T14:01:24.621Z",
+ "updatedAt": "2026-12-28T14:01:26.129Z",
  "measureMaxMin": 75,
  "probeEverySec": 20,
  "scan": null,
- "nextFrom": "2026-12-28T12:44:16.049Z"
+ "nextFrom": "2026-12-28T14:01:26.129Z"
 }
