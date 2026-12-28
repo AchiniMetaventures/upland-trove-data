@@ -20,7 +20,7 @@
  "rotation": null,
  "rotations": 0,
  "emptyInRow": 0,
- "scans": 20,
+ "scans": 21,
  "lastScanAt": "2026-12-28T11:05:52.056Z",
  "lastCount": 15,
  "nextAt": "2026-12-28T14:01:00.000Z",
@@ -187,9 +187,16 @@
   }
  ],
  "steady": true,
- "updatedAt": "2026-12-28T12:44:16.049Z",
+ "updatedAt": "2026-12-28T14:01:00.040Z",
  "measureMaxMin": 75,
  "probeEverySec": 20,
- "scan": null,
+ "scan": {
+  "why": "after the move",
+  "startedAt": "2026-12-28T14:01:00.040Z",
+  "part": "zones",
+  "done": 0,
+  "total": 0,
+  "found": 0
+ },
  "nextFrom": "2026-12-28T12:44:16.049Z"
 }
