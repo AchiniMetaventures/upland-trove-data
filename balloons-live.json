@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "scannedAt": "2026-12-28T11:05:51.736Z",
- "checkedAt": "2026-12-28T11:05:51.736Z",
- "freshUntil": "2026-12-28T14:00:00.000Z",
+ "scannedAt": "2026-12-28T14:01:24.263Z",
+ "checkedAt": "2026-12-28T14:01:24.263Z",
+ "freshUntil": "2026-12-28T17:00:00.000Z",
  "complete": true,
  "zones": [
   [
@@ -300,29 +300,29 @@
    "name": "San Francisco",
    "balloons": [
     {
-     "propId": "79524139746884",
+     "propId": "79517227534339",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "704 CORTLAND AVE"
+     "address": "175 FRIDA KAHLO WAY"
     },
     {
-     "propId": "79530380870304",
+     "propId": "79520197102942",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "221 GLENVIEW DR"
+     "address": "131 HALE ST"
     },
     {
-     "propId": "79534843608515",
+     "propId": "79529139357064",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "1696 31ST AVE"
+     "address": "3555 CESAR CHAVEZ ST"
     },
     {
-     "propId": "79541202176011",
+     "propId": "79530733191661",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "115 WISCONSIN ST"
+     "address": "172 DELLBROOK AVE"
     },
     {
-     "propId": "79555345366714",
+     "propId": "79561351612468",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "1750D LINCOLN BLVD"
+     "address": "45 THE EMBARCADERO"
     }
    ]
   },
@@ -331,29 +331,29 @@
    "name": "Manhattan",
    "balloons": [
     {
-     "propId": "81374550524691",
+     "propId": "81400756533240",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "411 PEARL ST"
+     "address": "395 9TH AVE"
     },
     {
-     "propId": "81394767067067",
+     "propId": "81409128364870",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "300 W 20TH ST"
+     "address": "57 E 64TH ST"
     },
     {
-     "propId": "81425251267287",
+     "propId": "81419362463367",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "317 E 109TH ST"
+     "address": "207 W 78TH ST"
     },
     {
-     "propId": "81445568475739",
+     "propId": "81428556378843",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "723 SAINT NICHOLAS AVE"
+     "address": "2119 3RD AVE"
     },
     {
-     "propId": "81452329693772",
+     "propId": "81435183379064",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "19 FT WASHINGTON AVENUE"
+     "address": "50 W 127TH ST"
     }
    ]
   },
@@ -362,29 +362,29 @@
    "name": "London",
    "balloons": [
     {
-     "propId": "88088676100060",
+     "propId": "88086008523126",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "18 PEMBROKE GARDENS"
+     "address": "10 BINA GARDENS"
     },
     {
-     "propId": "88091846995047",
+     "propId": "88091846995522",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "13 GROSVENOR PL"
+     "address": "6 LEWISHAM ST"
     },
     {
-     "propId": "88092098653765",
+     "propId": "88096813047550",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "1 BIRDCAGE WALK"
+     "address": "1 SWAN LN"
     },
     {
-     "propId": "88097937120856",
+     "propId": "88098557876960",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "301A UPPER THAMES ST"
+     "address": "43C CHARING CROSS RD"
     },
     {
-     "propId": "88099329628875",
+     "propId": "88104832554626",
      "model": "3d-models/floating/santa_sleigh/sleigh.gltf",
-     "address": "130A SHAFTESBURY AVE"
+     "address": "57B ST MARY'S MANSIONS"
     }
    ]
   }
