@@ -3,7 +3,7 @@
 // Only the cities that the Uppies scan does not cover are read here.
 //
 //   PLACES_RAW=<dir> node scripts/uppies-scan.js ...      writes <dir>/<city>.json, one per city read in full
-//   node scripts/places.js --raw <dir> --out <dir> [--extra no] [--reads 900] [--check 120] [--only "Miami,Paris"]
+//   node scripts/places.js --raw <dir> --out <dir> [--extra no] [--reads 2000] [--check 120] [--only "Miami,Paris"]
 //   node scripts/places.js --selftest
 //
 // Output (branch "places", never on main: the published versions of the extension do not read it):
@@ -40,6 +40,12 @@ const keyOf = (p) => String(p).replace(/^\/?3d-models\//, "").replace(/[_-]?lod[
 const speciesOf = (p) => (String(p).split("/")[1] || "").replace(/_Phase\d+_.*$/, "").replace(/_/g, " ").trim().slice(0, 60);
 const num = (v) => (Number.isFinite(Number(v)) ? Number(v) : 0);
 const propsOf = (answer) => (Array.isArray(answer) ? answer : answer && Array.isArray(answer.properties) ? answer.properties : null);
+
+/** The owner of a property asked not to be listed (or must not be): its address is never published. */
+function never(prop) {
+  const o = prop && prop.owner;
+  return [prop && prop.owner_username, o && typeof o === "object" ? o.username || o.name : o].some((v) => NEVER.test(String(v == null ? "" : v).trim()));
+}
 
 // ---------- collector: fed with the map answers, one city at a time ----------
 
@@ -235,7 +241,9 @@ async function build(o) {
   if (!Object.keys(raws).length) throw failure || new Error("no city to build");
 
   // 2. what has to be read: names not known yet, addresses not known yet, then the control
-  const cityOf = (id) => (addr[id] ? addr[id][1] : "");
+  // an address of the plant lists was never checked (owner, city): it counts as unknown until the page of the property is read here
+  const sure = (id) => Boolean(addr[id]) && (addr[id][2] > 0 || Boolean(pub.known[id] && !pub.known[id].guess));
+  const cityOf = (id) => (sure(id) ? addr[id][1] : "");
   const place = {}; // id -> record, wherever it was seen
   for (const r of Object.values(raws)) for (const [id, p] of Object.entries(r.props)) { const q = place[id]; if (!q || p.s.length + plantsIn(p) > q.s.length + plantsIn(q)) place[id] = p; }
   const picked = {};
@@ -246,13 +254,12 @@ async function build(o) {
     reads++;
     const data = await get("/api/properties/" + id);
     const prop = data && (data.property || data);
-    if (!prop || String(prop.prop_id) !== String(id)) { if (addr[id]) addr[id][2] = day; return; }
-    const owner = [prop.owner_username, prop.owner && typeof prop.owner === "object" ? prop.owner.username : prop.owner].map((v) => String(v == null ? "" : v).trim());
-    if (owner.some((n) => NEVER.test(n))) { if (!skip[hidden(id)]) removed++; skip[hidden(id)] = day; return; }
+    if (!prop || String(prop.prop_id) !== String(id)) { skip[hidden(id)] = day; return; } // the page does not exist: looked at again in 60 days
+    if (never(prop)) { if (!skip[hidden(id)]) removed++; skip[hidden(id)] = day; return; }
     delete skip[hidden(id)];
     const c = prop.city && typeof prop.city === "object" ? prop.city.name : prop.city || prop.city_name;
     const a = clean(prop.full_address, 120), s = slug(c || "");
-    if (a) { if (!addr[id]) added++; addr[id] = [a, s || cityOf(id), day]; }
+    if (a) { if (!sure(id)) added++; addr[id] = [a, s || cityOf(id), day]; }
     const real = new Map((Array.isArray(prop.buildings) ? prop.buildings : prop.building ? [prop.building] : []).filter(Boolean).map((b) => [String(b.propModelID), clean(b.buildingName, 90)]));
     for (const x of (place[id] || { s: [] }).s) {
       const n = real.get(x[0]);
@@ -276,7 +283,7 @@ async function build(o) {
   pickAll();
   await learn();
   for (let round = 0; round < 4 && !failure && budget(); round++) { // a neighbour of the next city, once read, leaves its place to the following property
-    const lists = Object.values(picked).map((l) => l.filter((id) => !addr[id]));
+    const lists = Object.entries(picked).map(([s, l]) => [...new Set(l.concat((pub.lists[s] || []).filter((id) => raws[s].props[id])))].filter((id) => !sure(id) && !skip[hidden(id)]));
     const todo = [];
     for (let i = 0; lists.some((l) => i < l.length); i++) for (const l of lists) if (i < l.length) todo.push(l[i]); // the best of every city first
     const now = [...new Set(todo)].slice(0, budget());
@@ -285,7 +292,7 @@ async function build(o) {
     pickAll();
     await learn();
   }
-  const rotation = [...new Set([].concat(...Object.values(picked), ...Object.values(pub.lists)))].filter((id) => addr[id] && addr[id][2] < day && !skip[hidden(id)] && raws[cityOf(id)])
+  const rotation = [...new Set([].concat(...Object.values(picked), ...Object.values(pub.lists)))].filter((id) => sure(id) && addr[id][2] < day && !skip[hidden(id)] && raws[cityOf(id)])
     .sort((a, b) => addr[a][2] - addr[b][2] || (sha(a) < sha(b) ? -1 : 1)).slice(0, o.check);
   const before = [compared, wrong];
   trusted = Object.assign({}, names);
@@ -297,7 +304,7 @@ async function build(o) {
   const lines = [];
   for (const [s, r] of Object.entries(raws)) {
     const empty = new Set(r.empty || []);
-    const mine = (id) => addr[id] && cityOf(id) === s && !skip[hidden(id)];
+    const mine = (id) => sure(id) && cityOf(id) === s && !skip[hidden(id)];
     const ids = [...new Set(picked[s].concat((pub.lists[s] || []).filter((id) => r.props[id] || empty.has(id))))].filter(mine);
     const f = pack({ name: r.name, city: r.name.toUpperCase() }, ids.map((id) => [id, addr[id][0], r.props[id] || null]), names);
     if (!f.count) { delete index.cities[s]; continue; }
@@ -314,7 +321,7 @@ async function build(o) {
       if (!r) continue;
       const empty = new Set(r.empty || []);
       when[s] = r.scannedAt;
-      for (const [id] of list) if (addr[id] && !skip[hidden(id)] && (r.props[id] || empty.has(id))) rows.push([id, addr[id][0], r.props[id] || null, s]);
+      for (const [id] of list) if (sure(id) && !skip[hidden(id)] && (r.props[id] || empty.has(id))) rows.push([id, addr[id][0], r.props[id] || null, s]);
     }
     const f = pack({ name: "Base", city: "" }, rows, names);
     if (f.count) { writeWhole(path.join(o.out, "base.json"), f.text); index.base = { file: "base.json", count: f.count, bytes: Buffer.byteLength(f.text), sha256: sha(f.text), scannedAt: when }; }
@@ -322,7 +329,7 @@ async function build(o) {
   writeWhole(path.join(o.out, "state.json"), JSON.stringify({ names, addr, skip, seen }) + "\n");
   writeWhole(path.join(o.out, "index.json"), JSON.stringify(index) + "\n");
   console.log(lines.join("\n"));
-  const waiting = new Set([].concat(...Object.values(picked)).filter((id) => !addr[id])).size;
+  const waiting = new Set([].concat(...Object.values(picked)).filter((id) => !sure(id))).size;
   console.log("places: " + lines.length + " cities, " + requests + " requests (" + reads + " properties), " + learned + " new names, " + added + " new addresses, " + removed + " left out for good, " + waiting + " addresses for the next runs, control " + checked + " properties: " + (compared - before[0]) + " names compared, " + (wrong - before[1]) + " corrected");
   if (failure) { console.error("Stopped at the first refusal: " + failure.message + " (what was read is kept)"); }
 }
@@ -343,16 +350,17 @@ function selftest() {
   const f = JSON.parse(pack({ name: "T", city: "T" }, [["10001", "1 A ST", r.props["10001"]], ["10003", "3 A ST", null]], { "a/x": "Shop X", "a/y": "Shop Y" }).text);
   assert.deepStrictEqual(f.items, [["10001", "1 A ST", 1, 2, [0, 1, 12, 34, 1, 0, 12, 34], [0, 1]], ["10003", "3 A ST", 0, 0, [], []]]);
   assert.strictEqual(pack({}, [["10001", "1 A ST", r.props["10001"]]], { "a/x": "Shop X" }).unnamed, 1);
-  assert.ok(!NEVER.test("someone")); assert.ok(NEVER.source.length > 10);
+  assert.ok(!never({ owner_username: "someone" })); assert.ok(!never({})); assert.ok(never({ owner: { username: NEVER.source.split("|")[1] + "77" } }));
+  assert.ok(NEVER.source.length > 10);
   console.log("selftest ok");
 }
 
-module.exports = { hook };
+module.exports = { hook, never };
 if (require.main === module) {
-  const a = process.argv.slice(2), o = { raw: "", out: "", extra: true, reads: 900, check: 120, only: "" };
+  const a = process.argv.slice(2), o = { raw: "", out: "", extra: true, reads: 2000, check: 120, only: "" };
   if (a.includes("--selftest")) selftest();
   else {
-    for (let i = 0; i < a.length; i += 2) { const k = a[i].replace(/^--/, ""); o[k] = k === "extra" ? a[i + 1] !== "no" : k === "reads" || k === "check" ? Math.max(0, Math.min(3000, Number(a[i + 1]) || 0)) : a[i + 1]; }
+    for (let i = 0; i < a.length; i += 2) { const k = a[i].replace(/^--/, ""); o[k] = k === "extra" ? a[i + 1] !== "no" : k === "reads" || k === "check" ? Math.max(0, Math.min(8000, Number(a[i + 1]) || 0)) : a[i + 1]; }
     if (!o.raw || !o.out) { console.error("use --raw <dir> --out <dir>"); process.exit(1); }
     build(o).catch((e) => { console.error((e && e.message) || e); process.exit(1); });
   }

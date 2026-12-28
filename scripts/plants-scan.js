@@ -13,6 +13,7 @@
 const fs = require("fs");
 const path = require("path");
 const progress = require("./publish-progress");
+const { never } = require("./places");
 
 const API = process.env.UPLAND_API || "https://api.prod.upland.me";
 const GAP_MS = Number(process.env.PLANTS_GAP_MS) || 300;
@@ -118,13 +119,15 @@ async function scanCity(city, o) {
   const species = topOf(props, o.top);
   // second pass: the street address of each property of the lists (one public property read each, shared by every species)
   const ids = [...new Set([].concat(...Object.values(species)).map((e) => e[0]))];
-  const addr = {};
+  const addr = {}, hide = new Set();
   const third = await pool(ids, o.parallel, async (id) => {
     const data = await get("/api/properties/" + id);
     const prop = data && (data.property || data);
+    if (never(prop)) { hide.add(id); return; }
     const a = String((prop && prop.full_address) || "").replace(/[<>]/g, "").trim().slice(0, 120);
     if (a) addr[id] = a;
   });
+  for (const sp of Object.keys(species)) { species[sp] = species[sp].filter((e) => !hide.has(e[0])); if (!species[sp].length) delete species[sp]; }
   const file = { schema: 1, city: city.name, scannedAt: new Date().toISOString(), zones: zonesRead, properties: seen, species, addr };
   return third.failure ? { file, failure: third.failure } : { file };
 }

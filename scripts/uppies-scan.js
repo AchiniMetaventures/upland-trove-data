@@ -14,6 +14,7 @@
 const fs = require("fs");
 const path = require("path");
 const progress = require("./publish-progress");
+const { never } = require("./places");
 
 const API = process.env.UPLAND_API || "https://api.prod.upland.me";
 const GAP_MS = Number(process.env.UPPIES_GAP_MS) || 300;
@@ -104,16 +105,17 @@ async function scanCity(city, o) {
   const img = {};
   for (const p of sorted) if (p.img) img[p.id] = p.img;
   // second pass: the street address and the visit price of each property found (one public property read each)
-  const addr = {}, price = {};
+  const addr = {}, price = {}, hide = new Set();
   const third = await pool(items.map((e) => e[0]), o.parallel, async (id) => {
     const data = await get("/api/properties/" + id);
     const prop = data && (data.property || data);
+    if (never(prop)) { hide.add(id); delete img[id]; return; }
     const a = String((prop && prop.full_address) || "").replace(/[<>]/g, "").trim().slice(0, 120);
     if (a) addr[id] = a;
     const tp = prop && prop.teleport_price;
     if (tp !== null && tp !== undefined && tp !== "" && Number.isFinite(Number(tp)) && Number(tp) >= 0) price[id] = Math.round(Number(tp) * 100) / 100;
   });
-  const file = { schema: 2, city: city.name, scannedAt: new Date().toISOString(), zones: zonesRead, properties: seen, minLevel: o.minLevel, items, addr, price, img };
+  const file = { schema: 2, city: city.name, scannedAt: new Date().toISOString(), zones: zonesRead, properties: seen, minLevel: o.minLevel, items: items.filter((e) => !hide.has(e[0])), addr, price, img };
   return third.failure ? { file, failure: third.failure } : { file };
 }
 
