@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "phase": "search",
- "running": true,
+ "phase": "stopped",
+ "running": false,
  "cities": [
   "San Francisco",
   "Manhattan",
@@ -23,11 +23,11 @@
  "scans": 21,
  "lastScanAt": "2026-12-28T14:01:24.621Z",
  "lastCount": 15,
- "nextAt": "2026-12-28T17:00:00.000Z",
- "nextWhat": "End of the event",
+ "nextAt": null,
+ "nextWhat": "",
  "nextRotationAt": null,
- "stoppedAt": null,
- "stopReason": "",
+ "stoppedAt": "2026-12-28T17:00:00.018Z",
+ "stopReason": "end of the event",
  "log": [
   {
    "t": "2026-12-26T11:08:24.617Z",
@@ -188,10 +188,14 @@
   {
    "t": "2026-12-28T14:01:24.621Z",
    "m": "Scan 21: 15 found, list published"
+  },
+  {
+   "t": "2026-12-28T17:00:00.018Z",
+   "m": "Stopped: end of the event"
   }
  ],
  "steady": true,
- "updatedAt": "2026-12-28T14:01:26.129Z",
+ "updatedAt": "2026-12-28T17:00:00.018Z",
  "measureMaxMin": 75,
  "probeEverySec": 20,
  "scan": null,
