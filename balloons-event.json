@@ -1,0 +1,195 @@
+{
+ "schemaVersion": 1,
+ "phase": "search",
+ "running": true,
+ "cities": [
+  "San Francisco",
+  "Manhattan",
+  "London"
+ ],
+ "ids": [
+  "1",
+  "3",
+  "59"
+ ],
+ "parallel": 10,
+ "startedAt": "2026-12-26T11:08:24.545Z",
+ "searchUntil": "2026-12-28T17:00:00.000Z",
+ "endAt": "2026-12-28T17:00:00.000Z",
+ "firstFoundAt": "2026-12-26T11:08:45.123Z",
+ "rotation": null,
+ "rotations": 0,
+ "emptyInRow": 0,
+ "scans": 20,
+ "lastScanAt": "2026-12-28T11:05:52.056Z",
+ "lastCount": 15,
+ "nextAt": "2026-12-28T14:01:00.000Z",
+ "nextWhat": "Full scan, 1 min after the move",
+ "nextRotationAt": null,
+ "stoppedAt": null,
+ "stopReason": "",
+ "log": [
+  {
+   "t": "2026-12-26T11:08:24.617Z",
+   "m": "Switched on for San Francisco + Manhattan + London, 1 min after every move until 2026-12-28T17:00:00.000Z"
+  },
+  {
+   "t": "2026-12-26T11:08:45.123Z",
+   "m": "Scan 1: 15 found, list published"
+  },
+  {
+   "t": "2026-12-26T14:01:22.690Z",
+   "m": "Scan 2: 15 found, list published"
+  },
+  {
+   "t": "2026-12-26T16:38:32.609Z",
+   "m": "Hand over to a new GitHub run (a run lives 6 hours at most)"
+  },
+  {
+   "t": "2026-12-26T16:38:46.962Z",
+   "m": "New GitHub run takes over (search)"
+  },
+  {
+   "t": "2026-12-26T17:01:23.052Z",
+   "m": "Scan 3: 15 found, list published"
+  },
+  {
+   "t": "2026-12-26T20:02:16.229Z",
+   "m": "Upland refused or did not answer: waiting 3 min"
+  },
+  {
+   "t": "2026-12-26T20:05:48.663Z",
+   "m": "Scan 5: 15 found, list published"
+  },
+  {
+   "t": "2026-12-26T22:08:56.966Z",
+   "m": "Hand over to a new GitHub run (a run lives 6 hours at most)"
+  },
+  {
+   "t": "2026-12-26T22:09:11.048Z",
+   "m": "New GitHub run takes over (search)"
+  },
+  {
+   "t": "2026-12-26T23:01:25.490Z",
+   "m": "Scan 6: 15 found, list published"
+  },
+  {
+   "t": "2026-12-27T02:01:32.814Z",
+   "m": "Scan 7: 15 found, list published"
+  },
+  {
+   "t": "2026-12-27T03:39:39.825Z",
+   "m": "Hand over to a new GitHub run (a run lives 6 hours at most)"
+  },
+  {
+   "t": "2026-12-27T03:39:55.677Z",
+   "m": "New GitHub run takes over (search)"
+  },
+  {
+   "t": "2026-12-27T05:01:23.875Z",
+   "m": "Scan 8: 15 found, list published"
+  },
+  {
+   "t": "2026-12-27T08:01:23.068Z",
+   "m": "Scan 9: 15 found, list published"
+  },
+  {
+   "t": "2026-12-27T09:10:28.725Z",
+   "m": "Hand over to a new GitHub run (a run lives 6 hours at most)"
+  },
+  {
+   "t": "2026-12-27T09:10:43.577Z",
+   "m": "New GitHub run takes over (search)"
+  },
+  {
+   "t": "2026-12-27T11:01:23.447Z",
+   "m": "Scan 10: 15 found, list published"
+  },
+  {
+   "t": "2026-12-27T14:01:22.803Z",
+   "m": "Scan 11: 15 found, list published"
+  },
+  {
+   "t": "2026-12-27T14:41:27.228Z",
+   "m": "Hand over to a new GitHub run (a run lives 6 hours at most)"
+  },
+  {
+   "t": "2026-12-27T14:41:48.280Z",
+   "m": "New GitHub run takes over (search)"
+  },
+  {
+   "t": "2026-12-27T17:01:23.133Z",
+   "m": "Scan 12: 15 found, list published"
+  },
+  {
+   "t": "2026-12-27T20:01:23.080Z",
+   "m": "Scan 13: 15 found, list published"
+  },
+  {
+   "t": "2026-12-27T20:12:26.350Z",
+   "m": "Hand over to a new GitHub run (a run lives 6 hours at most)"
+  },
+  {
+   "t": "2026-12-27T20:12:42.237Z",
+   "m": "New GitHub run takes over (search)"
+  },
+  {
+   "t": "2026-12-27T23:02:14.937Z",
+   "m": "Upland refused or did not answer: waiting 3 min"
+  },
+  {
+   "t": "2026-12-27T23:05:44.581Z",
+   "m": "Scan 15: 15 found, list published"
+  },
+  {
+   "t": "2026-12-28T01:42:53.891Z",
+   "m": "Hand over to a new GitHub run (a run lives 6 hours at most)"
+  },
+  {
+   "t": "2026-12-28T01:43:23.847Z",
+   "m": "New GitHub run takes over (search)"
+  },
+  {
+   "t": "2026-12-28T02:01:21.367Z",
+   "m": "Scan 16: 15 found, list published"
+  },
+  {
+   "t": "2026-12-28T05:01:24.626Z",
+   "m": "Scan 17: 15 found, list published"
+  },
+  {
+   "t": "2026-12-28T07:13:32.665Z",
+   "m": "Hand over to a new GitHub run (a run lives 6 hours at most)"
+  },
+  {
+   "t": "2026-12-28T07:13:50.667Z",
+   "m": "New GitHub run takes over (search)"
+  },
+  {
+   "t": "2026-12-28T08:01:24.319Z",
+   "m": "Scan 18: 15 found, list published"
+  },
+  {
+   "t": "2026-12-28T11:02:19.817Z",
+   "m": "Upland refused or did not answer: waiting 3 min"
+  },
+  {
+   "t": "2026-12-28T11:05:52.056Z",
+   "m": "Scan 20: 15 found, list published"
+  },
+  {
+   "t": "2026-12-28T12:43:59.009Z",
+   "m": "Hand over to a new GitHub run (a run lives 6 hours at most)"
+  },
+  {
+   "t": "2026-12-28T12:44:14.339Z",
+   "m": "New GitHub run takes over (search)"
+  }
+ ],
+ "steady": true,
+ "updatedAt": "2026-12-28T12:44:14.429Z",
+ "measureMaxMin": 75,
+ "probeEverySec": 20,
+ "scan": null,
+ "nextFrom": "2026-12-28T11:05:53.350Z"
+}
