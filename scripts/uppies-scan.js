@@ -76,11 +76,13 @@ async function pool(items, limit, worker) {
 
 async function scanCity(city, o) {
   const found = new Map();
+  if (o.places) o.places.start(city.name);
   let zonesRead = 0, seen = 0;
   const readZone = async (box) => {
     const answer = await get(mapPath(box));
     zonesRead++;
     if (o.onZone) o.onZone();
+    if (o.places) o.places.add(answer); // the same answer also tells what is built and planted (scripts/places.js)
     const { list, total } = uppiesOf(answer, o.minLevel);
     return { list, total, box };
   };
@@ -96,6 +98,7 @@ async function scanCity(city, o) {
     for (const r of second.results) if (r) { seen += r.total; for (const p of r.list) found.set(p.id, p); }
     if (second.failure) return { failure: second.failure };
   }
+  if (o.places) o.places.finish(city.name); // the whole city was read
   const sorted = [...found.values()].sort((a, b) => b.level - a.level || (a.id < b.id ? -1 : 1));
   const items = sorted.map((p) => [p.id, p.level, p.lat, p.lng]);
   const img = {};
@@ -153,6 +156,7 @@ async function main() {
   if (!wanted.length) throw new Error("no city asked (use --cities \"A,B\" or all)");
   const cities = wanted.map((n) => table.find((c) => c.name.toLowerCase() === n.toLowerCase()) || (() => { throw new Error("unknown city: " + n); })());
   fs.mkdirSync(o.out, { recursive: true });
+  try { o.places = require("./places").hook(path.join(__dirname, "..")); } catch (e) { o.places = null; } // optional: never stops this scan
   let stopped = null;
   const shown = progress("uppies");
   shown.set({ total: cities.length }, true);

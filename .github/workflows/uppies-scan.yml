@@ -5,6 +5,7 @@ run-name: "Uppies scan${{ inputs.source == 'lab' && ' · Lab' || '' }}"
 # - The cities of the daily run are listed in uppies-cities.txt (one per line): add a city there to scan it every night.
 # - Starts by itself twice a day, one hour before the daily quest reset (midnight UTC) and eleven hours after it (about 22:47 and 10:47 UTC, 23:47 and 11:47 in Paris in winter), or by hand: Actions > Uppies scan > Run workflow.
 # - Reads only the public map, at most 10 requests at a time, and stops at the first refusal (the previous list is kept).
+# - The same reading also feeds the places lists of the suggested addresses (scripts/places.js, branch "places").
 on:
   schedule:
     - cron: "47 22,10 * * *"
@@ -45,6 +46,7 @@ jobs:
           CITIES: ${{ inputs.cities }}
           MIN_LEVEL: ${{ inputs.min_level }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PLACES_RAW: ${{ runner.temp }}/places-raw
         run: |
           if [ -z "$CITIES" ]; then CITIES="$(paste -sd, uppies-cities.txt)"; fi
           node scripts/uppies-scan.js --cities "$CITIES" --min-level "${MIN_LEVEL:-7}" | tee -a "$GITHUB_STEP_SUMMARY"
@@ -62,3 +64,37 @@ jobs:
           git add manifest.json
           git commit --quiet -m "Manifest: uppies lists" || true
           git push origin HEAD:main
+
+      # From here on: what stands on the suggested addresses (scripts/places.js), from the map answers read above.
+      # Published on its own branch "places": nothing on main changes, and a failure here never touches the Uppies lists.
+      - name: Get what was published before
+        id: places
+        if: success()
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$URL" places > /dev/null; then
+            git clone --quiet --depth 1 --branch places "$URL" "$RUNNER_TEMP/places"
+          else
+            git init --quiet "$RUNNER_TEMP/places"
+          fi
+
+      - name: Build the places lists
+        id: build
+        if: steps.places.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 40
+        env:
+          EXTRA: ${{ inputs.cities && 'no' || 'yes' }}
+        run: |
+          set -o pipefail
+          node scripts/places.js --raw "$RUNNER_TEMP/places-raw" --out "$RUNNER_TEMP/places" --extra "$EXTRA" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish the places lists
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/publish-places.sh "$RUNNER_TEMP/places"
