@@ -187,9 +187,9 @@
   }
  ],
  "steady": true,
- "updatedAt": "2026-12-28T12:44:14.429Z",
+ "updatedAt": "2026-12-28T12:44:16.049Z",
  "measureMaxMin": 75,
  "probeEverySec": 20,
  "scan": null,
- "nextFrom": "2026-12-28T11:05:53.350Z"
+ "nextFrom": "2026-12-28T12:44:16.049Z"
 }
