@@ -731,8 +731,8 @@
       "file": "plants-top/las-vegas.json",
       "scannedAt": "2026-12-18T09:50:32.960Z",
       "properties": 104487,
-      "bytes": 24556,
-      "sha256": "2aa75b722cdcb8ca88fc6f300a9ab25aa868efdc698ce0ff4560ce39dbd90e43"
+      "bytes": 24112,
+      "sha256": "0a9d865fedeec73fd6f827ecce615b68ca30cb637dc8ca2470f80b71c3c81189"
     },
     "little-rock": {
       "name": "Little Rock",
