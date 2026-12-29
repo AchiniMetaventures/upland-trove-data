@@ -1166,14 +1166,6 @@
       "bytes": 34516,
       "sha256": "66de556d8592b41436ea1fc489de20ce5de6715298c3ecbb63e5aea1e5929857"
     },
-    "cortez": {
-      "name": "Cortez",
-      "city": "CORTEZ",
-      "file": "extended/cortez.json",
-      "count": 175,
-      "bytes": 20610,
-      "sha256": "49b5bb9ad96fa54a928605605e0ff00cf2db6dbbfddbd44ef36064bd15a4f9b2"
-    },
     "dallas": {
       "name": "Dallas",
       "city": "DALLAS",
@@ -1218,9 +1210,9 @@
       "name": "Hong Kong",
       "city": "HONG KONG",
       "file": "extended/hong-kong.json",
-      "count": 250,
-      "bytes": 34171,
-      "sha256": "6237db16db8ad8e9ce4cd2fdb0fd609169a39e768ffd640e57619da20e8cb475"
+      "count": 225,
+      "bytes": 30260,
+      "sha256": "de53d12cb62c8dcb9bd07d506d8acac6b16d6e50e4ae41c200d8b81dc351d046"
     },
     "istanbul": {
       "name": "Istanbul",
@@ -1274,9 +1266,9 @@
       "name": "Madrid",
       "city": "MADRID",
       "file": "extended/madrid.json",
-      "count": 250,
-      "bytes": 34987,
-      "sha256": "1c001b523f6e30ec5b61613095688b783fe2f77fb8383aaed25056210d1076d7"
+      "count": 225,
+      "bytes": 31151,
+      "sha256": "18da345e2e92df7c529ab4a13e2a4fa1d8ce7e5c43f7fd7e1b52099387bcaca2"
     },
     "manhattan": {
       "name": "Manhattan",
@@ -1330,9 +1322,9 @@
       "name": "Omaha",
       "city": "OMAHA",
       "file": "extended/omaha.json",
-      "count": 214,
-      "bytes": 26108,
-      "sha256": "5b05d6d8ce68d2eae32fba16e94de885d60e0c0db983b42f5932120b0d6a6ad6"
+      "count": 189,
+      "bytes": 22297,
+      "sha256": "060435e8753b3b49435655d498d7df5ac9afaae0d377916dc5215597761e5084"
     },
     "paris": {
       "name": "Paris",
@@ -1378,9 +1370,9 @@
       "name": "Rome",
       "city": "ROME",
       "file": "extended/rome.json",
-      "count": 250,
-      "bytes": 30609,
-      "sha256": "50b30ab46a0e869e6f251b710fd98d7b8f67af9cef86660e400f7b8515b0c447"
+      "count": 225,
+      "bytes": 26823,
+      "sha256": "1ace47a1b6f0d3125c13261cca749da72085151fb1731d0bf3c59e677eefe75d"
     },
     "rutherford": {
       "name": "Rutherford",
@@ -1410,17 +1402,17 @@
       "name": "Seattle",
       "city": "SEATTLE",
       "file": "extended/seattle.json",
-      "count": 250,
-      "bytes": 31131,
-      "sha256": "25500c32448af57f284f0e052ff00a6b7b50b9ec6175fe62a26e1cab837df7dd"
+      "count": 225,
+      "bytes": 27270,
+      "sha256": "043eb77b18b355ef915bdb6f63a833b5d2e6cc0391c71bdcc1b5ad10d967ce3d"
     },
     "singapore": {
       "name": "Singapore",
       "city": "SINGAPORE",
       "file": "extended/singapore.json",
-      "count": 250,
-      "bytes": 31136,
-      "sha256": "a67a898770aee78e93f19d27063d177a9823ea786f5d2ae93270f0f8ef87f226"
+      "count": 225,
+      "bytes": 27225,
+      "sha256": "ce15d13c033fb962113f4ddaa1b99563729551e11f7694742be1172b1d7c86b5"
     },
     "slough": {
       "name": "Slough",
@@ -1466,9 +1458,9 @@
       "name": "Takasaki",
       "city": "TAKASAKI",
       "file": "extended/takasaki.json",
-      "count": 81,
-      "bytes": 10661,
-      "sha256": "8d985a3fdd37aaa25a85f53726e1e2e218ae41734b09d5aae3671ec278894de4"
+      "count": 56,
+      "bytes": 6775,
+      "sha256": "fbe9393db4d52979734bf34025f167d47df6a3b8cabb098d605fd9cb4e5b6bbd"
     },
     "tokyo": {
       "name": "Tokyo",
@@ -1490,9 +1482,9 @@
       "name": "Vancouver",
       "city": "VANCOUVER",
       "file": "extended/vancouver.json",
-      "count": 250,
-      "bytes": 31470,
-      "sha256": "7497d082bf1b030f6989722004805cbad24c13cec2fbe836492c7b9e9c8c015f"
+      "count": 225,
+      "bytes": 27559,
+      "sha256": "ff7eaeb97e0626124334fa7dd6ce2fe0f2a3bd89e73c0915aa3d3ffe41520e91"
     },
     "washington": {
       "name": "Washington",
