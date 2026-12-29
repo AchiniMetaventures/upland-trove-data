@@ -98,7 +98,11 @@ function published(root) {
   for (const f of listJson(path.join(root, "extended"))) {
     const s = f.replace(/\.json$/, ""), j = readJson(path.join(root, "extended", f), {});
     lists[s] = [];
-    for (const i of Array.isArray(j.items) ? j.items : []) { known[i.propId] = { a: clean(i.address, 120), slug: s }; lists[s].push(String(i.propId)); }
+    for (const i of Array.isArray(j.items) ? j.items : []) {
+      // the same address in two cities: one of them is wrong, the page of the property tells which
+      known[i.propId] = { a: clean(i.address, 120), slug: s, guess: Boolean(known[i.propId]) };
+      lists[s].push(String(i.propId));
+    }
     order[s] = j.name;
   }
   for (const f of listJson(path.join(root, "plants-top"))) {
