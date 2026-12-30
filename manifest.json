@@ -1056,17 +1056,13 @@
     }
   },
   "announcement": {
-    "id": "2026-12-29-1",
-    "title": "Thank you for hunting Santa's sleighs with us!",
-    "text": "The event is over and Santa is back home. If you enjoyed finding his sleighs with Trove Toolbox, a short review on the Chrome Web Store would help a lot. Thank you all, and happy collecting!",
-    "until": "2027-01-05T17:00:00Z",
-    "buttons": [
-      {
-        "text": "Leave a review",
-        "style": "primary",
-        "url": "https://achinimetaventures.github.io/achini-ads/review/?from=message"
-      }
-    ]
+    "id": "2026-12-30-1",
+    "title": "Trove Toolbox 6.0 is out!",
+    "color": "green",
+    "text": "New Craft tab, one search for everything and a better mobile version. Your browser updates it by itself: reload Upland if you still see the old one.",
+    "image": "announcement/v6.png",
+    "imageAlt": "Trove Toolbox 6.0",
+    "until": "2027-01-08T17:00:00Z"
   },
   "catalogVersion": 1,
   "extended": {
