@@ -4,6 +4,7 @@ run-name: "Uppies scan${{ inputs.source == 'lab' && ' · Lab' || '' }}"
 # Finds, for each city, the properties whose assigned Uppie is level 7 or more and publishes uppies/<city>.json.
 # - The cities of the daily run are listed in uppies-cities.txt (one per line): add a city there to scan it every night.
 # - Starts by itself twice a day, one hour before the daily quest reset (midnight UTC) and eleven hours after it (about 22:47 and 10:47 UTC, 23:47 and 11:47 in Paris in winter), or by hand: Actions > Uppies scan > Run workflow.
+# - A scheduled task also starts it at 22:47 and 10:47 UTC, with the same signal as the Lab, because the timed start of GitHub is often hours late.
 # - Reads only the public map, at most 10 requests at a time, and stops at the first refusal (the previous list is kept).
 # - The same reading also feeds the places lists of the suggested addresses (scripts/places.js, branch "places").
 on:
@@ -26,6 +27,7 @@ on:
 
 permissions:
   contents: write
+  actions: write # only to cancel its own run when a scan was just made
 
 concurrency:
   group: uppies-scan
@@ -37,6 +39,20 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+
+      # The timed start of GitHub can come hours late: it stops here when another start scanned less than 6 hours ago
+      - name: Skip when a scan is recent
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node scripts/uppies-recent.js --selftest
+          if [ "$(node scripts/uppies-recent.js)" = "yes" ]; then
+            echo "Scanned less than 6 hours ago: nothing to do."
+            gh run cancel "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY"
+            sleep 120
+            exit 1
+          fi
 
       - name: Self test
         run: node scripts/uppies-scan.js --selftest
