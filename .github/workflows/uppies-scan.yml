@@ -39,6 +39,8 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }} # the branch as it is now, not as it was when this run was put in the queue
 
       # The timed start of GitHub can come hours late: it stops here when another start scanned less than 6 hours ago
       - name: Skip when a scan is recent
