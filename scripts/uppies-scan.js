@@ -27,13 +27,27 @@ class Refusal extends Error {
   constructor(message, status) { super(message); this.refusal = true; this.status = status || 0; }
 }
 
+// An answer cut on its way is not a refusal: that same read is asked once more, a minute later (5 times at most in a run). Anything else stops the scan.
+const CUT_WAIT_MS = Number(process.env.UPPIES_CUT_WAIT_MS) || 60000;
+let secondTries = 5;
 async function get(urlPath) {
+  try { return await read(urlPath); }
+  catch (e) {
+    if (!e || !e.cut || secondTries <= 0) throw e;
+    secondTries--;
+    console.error("answer cut off: asked once more in " + Math.round(CUT_WAIT_MS / 1000) + " s");
+    await sleep(CUT_WAIT_MS);
+    return read(urlPath);
+  }
+}
+
+async function read(urlPath) {
   let response;
   try { response = await fetch(API + urlPath, { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(60000) }); }
   catch (e) { throw new Refusal("could not reach Upland (" + ((e && e.cause && (e.cause.code || e.cause.message)) || (e && (e.name || e.message)) || "error") + ")", 0); }
   if (response.status !== 200) throw new Refusal("HTTP " + response.status, response.status);
   let text;
-  try { text = await response.text(); } catch (e) { throw new Refusal("answer cut off", 0); }
+  try { text = await response.text(); } catch (e) { const cut = new Refusal("answer cut off", 0); cut.cut = true; throw cut; }
   try { return JSON.parse(text); } catch (e) { throw new Refusal("answer is not JSON", 200); }
 }
 

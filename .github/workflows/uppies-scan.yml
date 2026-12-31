@@ -60,6 +60,7 @@ jobs:
         run: node scripts/uppies-scan.js --selftest
 
       - name: Read the Uppies
+        id: read
         env:
           CITIES: ${{ inputs.cities }}
           MIN_LEVEL: ${{ inputs.min_level }}
@@ -67,7 +68,11 @@ jobs:
           PLACES_RAW: ${{ runner.temp }}/places-raw
         run: |
           if [ -z "$CITIES" ]; then CITIES="$(paste -sd, uppies-cities.txt)"; fi
-          node scripts/uppies-scan.js --cities "$CITIES" --min-level "${MIN_LEVEL:-7}" | tee -a "$GITHUB_STEP_SUMMARY"
+          CODE=0
+          node scripts/uppies-scan.js --cities "$CITIES" --min-level "${MIN_LEVEL:-7}" | tee -a "$GITHUB_STEP_SUMMARY" || true
+          CODE="${PIPESTATUS[0]}"
+          echo "code=$CODE" >> "$GITHUB_OUTPUT"
+          if [ "$CODE" != "0" ] && [ "$CODE" != "2" ]; then exit 1; fi # 2: stopped on the way, the cities already read are published
 
       - name: Publish the lists
         if: success()
@@ -116,3 +121,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash scripts/publish-places.sh "$RUNNER_TEMP/places"
+
+      # The cities read are online, but the run is shown in red: some cities kept their previous list
+      - name: Every city was read
+        if: steps.read.outputs.code == '2'
+        run: |
+          echo "::error::The scan stopped on the way: the last cities keep their previous list."
+          exit 1
