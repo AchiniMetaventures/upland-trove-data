@@ -5,7 +5,7 @@ run-name: "Uppies scan${{ inputs.source == 'lab' && ' · Lab' || '' }}"
 # - The cities of the daily run are listed in uppies-cities.txt (one per line): add a city there to scan it every night.
 # - Starts by itself twice a day, one hour before the daily quest reset (midnight UTC) and eleven hours after it (about 22:47 and 10:47 UTC, 23:47 and 11:47 in Paris in winter), or by hand: Actions > Uppies scan > Run workflow.
 # - A scheduled task also starts it at 22:47 and 10:47 UTC, with the same signal as the Lab, because the timed start of GitHub is often hours late.
-# - Reads only the public map, at most 10 requests at a time, and stops at the first refusal (the previous list is kept).
+# - Reads only the public map, at most 10 requests at a time, and stops at the first refusal (the previous list is kept). A breakdown of the network is not a refusal: that read is asked again.
 # - The same reading also feeds the places lists of the suggested addresses (scripts/places.js, branch "places").
 on:
   schedule:
@@ -126,5 +126,5 @@ jobs:
       - name: Every city was read
         if: steps.read.outputs.code == '2'
         run: |
-          echo "::error::The scan stopped on the way: the last cities keep their previous list."
+          echo "::error::Some cities could not be read: they keep their previous list and come first in the next scan."
           exit 1

@@ -27,27 +27,32 @@ class Refusal extends Error {
   constructor(message, status) { super(message); this.refusal = true; this.status = status || 0; }
 }
 
-// An answer cut on its way is not a refusal: that same read is asked once more, a minute later (5 times at most in a run). Anything else stops the scan.
-const CUT_WAIT_MS = Number(process.env.UPPIES_CUT_WAIT_MS) || 60000;
-let secondTries = 5;
+// A breakdown on the way (answer cut off, no answer in time, server unreachable, 502 or 504) is not a refusal: one read in several
+// thousands is lost like that on some days. That same read is asked again after 1 minute, then after 5 minutes. A refusal
+// (403, 429, 503, anything unexpected) is never asked again: it stops the scan.
+const WAITS_MS = (process.env.UPPIES_WAITS_MS || "60000,300000").split(",").map(Number);
+let secondTries = 30; // in a whole run
 async function get(urlPath) {
-  try { return await read(urlPath); }
-  catch (e) {
-    if (!e || !e.cut || secondTries <= 0) throw e;
-    secondTries--;
-    console.error("answer cut off: asked once more in " + Math.round(CUT_WAIT_MS / 1000) + " s");
-    await sleep(CUT_WAIT_MS);
-    return read(urlPath);
+  for (let turn = 0; ; turn++) {
+    try { return await read(urlPath); }
+    catch (e) {
+      if (!e || !e.broken || turn >= WAITS_MS.length || secondTries <= 0) throw e;
+      secondTries--;
+      console.error(e.message + ": asked again in " + Math.round(WAITS_MS[turn] / 1000) + " s");
+      await sleep(WAITS_MS[turn]);
+    }
   }
 }
+const broken = (message, status) => { const e = new Refusal(message, status); e.broken = true; return e; };
 
 async function read(urlPath) {
   let response;
   try { response = await fetch(API + urlPath, { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(60000) }); }
-  catch (e) { throw new Refusal("could not reach Upland (" + ((e && e.cause && (e.cause.code || e.cause.message)) || (e && (e.name || e.message)) || "error") + ")", 0); }
+  catch (e) { throw broken("could not reach Upland (" + ((e && e.cause && (e.cause.code || e.cause.message)) || (e && (e.name || e.message)) || "error") + ")", 0); }
+  if (response.status === 502 || response.status === 504) throw broken("HTTP " + response.status, response.status);
   if (response.status !== 200) throw new Refusal("HTTP " + response.status, response.status);
   let text;
-  try { text = await response.text(); } catch (e) { const cut = new Refusal("answer cut off", 0); cut.cut = true; throw cut; }
+  try { text = await response.text(); } catch (e) { throw broken("answer cut off", 0); }
   try { return JSON.parse(text); } catch (e) { throw new Refusal("answer is not JSON", 200); }
 }
 
@@ -177,12 +182,22 @@ async function main() {
   const shown = progress("uppies");
   shown.set({ total: cities.length }, true);
   let citiesDone = 0;
+  const missed = []; // cities left for the next scan: the network failed three times there
+  // the oldest lists first: what a scan could not read comes first in the next one
+  const when = (c) => { try { return JSON.parse(fs.readFileSync(path.join(o.out, slug(c.name) + ".json"), "utf8")).scannedAt || ""; } catch (e) { return ""; } };
+  const age = new Map(cities.map((c) => [c, when(c)]));
+  cities.sort((x, y) => (age.get(x) < age.get(y) ? -1 : age.get(x) > age.get(y) ? 1 : 0));
   for (const city of cities) {
     const t0 = Date.now();
     let zones = 0;
     shown.set({ done: citiesDone, city: city.name, zonesDone: 0, zonesTotal: city.boxes.length });
     o.onZone = () => shown.set({ zonesDone: Math.min(++zones, city.boxes.length) });
     const r = await scanCity(city, o);
+    if (r.failure && r.failure.broken && missed.length < 3) { // this city keeps its previous list, the scan goes on
+      missed.push(city.name); shown.set({ done: ++citiesDone });
+      console.log(city.name + ": not read (" + r.failure.message + "), previous list kept");
+      continue;
+    }
     if (r.failure && !r.file) { stopped = city.name + ": " + r.failure.message; console.error("STOP " + stopped); break; }
     const file = path.join(o.out, slug(city.name) + ".json");
     fs.writeFileSync(file + ".tmp", JSON.stringify(r.file) + "\n"); fs.renameSync(file + ".tmp", file);
@@ -192,6 +207,7 @@ async function main() {
   }
   await shown.end();
   if (stopped) { console.error("Stopped at the first refusal: " + stopped); process.exitCode = 2; }
+  else if (missed.length) { console.error("Not read, first in line next time: " + missed.join(", ")); process.exitCode = 2; }
 }
 
 main().catch((e) => { console.error(e && e.message || e); process.exit(1); });
