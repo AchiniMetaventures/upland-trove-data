@@ -29,13 +29,29 @@ class Refusal extends Error {
 
 // A breakdown on the way (answer cut off, no answer in time, server unreachable, 502 or 504) is not a refusal: one read in several
 // thousands is lost like that on some days. That same read is asked again after 1 minute, then after 5 minutes. A refusal
-// (403, 429, 503, anything unexpected) is never asked again: it stops the scan.
+// (403, 429, anything unexpected) is never asked again: it stops the scan.
+// 503 means "busy for now": the WHOLE scan goes quiet for 5 minutes (longer if Upland says so), then that read is asked once more.
+// A second 503 on the same read, or a fourth one in the run, stops the scan.
+const BUSY_MS = Number(process.env.UPPIES_BUSY_MS) || 300000;
+let quietUntil = 0, busyLeft = 3;
 const WAITS_MS = (process.env.UPPIES_WAITS_MS || "60000,300000").split(",").map(Number);
 let secondTries = 30; // in a whole run
 async function get(urlPath) {
+  let wasBusy = false;
   for (let turn = 0; ; turn++) {
+    while (quietUntil > Date.now()) await sleep(quietUntil - Date.now() + Math.random() * 1000);
     try { return await read(urlPath); }
     catch (e) {
+      if (e && e.busy && !wasBusy && (busyLeft > 0 || quietUntil > Date.now())) { // the reads already on their way when it went quiet count as one
+        wasBusy = true; turn--;
+        if (quietUntil <= Date.now()) {
+          busyLeft--;
+          const ms = Math.min(Math.max(BUSY_MS, e.after * 1000), 900000);
+          quietUntil = Date.now() + ms;
+          console.error("HTTP 503: the whole scan waits " + Math.round(ms / 1000) + " s");
+        }
+        continue;
+      }
       if (!e || !e.broken || turn >= WAITS_MS.length || secondTries <= 0) throw e;
       secondTries--;
       console.error(e.message + ": asked again in " + Math.round(WAITS_MS[turn] / 1000) + " s");
@@ -50,6 +66,7 @@ async function read(urlPath) {
   try { response = await fetch(API + urlPath, { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(60000) }); }
   catch (e) { throw broken("could not reach Upland (" + ((e && e.cause && (e.cause.code || e.cause.message)) || (e && (e.name || e.message)) || "error") + ")", 0); }
   if (response.status === 502 || response.status === 504) throw broken("HTTP " + response.status, response.status);
+  if (response.status === 503) { const e = new Refusal("HTTP 503", 503); e.busy = true; e.after = Number(response.headers.get("retry-after")) || 0; throw e; }
   if (response.status !== 200) throw new Refusal("HTTP " + response.status, response.status);
   let text;
   try { text = await response.text(); } catch (e) { throw broken("answer cut off", 0); }

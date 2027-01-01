@@ -122,9 +122,13 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash scripts/publish-places.sh "$RUNNER_TEMP/places"
 
-      # The cities read are online, but the run is shown in red: some cities kept their previous list
+      # In red only when players really see old lists: more than 1 city out of 10 was not read. Else a note, and the next scan begins with what is missing.
       - name: Every city was read
         if: steps.read.outputs.code == '2'
         run: |
-          echo "::error::Some cities could not be read: they keep their previous list and come first in the next scan."
-          exit 1
+          if [ "$(node scripts/uppies-recent.js)" = "yes" ]; then
+            echo "::warning::The scan ended early, but the lists are up to date. What is missing comes first in the next scan."
+          else
+            echo "::error::Too many cities could not be read: they keep their previous list and come first in the next scan."
+            exit 1
+          fi
